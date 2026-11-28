@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-20T08:50:33.487292Z",
-      "dollars": 62.18
-    },
-    {
       "t": "2026-11-20T09:01:53.573635Z",
       "dollars": 62.18
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-28T16:50:42.919164Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-28T17:01:12.709950Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-28T16:50:42.919380Z",
+  "updated_at": "2026-11-28T17:01:12.710171Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-28T12:10:42.152569Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26NOV29LVCLE-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNFLGAME-26NOV29LVCLE",
-      "fair_prob": 0.671,
-      "market_price": 0.68,
-      "market_bid": 0.67,
-      "edge": -0.009,
-      "volume_fp": "32875.85"
-    },
-    {
-      "t": "2026-11-28T12:10:42.152615Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26NOV29NOCIN-NO",
-      "title": "New Orleans wins",
-      "event_ticker": "KXNFLGAME-26NOV29NOCIN",
-      "fair_prob": 0.184,
-      "market_price": 0.18,
-      "market_bid": 0.17,
-      "edge": 0.004,
-      "volume_fp": "83850.34"
-    },
     {
       "t": "2026-11-28T12:10:42.152656Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.59,
       "edge": 0.004,
       "volume_fp": "29203.62"
+    },
+    {
+      "t": "2026-11-28T17:01:06.236028Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26NOV29-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Nov 29, 2026?",
+      "event_ticker": "KXHIGHNY-26NOV29",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "380.00"
+    },
+    {
+      "t": "2026-11-28T17:01:07.780862Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26NOV29-T51",
+      "title": "Will the maximum temperature be >51\u00b0 on Nov 29, 2026?",
+      "event_ticker": "KXHIGHCHI-26NOV29",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "0.00"
     }
   ]
 }
