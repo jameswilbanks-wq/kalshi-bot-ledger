@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-20T15:40:44.802982Z",
-      "dollars": 62.18
-    },
-    {
       "t": "2026-11-20T15:50:35.605539Z",
       "dollars": 62.18
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-28T23:40:37.177885Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-28T23:50:41.440989Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-28T23:40:37.178314Z",
+  "updated_at": "2026-11-28T23:50:41.441099Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-28T18:50:34.491927Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV28OKCMIL-OKC",
-      "title": "Oklahoma City wins",
-      "event_ticker": "KXNBAGAME-26NOV28OKCMIL",
-      "fair_prob": 0.814,
-      "market_price": 0.83,
-      "market_bid": 0.82,
-      "edge": -0.016,
-      "volume_fp": "61271.12"
-    },
-    {
-      "t": "2026-11-28T18:50:34.491973Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV28OKCMIL-MIL",
-      "title": "Milwaukee wins",
-      "event_ticker": "KXNBAGAME-26NOV28OKCMIL",
-      "fair_prob": 0.186,
-      "market_price": 0.18,
-      "market_bid": 0.17,
-      "edge": 0.006,
-      "volume_fp": "69644.97"
-    },
     {
       "t": "2026-11-28T18:50:34.492028Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.44,
       "edge": 0.002,
       "volume_fp": "128389.96"
+    },
+    {
+      "t": "2026-11-28T23:50:35.675466Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26NOV29-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Nov 29, 2026?",
+      "event_ticker": "KXHIGHNY-26NOV29",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "440.00"
+    },
+    {
+      "t": "2026-11-28T23:50:38.158612Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26NOV29-T69",
+      "title": "Will the maximum temperature be >69\u00b0 on Nov 29, 2026?",
+      "event_ticker": "KXHIGHAUS-26NOV29",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "0.00"
     }
   ]
 }
