@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-21T14:20:22.190295Z",
-      "dollars": 61.33
-    },
-    {
       "t": "2026-11-21T14:30:39.453997Z",
       "dollars": 61.33
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-29T22:20:52.403465Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-29T22:30:38.000396Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,45 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-29T22:20:52.403719Z",
+  "updated_at": "2026-11-29T22:30:38.000708Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-29T16:31:08.254227Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06DETATL-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNFLGAME-26DEC06DETATL",
-      "fair_prob": 0.645,
-      "market_price": 0.7,
-      "market_bid": 0.68,
-      "edge": -0.055,
-      "volume_fp": "13234.60"
-    },
-    {
-      "t": "2026-11-29T16:31:08.254273Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06DETATL-ATL",
-      "title": "Atlanta wins",
-      "event_ticker": "KXNFLGAME-26DEC06DETATL",
-      "fair_prob": 0.355,
-      "market_price": 0.32,
-      "market_bid": 0.3,
-      "edge": 0.035,
-      "volume_fp": "1900.68"
-    },
-    {
-      "t": "2026-11-29T16:31:08.254323Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06WASTEN-WAS",
-      "title": "Washington wins",
-      "event_ticker": "KXNFLGAME-26DEC06WASTEN",
-      "fair_prob": 0.664,
-      "market_price": 0.68,
-      "market_bid": 0.67,
-      "edge": -0.016,
-      "volume_fp": "6062.76"
-    },
     {
       "t": "2026-11-29T16:31:08.254372Z",
       "category": "sports",
@@ -23685,6 +23649,42 @@
       "market_bid": 0.75,
       "edge": -0.008,
       "volume_fp": "34698.43"
+    },
+    {
+      "t": "2026-11-29T22:30:32.247769Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26NOV30-T64",
+      "title": "Will the maximum temperature be >64\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHNY-26NOV30",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "60.00"
+    },
+    {
+      "t": "2026-11-29T22:30:33.767029Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26NOV30-T46",
+      "title": "Will the maximum temperature be >46\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHCHI-26NOV30",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "62.00"
+    },
+    {
+      "t": "2026-11-29T22:30:34.828135Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26NOV30-T69",
+      "title": "Will the maximum temperature be >69\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHAUS-26NOV30",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "38.38"
     }
   ]
 }
