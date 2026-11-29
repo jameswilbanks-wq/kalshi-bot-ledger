@@ -16,14 +16,6 @@
     "updated": "2026-11-29"
   },
   "legs": {
-    "KXNBA3PT-26NOV18CHIBKN-CHIMBUZELIS14-3": {
-      "game": "KXNBA3PT",
-      "player": "matas buzelis",
-      "stat": "threes",
-      "p": 0.5387,
-      "t": "2026-11-19T01:01:13.201422Z",
-      "o": 1
-    },
     "KXNBA3PT-26NOV18CHIBKN-CHIJSMITH25-2": {
       "game": "KXNBA3PT",
       "player": "jalen smith",
@@ -9528,6 +9520,13 @@
       "stat": "rec_yds",
       "p": 0.5,
       "t": "2026-11-29T19:00:28.646312Z"
+    },
+    "KXNFLRECYDS-26NOV29ATLMIN-ATLBROBINSON7-30": {
+      "game": "KXNFLRECYDS",
+      "player": "bijan robinson",
+      "stat": "rec_yds",
+      "p": 0.5,
+      "t": "2026-11-29T20:00:32.599033Z"
     }
   },
   "bets": [
@@ -12250,112 +12249,14 @@
   ],
   "credits": {
     "d": "2026-11-29",
-    "used": 108
+    "used": 144
   },
-  "updated_at": "2026-11-29T19:50:13.550850Z",
+  "updated_at": "2026-11-29T20:00:33.623003Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
   },
   "nocons": [
-    {
-      "t": "2026-11-27T01:00:24.127395Z",
-      "series": "KXNFLRECYDS",
-      "stat": "rec_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 4,
-        "alt_mkts": 3,
-        "books": 4,
-        "players": 12,
-        "keys": 93,
-        "keys_over_only": 80,
-        "keys_few_books": 13,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "no_line": 61,
-        "few_books": 1,
-        "over_only": 58,
-        "no_player": 1402
-      },
-      "ex": [
-        "devonta smith 165+ no_line {'near': [197.5, 199.5, 200.5]}",
-        "devonta smith 160+ no_line {'near': [197.5, 199.5, 200.5]}",
-        "darius cooper 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}",
-        "javonte williams 25+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "dalton kincaid 100+ no_player {}",
-        "dalton kincaid 90+ no_player {}"
-      ]
-    },
-    {
-      "t": "2026-11-27T01:00:24.127395Z",
-      "series": "KXNFLRSHYDS",
-      "stat": "rush_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 3,
-        "alt_mkts": 3,
-        "books": 3,
-        "players": 6,
-        "keys": 38,
-        "keys_over_only": 30,
-        "keys_few_books": 8,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "no_line": 26,
-        "no_player": 612,
-        "over_only": 21,
-        "few_books": 1
-      },
-      "ex": [
-        "will shipley 70+ no_line {'near': [59.5, 49.5, 47.5]}",
-        "joe milton iii 5+ no_player {}",
-        "will shipley 65+ no_line {'near': [59.5, 49.5, 47.5]}",
-        "saquon barkley 25+ no_player {}",
-        "will shipley 60+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "jashaun corbin 60+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}"
-      ]
-    },
-    {
-      "t": "2026-11-27T02:00:12.385079Z",
-      "series": "KXNFLPASSYDS",
-      "stat": "pass_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 7,
-        "alt_mkts": 5,
-        "books": 7,
-        "players": 2,
-        "keys": 29,
-        "keys_over_only": 20,
-        "keys_few_books": 9,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "over_only": 12,
-        "few_books": 2,
-        "no_player": 169
-      },
-      "ex": [
-        "patrick mahomes 150+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
-        "josh allen 150+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
-        "josh allen 175+ few_books {'over': 4, 'under': 2, 'pair': 2, 'books': 2}",
-        "josh johnson 200+ no_player {}",
-        "josh johnson 150+ no_player {}",
-        "patrick mahomes 200+ few_books {'over': 6, 'under': 1, 'pair': 1, 'books': 6}"
-      ]
-    },
     {
       "t": "2026-11-27T02:00:12.385079Z",
       "series": "KXNFLRECYDS",
@@ -14244,6 +14145,105 @@
         "ameer abdullah 5+ no_line {'near': [39.5, 49.5, 50.5]}",
         "trevor lawrence 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}",
         "kyle mccord 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}"
+      ]
+    },
+    {
+      "t": "2026-11-29T20:00:23.771595Z",
+      "series": "KXNFLPASSYDS",
+      "stat": "pass_yds",
+      "odds": {
+        "events": 6,
+        "http_fail": 0,
+        "main_mkts": 34,
+        "alt_mkts": 27,
+        "books": 7,
+        "players": 12,
+        "keys": 133,
+        "keys_over_only": 90,
+        "keys_few_books": 43,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 0
+      },
+      "nocons": {
+        "no_line": 29,
+        "over_only": 66,
+        "no_player": 83,
+        "few_books": 2
+      },
+      "ex": [
+        "tyler shough 100+ no_line {'near': [174.5, 179.5, 191.5]}",
+        "kyle mccord 225+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "tyler shough 125+ no_line {'near': [174.5, 179.5, 191.5]}",
+        "joe burrow 175+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "anthony richardson sr 75+ no_player {}",
+        "mac jones 350+ no_player {}"
+      ]
+    },
+    {
+      "t": "2026-11-29T20:00:23.771595Z",
+      "series": "KXNFLRECYDS",
+      "stat": "rec_yds",
+      "odds": {
+        "events": 6,
+        "http_fail": 0,
+        "main_mkts": 28,
+        "alt_mkts": 28,
+        "books": 6,
+        "players": 77,
+        "keys": 862,
+        "keys_over_only": 695,
+        "keys_few_books": 152,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 15
+      },
+      "nocons": {
+        "over_only": 499,
+        "few_books": 19,
+        "no_line": 223,
+        "no_player": 589
+      },
+      "ex": [
+        "xavier hutchinson 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "rashod bateman 5+ few_books {'over': 3, 'under': 1, 'pair': 1, 'books': 2}",
+        "tai felton 5+ few_books {'over': 4, 'under': 2, 'pair': 2, 'books': 2}",
+        "jamarr chase 40+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "kenyon sadiq 5+ no_line {'near': [9.5, 10.5, 12.5]}",
+        "brian thomas jr 5+ no_line {'near': [7.5, 9.5, 10.5]}"
+      ]
+    },
+    {
+      "t": "2026-11-29T20:00:23.771595Z",
+      "series": "KXNFLRSHYDS",
+      "stat": "rush_yds",
+      "odds": {
+        "events": 6,
+        "http_fail": 0,
+        "main_mkts": 29,
+        "alt_mkts": 28,
+        "books": 6,
+        "players": 35,
+        "keys": 348,
+        "keys_over_only": 271,
+        "keys_few_books": 71,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 6
+      },
+      "nocons": {
+        "no_line": 107,
+        "over_only": 174,
+        "no_player": 299,
+        "few_books": 7
+      },
+      "ex": [
+        "woody marks 5+ no_line {'near': [9.5, 11.5, 12.5]}",
+        "ameer abdullah 75+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "bijan robinson 155+ no_line {'near': [159.5, 169.5, 174.5]}",
+        "woody marks 10+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
+        "kc concepcion jr 25+ no_player {}",
+        "kc concepcion jr 20+ no_player {}"
       ]
     }
   ]
