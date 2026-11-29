@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-21T08:10:30.149638Z",
-      "dollars": 61.33
-    },
-    {
       "t": "2026-11-21T08:20:48.926400Z",
       "dollars": 61.33
     },
@@ -4799,24 +4795,13 @@
     {
       "t": "2026-11-29T16:10:41.423348Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-29T16:20:46.897449Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
-    {
-      "t": "2026-11-03T05:40:18.191454Z",
-      "ticker": "KXNBAGAME-26NOV02PHXGSW-GSW",
-      "title": "Golden State wins",
-      "side": "no",
-      "fair_prob": 0.748,
-      "market_price": 0.87,
-      "edge": -0.122,
-      "dollars": 2.61,
-      "contracts": 18,
-      "intended_dollars": 2.61,
-      "intended_contracts": 18,
-      "status": "skipped_same_event",
-      "note": ""
-    },
     {
       "t": "2026-11-03T05:50:15.431217Z",
       "ticker": "KXNBAGAME-26NOV02TORLAC-TOR",
@@ -9281,35 +9266,26 @@
       "intended_contracts": 5,
       "status": "skipped_already_held",
       "note": ""
+    },
+    {
+      "t": "2026-11-29T16:20:37.008351Z",
+      "ticker": "KXNFLGAME-26DEC06DETATL-DET",
+      "title": "Detroit wins",
+      "side": "no",
+      "fair_prob": 0.645,
+      "market_price": 0.7,
+      "edge": -0.055,
+      "dollars": 1.78,
+      "contracts": 5,
+      "intended_dollars": 1.78,
+      "intended_contracts": 5,
+      "status": "skipped_already_held",
+      "note": ""
     }
   ],
-  "updated_at": "2026-11-29T16:10:41.423715Z",
+  "updated_at": "2026-11-29T16:20:46.897650Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-29T12:01:17.041609Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC07DALSEA-DAL",
-      "title": "Dallas wins",
-      "event_ticker": "KXNFLGAME-26DEC07DALSEA",
-      "fair_prob": 0.292,
-      "market_price": 0.3,
-      "market_bid": 0.28,
-      "edge": -0.008,
-      "volume_fp": "15714.64"
-    },
-    {
-      "t": "2026-11-29T12:01:17.041843Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06BUFNE-NE",
-      "title": "New England wins",
-      "event_ticker": "KXNFLGAME-26DEC06BUFNE",
-      "fair_prob": 0.141,
-      "market_price": 0.13,
-      "market_bid": 0.12,
-      "edge": 0.011,
-      "volume_fp": "21641.41"
-    },
     {
       "t": "2026-11-29T12:01:17.041895Z",
       "category": "sports",
@@ -23676,6 +23652,30 @@
     },
     {
       "t": "2026-11-29T16:10:37.477798Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26NOV30-T69",
+      "title": "Will the maximum temperature be >69\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHAUS-26NOV30",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "0.00"
+    },
+    {
+      "t": "2026-11-29T16:20:42.439785Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26NOV30-T46",
+      "title": "Will the maximum temperature be >46\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHCHI-26NOV30",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "2.00"
+    },
+    {
+      "t": "2026-11-29T16:20:43.626172Z",
       "category": "weather",
       "ticker": "KXHIGHAUS-26NOV30-T69",
       "title": "Will the maximum temperature be >69\u00b0 on Nov 30, 2026?",
