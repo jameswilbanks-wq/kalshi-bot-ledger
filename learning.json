@@ -16,38 +16,6 @@
     "updated": "2026-11-28"
   },
   "legs": {
-    "KXNBAAST-26NOV17CHALAL-CHACWHITE3-4": {
-      "game": "KXNBAAST",
-      "player": "coby white",
-      "stat": "assists",
-      "p": 0.4331,
-      "t": "2026-11-18T06:00:41.147660Z",
-      "o": 1
-    },
-    "KXNBAAST-26NOV17CHALAL-CHABMILLER24-4": {
-      "game": "KXNBAAST",
-      "player": "brandon miller",
-      "stat": "assists",
-      "p": 0.4893,
-      "t": "2026-11-18T06:00:41.147674Z",
-      "o": 1
-    },
-    "KXNBAPTS-26NOV18WASTOR-WASTYOUNG3-15": {
-      "game": "KXNBAPTS",
-      "player": "trae young",
-      "stat": "points",
-      "p": 0.48,
-      "t": "2026-11-19T01:01:13.201284Z",
-      "o": 0
-    },
-    "KXNBAPTS-26NOV18MILMIA-MILJJAQUEZ24-15": {
-      "game": "KXNBAPTS",
-      "player": "jaime jaquez jr",
-      "stat": "points",
-      "p": 0.4813,
-      "t": "2026-11-19T01:01:13.201298Z",
-      "o": 0
-    },
     "KXNBAPTS-26NOV18CHIBKN-CHINPOWELL24-25": {
       "game": "KXNBAPTS",
       "player": "norman powell",
@@ -9520,6 +9488,34 @@
       "stat": "threes",
       "p": 0.4893,
       "t": "2026-11-29T00:01:06.204560Z"
+    },
+    "KXNBAREB-26NOV28BKNCHA-BKNMPORTER17-8": {
+      "game": "KXNBAREB",
+      "player": "michael porter jr",
+      "stat": "rebounds",
+      "p": 0.4193,
+      "t": "2026-11-29T01:01:10.904271Z"
+    },
+    "KXNBAREB-26NOV28BKNCHA-BKNDSHARPE20-10": {
+      "game": "KXNBAREB",
+      "player": "dayron sharpe",
+      "stat": "rebounds",
+      "p": 0.4286,
+      "t": "2026-11-29T01:01:10.904284Z"
+    },
+    "KXNBAAST-26NOV28BKNCHA-BKNJRANDLE30-4": {
+      "game": "KXNBAAST",
+      "player": "julius randle",
+      "stat": "assists",
+      "p": 0.5803,
+      "t": "2026-11-29T01:01:10.904291Z"
+    },
+    "KXNBA3PT-26NOV28BKNCHA-CHACWHITE3-5": {
+      "game": "KXNBA3PT",
+      "player": "coby white",
+      "stat": "threes",
+      "p": 0.4171,
+      "t": "2026-11-29T01:01:10.904293Z"
     }
   },
   "bets": [
@@ -12146,145 +12142,14 @@
   ],
   "credits": {
     "d": "2026-11-29",
-    "used": 16
+    "used": 24
   },
-  "updated_at": "2026-11-29T00:50:24.187940Z",
+  "updated_at": "2026-11-29T01:01:12.036789Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
   },
   "nocons": [
-    {
-      "t": "2026-11-26T20:01:02.275299Z",
-      "series": "KXNFLRECYDS",
-      "stat": "rec_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 6,
-        "alt_mkts": 5,
-        "books": 6,
-        "players": 14,
-        "keys": 178,
-        "keys_over_only": 149,
-        "keys_few_books": 24,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 5
-      },
-      "nocons": {
-        "over_only": 110,
-        "no_line": 38,
-        "no_player": 1466,
-        "few_books": 3
-      },
-      "ex": [
-        "dandre swift 80+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "luther burden iii 25+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "sam laporta 10+ no_line {'near': [14.5, 19.5, 24.5]}",
-        "jameson williams 15+ no_line {'near': [39.5, 49.5, 57.5]}",
-        "colston loveland 15+ no_player {}",
-        "colston loveland 20+ no_player {}"
-      ]
-    },
-    {
-      "t": "2026-11-26T20:01:02.275299Z",
-      "series": "KXNFLRSHYDS",
-      "stat": "rush_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 6,
-        "alt_mkts": 5,
-        "books": 6,
-        "players": 8,
-        "keys": 93,
-        "keys_over_only": 75,
-        "keys_few_books": 17,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 1
-      },
-      "nocons": {
-        "no_line": 12,
-        "over_only": 56,
-        "no_player": 648,
-        "few_books": 1
-      },
-      "ex": [
-        "kyle monangai 5+ no_line {'near': [9.5, 14.5, 17.5]}",
-        "caleb williams 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "kyle monangai 10+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
-        "sione vaki 5+ no_line {'near': [14.5, 17.5, 18.5]}",
-        "bam knight 80+ no_player {}",
-        "bam knight 70+ no_player {}"
-      ]
-    },
-    {
-      "t": "2026-11-26T21:01:03.309604Z",
-      "series": "KXNFLPASSYDS",
-      "stat": "pass_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 5,
-        "alt_mkts": 3,
-        "books": 5,
-        "players": 2,
-        "keys": 18,
-        "keys_over_only": 10,
-        "keys_few_books": 8,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "no_player": 197,
-        "no_line": 8,
-        "over_only": 9
-      },
-      "ex": [
-        "josh johnson 200+ no_player {}",
-        "josh johnson 150+ no_player {}",
-        "jared goff 400+ no_line {'near': [349.5, 324.5, 305.5]}",
-        "jared goff 350+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "jared goff 325+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "jared goff 250+ no_line {'near': [271.5, 272.5, 274.5]}"
-      ]
-    },
-    {
-      "t": "2026-11-26T21:01:03.309604Z",
-      "series": "KXNFLRECYDS",
-      "stat": "rec_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 4,
-        "alt_mkts": 3,
-        "books": 4,
-        "players": 14,
-        "keys": 106,
-        "keys_over_only": 84,
-        "keys_few_books": 18,
-        "keys_wide": 4,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "over_only": 72,
-        "no_line": 79,
-        "few_books": 3,
-        "no_player": 1466
-      },
-      "ex": [
-        "dandre swift 90+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "rome odunze 10+ no_line {'near': [36.5, 39.5, 49.5]}",
-        "dandre swift 85+ few_books {'over': 1, 'under': 1, 'pair': 1, 'books': 1}",
-        "dandre swift 80+ few_books {'over': 3, 'under': 1, 'pair': 1, 'books': 2}",
-        "luther burden iii 25+ no_line {'near': [49.5, 52.5, 55.5]}",
-        "colston loveland 15+ no_player {}"
-      ]
-    },
     {
       "t": "2026-11-26T21:01:03.309604Z",
       "series": "KXNFLRSHYDS",
@@ -14127,6 +13992,139 @@
         "dayron sharpe 3+ no_line {'near': [1.5, 0.5]}",
         "sion james 1+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}",
         "royce oneale 1+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}"
+      ]
+    },
+    {
+      "t": "2026-11-29T01:01:05.405677Z",
+      "series": "KXNBAPTS",
+      "stat": "points",
+      "odds": {
+        "events": 1,
+        "http_fail": 0,
+        "main_mkts": 5,
+        "alt_mkts": 5,
+        "books": 6,
+        "players": 14,
+        "keys": 118,
+        "keys_over_only": 99,
+        "keys_few_books": 14,
+        "keys_wide": 1,
+        "keys_dup_book": 0,
+        "priced": 4
+      },
+      "nocons": {
+        "over_only": 21,
+        "no_player": 144,
+        "no_line": 16,
+        "few_books": 2
+      },
+      "ex": [
+        "coby white 45+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
+        "coby white 40+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
+        "tj mcconnell 15+ no_player {}",
+        "tj mcconnell 10+ no_player {}",
+        "dayron sharpe 20+ no_line {'near': [17.5, 16.5, 15.5]}",
+        "coby white 30+ no_line {'near': [33.5, 34.5, 35.5]}"
+      ]
+    },
+    {
+      "t": "2026-11-29T01:01:05.405677Z",
+      "series": "KXNBAREB",
+      "stat": "rebounds",
+      "odds": {
+        "events": 1,
+        "http_fail": 0,
+        "main_mkts": 5,
+        "alt_mkts": 5,
+        "books": 6,
+        "players": 14,
+        "keys": 58,
+        "keys_over_only": 50,
+        "keys_few_books": 4,
+        "keys_wide": 1,
+        "keys_dup_book": 0,
+        "priced": 3
+      },
+      "nocons": {
+        "no_player": 155,
+        "over_only": 18,
+        "no_line": 28,
+        "few_books": 1
+      },
+      "ex": [
+        "tj mcconnell 6+ no_player {}",
+        "tj mcconnell 4+ no_player {}",
+        "dayron sharpe 14+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "michael porter jr 12+ no_line {'near': [10.5, 12.5, 9.5]}",
+        "naz reid 14+ no_line {'near': [6.5, 5.5, 4.5]}",
+        "royce oneale 4+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}"
+      ]
+    },
+    {
+      "t": "2026-11-29T01:01:05.405677Z",
+      "series": "KXNBAAST",
+      "stat": "assists",
+      "odds": {
+        "events": 1,
+        "http_fail": 0,
+        "main_mkts": 5,
+        "alt_mkts": 5,
+        "books": 6,
+        "players": 12,
+        "keys": 36,
+        "keys_over_only": 26,
+        "keys_few_books": 6,
+        "keys_wide": 2,
+        "keys_dup_book": 0,
+        "priced": 2
+      },
+      "nocons": {
+        "no_player": 129,
+        "no_line": 21,
+        "over_only": 10,
+        "few_books": 2
+      },
+      "ex": [
+        "tj mcconnell 8+ no_player {}",
+        "tj mcconnell 6+ no_player {}",
+        "dayron sharpe 10+ no_line {'near': [7.5, 6.5, 5.5]}",
+        "danny wolf 6+ no_line {'near': [2.5]}",
+        "grayson allen 4+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "mikel brown jr 6+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}"
+      ]
+    },
+    {
+      "t": "2026-11-29T01:01:05.405677Z",
+      "series": "KXNBA3PT",
+      "stat": "threes",
+      "odds": {
+        "events": 1,
+        "http_fail": 0,
+        "main_mkts": 3,
+        "alt_mkts": 5,
+        "books": 5,
+        "players": 13,
+        "keys": 33,
+        "keys_over_only": 26,
+        "keys_few_books": 5,
+        "keys_wide": 1,
+        "keys_dup_book": 0,
+        "priced": 1
+      },
+      "nocons": {
+        "over_only": 19,
+        "no_player": 175,
+        "no_line": 27,
+        "few_books": 3,
+        "wide_spread": 1
+      },
+      "ex": [
+        "coby white 6+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "tj mcconnell 4+ no_player {}",
+        "tj mcconnell 3+ no_player {}",
+        "michael porter jr 6+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "dayron sharpe 4+ no_line {'near': [0.5]}",
+        "dayron sharpe 3+ no_line {'near': [0.5]}"
       ]
     }
   ]
