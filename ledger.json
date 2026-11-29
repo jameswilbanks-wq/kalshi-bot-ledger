@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-21T08:00:44.211669Z",
-      "dollars": 61.33
-    },
-    {
       "t": "2026-11-21T08:10:30.149638Z",
       "dollars": 61.33
     },
@@ -4799,24 +4795,13 @@
     {
       "t": "2026-11-29T16:01:34.038727Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-29T16:10:41.423348Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
-    {
-      "t": "2026-11-03T05:40:18.191454Z",
-      "ticker": "KXNBAGAME-26NOV02PHXGSW-PHX",
-      "title": "Phoenix wins",
-      "side": "yes",
-      "fair_prob": 0.252,
-      "market_price": 0.14,
-      "edge": 0.112,
-      "dollars": 2.61,
-      "contracts": 18,
-      "intended_dollars": 2.61,
-      "intended_contracts": 18,
-      "status": "skipped_already_held",
-      "note": ""
-    },
     {
       "t": "2026-11-03T05:40:18.191454Z",
       "ticker": "KXNBAGAME-26NOV02PHXGSW-GSW",
@@ -9281,47 +9266,26 @@
       "intended_contracts": 5,
       "status": "skipped_already_held",
       "note": ""
+    },
+    {
+      "t": "2026-11-29T16:10:29.468100Z",
+      "ticker": "KXNFLGAME-26DEC06DETATL-DET",
+      "title": "Detroit wins",
+      "side": "no",
+      "fair_prob": 0.645,
+      "market_price": 0.7,
+      "edge": -0.055,
+      "dollars": 1.78,
+      "contracts": 5,
+      "intended_dollars": 1.78,
+      "intended_contracts": 5,
+      "status": "skipped_already_held",
+      "note": ""
     }
   ],
-  "updated_at": "2026-11-29T16:01:34.038987Z",
+  "updated_at": "2026-11-29T16:10:41.423715Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-29T11:50:27.282320Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV29MIACLE-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNBAGAME-26NOV29MIACLE",
-      "fair_prob": 0.506,
-      "market_price": 0.51,
-      "market_bid": 0.5,
-      "edge": -0.004,
-      "volume_fp": "112191.45"
-    },
-    {
-      "t": "2026-11-29T11:50:27.282390Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV29MIACLE-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNBAGAME-26NOV29MIACLE",
-      "fair_prob": 0.494,
-      "market_price": 0.51,
-      "market_bid": 0.5,
-      "edge": -0.016,
-      "volume_fp": "16616.27"
-    },
-    {
-      "t": "2026-11-29T12:01:17.041504Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC07DALSEA-SEA",
-      "title": "Seattle wins",
-      "event_ticker": "KXNFLGAME-26DEC07DALSEA",
-      "fair_prob": 0.708,
-      "market_price": 0.72,
-      "market_bid": 0.7,
-      "edge": -0.012,
-      "volume_fp": "3605.45"
-    },
     {
       "t": "2026-11-29T12:01:17.041609Z",
       "category": "sports",
@@ -23676,6 +23640,42 @@
     },
     {
       "t": "2026-11-29T16:01:30.171444Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26NOV30-T69",
+      "title": "Will the maximum temperature be >69\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHAUS-26NOV30",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "0.00"
+    },
+    {
+      "t": "2026-11-29T16:10:34.812953Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26NOV30-T64",
+      "title": "Will the maximum temperature be >64\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHNY-26NOV30",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "0.00"
+    },
+    {
+      "t": "2026-11-29T16:10:36.402116Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26NOV30-T46",
+      "title": "Will the maximum temperature be >46\u00b0 on Nov 30, 2026?",
+      "event_ticker": "KXHIGHCHI-26NOV30",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "2.00"
+    },
+    {
+      "t": "2026-11-29T16:10:37.477798Z",
       "category": "weather",
       "ticker": "KXHIGHAUS-26NOV30-T69",
       "title": "Will the maximum temperature be >69\u00b0 on Nov 30, 2026?",
