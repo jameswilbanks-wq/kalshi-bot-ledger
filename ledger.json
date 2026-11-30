@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-21T17:40:46.564581Z",
-      "dollars": 58.3
-    },
-    {
       "t": "2026-11-21T17:50:35.880729Z",
       "dollars": 58.3
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-30T01:40:35.331899Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-30T01:50:55.441591Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-30T01:40:35.331984Z",
+  "updated_at": "2026-11-30T01:50:55.441922Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-29T18:00:50.585658Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26NOV29NYJMIA-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNFLGAME-26NOV29NYJMIA",
-      "fair_prob": 0.277,
-      "market_price": 0.28,
-      "market_bid": 0.27,
-      "edge": -0.003,
-      "volume_fp": "454524.46"
-    },
-    {
-      "t": "2026-11-29T18:00:50.585730Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26NOV29NYGIND-NYG",
-      "title": "New York G wins",
-      "event_ticker": "KXNFLGAME-26NOV29NYGIND",
-      "fair_prob": 0.646,
-      "market_price": 0.65,
-      "market_bid": 0.64,
-      "edge": -0.004,
-      "volume_fp": "905771.56"
-    },
     {
       "t": "2026-11-29T18:00:50.585778Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.77,
       "edge": -0.011,
       "volume_fp": "100693.63"
+    },
+    {
+      "t": "2026-11-30T01:50:49.173157Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26NOV29MINSAC-SAC",
+      "title": "Sacramento wins",
+      "event_ticker": "KXNBAGAME-26NOV29MINSAC",
+      "fair_prob": 0.231,
+      "market_price": 0.24,
+      "market_bid": 0.22,
+      "edge": -0.009,
+      "volume_fp": "280308.09"
+    },
+    {
+      "t": "2026-11-30T01:50:49.173227Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26NOV29MINSAC-MIN",
+      "title": "Minnesota wins",
+      "event_ticker": "KXNBAGAME-26NOV29MINSAC",
+      "fair_prob": 0.769,
+      "market_price": 0.78,
+      "market_bid": 0.77,
+      "edge": -0.011,
+      "volume_fp": "118594.21"
     }
   ]
 }
