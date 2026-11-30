@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-21T18:20:33.799051Z",
-      "dollars": 58.3
-    },
-    {
       "t": "2026-11-21T18:30:51.486393Z",
       "dollars": 58.3
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-30T02:20:30.607030Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-30T02:30:42.801812Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-30T02:20:30.607127Z",
+  "updated_at": "2026-11-30T02:30:42.802017Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-29T18:10:20.718429Z",
-      "category": "weather",
-      "ticker": "KXHIGHCHI-26NOV30-T46",
-      "title": "Will the maximum temperature be >46\u00b0 on Nov 30, 2026?",
-      "event_ticker": "KXHIGHCHI-26NOV30",
-      "fair_prob": 0.091,
-      "market_price": 0.01,
-      "market_bid": 0.0,
-      "edge": 0.081,
-      "volume_fp": "62.00"
-    },
-    {
-      "t": "2026-11-29T18:10:21.794609Z",
-      "category": "weather",
-      "ticker": "KXHIGHAUS-26NOV30-T69",
-      "title": "Will the maximum temperature be >69\u00b0 on Nov 30, 2026?",
-      "event_ticker": "KXHIGHAUS-26NOV30",
-      "fair_prob": 0.133,
-      "market_price": 0.01,
-      "market_bid": 0.0,
-      "edge": 0.123,
-      "volume_fp": "38.38"
-    },
     {
       "t": "2026-11-29T18:10:23.729477Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.76,
       "edge": -0.004,
       "volume_fp": "190758.36"
+    },
+    {
+      "t": "2026-11-30T02:30:36.215623Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-OKC",
+      "title": "Oklahoma City wins",
+      "event_ticker": "KXNBAGAME-26NOV30OKCBKN",
+      "fair_prob": 0.7,
+      "market_price": 0.74,
+      "market_bid": 0.73,
+      "edge": -0.04,
+      "volume_fp": "2392.16"
+    },
+    {
+      "t": "2026-11-30T02:30:36.215696Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26NOV30OKCBKN-BKN",
+      "title": "Brooklyn wins",
+      "event_ticker": "KXNBAGAME-26NOV30OKCBKN",
+      "fair_prob": 0.3,
+      "market_price": 0.28,
+      "market_bid": 0.27,
+      "edge": 0.02,
+      "volume_fp": "2321.00"
     }
   ]
 }
