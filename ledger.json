@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-22T13:01:17.130462Z",
-      "dollars": 60.79
-    },
-    {
       "t": "2026-11-22T13:10:23.700394Z",
       "dollars": 60.79
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-30T21:00:52.399909Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-30T21:10:59.513368Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,21 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-30T21:00:52.400223Z",
+  "updated_at": "2026-11-30T21:10:59.513630Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-30T14:00:40.878734Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV30BOSDAL-BOS",
-      "title": "Boston wins",
-      "event_ticker": "KXNBAGAME-26NOV30BOSDAL",
-      "fair_prob": 0.567,
-      "market_price": 0.58,
-      "market_bid": 0.57,
-      "edge": -0.013,
-      "volume_fp": "28933.73"
-    },
     {
       "t": "2026-11-30T14:20:43.081450Z",
       "category": "sports",
@@ -23685,6 +23673,18 @@
       "market_bid": 0.56,
       "edge": -0.02,
       "volume_fp": "99764.74"
+    },
+    {
+      "t": "2026-11-30T21:10:48.067364Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC01-T51",
+      "title": "Will the maximum temperature be >51\u00b0 on Dec 1, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "fair_prob": 0.187,
+      "market_price": 0.04,
+      "market_bid": 0.03,
+      "edge": 0.147,
+      "volume_fp": "712.29"
     }
   ]
 }
