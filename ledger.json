@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-22T09:30:50.726488Z",
-      "dollars": 60.79
-    },
-    {
       "t": "2026-11-22T09:40:41.746478Z",
       "dollars": 60.79
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-11-30T17:31:04.557950Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-11-30T17:40:39.356910Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-11-30T17:31:04.558156Z",
+  "updated_at": "2026-11-30T17:40:39.357150Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-11-30T11:01:04.704832Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV30LALHOU-LAL",
-      "title": "Los Angeles L wins",
-      "event_ticker": "KXNBAGAME-26NOV30LALHOU",
-      "fair_prob": 0.32,
-      "market_price": 0.33,
-      "market_bid": 0.31,
-      "edge": -0.01,
-      "volume_fp": "212601.86"
-    },
-    {
-      "t": "2026-11-30T11:01:04.704872Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26NOV30LALHOU-HOU",
-      "title": "Houston wins",
-      "event_ticker": "KXNBAGAME-26NOV30LALHOU",
-      "fair_prob": 0.68,
-      "market_price": 0.68,
-      "market_bid": 0.67,
-      "edge": 0.0,
-      "volume_fp": "60086.99"
-    },
     {
       "t": "2026-11-30T11:01:04.704912Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.57,
       "edge": -0.017,
       "volume_fp": "37895.64"
+    },
+    {
+      "t": "2026-11-30T17:40:28.512836Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC01-T51",
+      "title": "Will the maximum temperature be >51\u00b0 on Dec 1, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC01",
+      "fair_prob": 0.133,
+      "market_price": 0.04,
+      "market_bid": 0.03,
+      "edge": 0.093,
+      "volume_fp": "58.18"
+    },
+    {
+      "t": "2026-11-30T17:40:31.513993Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26NOV30H1600-T26726.39",
+      "title": "Will the NASDAQ-100 be above 26726.39 on Nov 30, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26NOV30H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.97,
+      "market_bid": 0.9,
+      "edge": -0.95,
+      "volume_fp": "474.28"
     }
   ]
 }
