@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-23T14:00:50.861015Z",
-      "dollars": 66.28
-    },
-    {
       "t": "2026-11-23T14:10:47.134729Z",
       "dollars": 66.28
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-01T22:00:40.512787Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-01T22:10:48.371884Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,21 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-01T22:00:40.512922Z",
+  "updated_at": "2026-12-01T22:10:48.372194Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-01T18:01:48.996329Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC01IOWAPUR-IOWA",
-      "title": "Iowa wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC01IOWAPUR",
-      "fair_prob": 0.454,
-      "market_price": 0.45,
-      "market_bid": 0.44,
-      "edge": 0.004,
-      "volume_fp": "25543.59"
-    },
     {
       "t": "2026-12-01T18:01:48.999493Z",
       "category": "sports",
@@ -23685,6 +23673,18 @@
       "market_bid": 0.56,
       "edge": 0.017,
       "volume_fp": "129362.42"
+    },
+    {
+      "t": "2026-12-01T22:10:40.693756Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC02-T82",
+      "title": "Will the maximum temperature be >82\u00b0 on Dec 2, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC02",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "0.00"
     }
   ]
 }
