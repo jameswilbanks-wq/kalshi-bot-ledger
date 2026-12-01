@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-23T08:01:28.352161Z",
-      "dollars": 66.28
-    },
-    {
       "t": "2026-11-23T08:10:42.628982Z",
       "dollars": 66.28
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-01T16:00:48.463377Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-01T16:10:53.268436Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,45 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-01T16:00:48.463913Z",
+  "updated_at": "2026-12-01T16:10:53.268784Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-01T11:20:33.216143Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
-      "title": "Dallas wins",
-      "event_ticker": "KXNBAGAME-26DEC04SASDAL",
-      "fair_prob": 0.269,
-      "market_price": 0.28,
-      "market_bid": 0.25,
-      "edge": -0.011,
-      "volume_fp": "213.07"
-    },
-    {
-      "t": "2026-12-01T11:20:33.216362Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC05MEMPOR-POR",
-      "title": "Portland wins",
-      "event_ticker": "KXNBAGAME-26DEC05MEMPOR",
-      "fair_prob": 0.66,
-      "market_price": 0.67,
-      "market_bid": 0.65,
-      "edge": -0.01,
-      "volume_fp": "21.25"
-    },
-    {
-      "t": "2026-12-01T11:20:33.216448Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC05MEMPOR-MEM",
-      "title": "Memphis wins",
-      "event_ticker": "KXNBAGAME-26DEC05MEMPOR",
-      "fair_prob": 0.34,
-      "market_price": 0.35,
-      "market_bid": 0.33,
-      "edge": -0.01,
-      "volume_fp": "72.45"
-    },
     {
       "t": "2026-12-01T11:20:33.216502Z",
       "category": "sports",
@@ -23685,6 +23649,42 @@
       "market_bid": 0.58,
       "edge": -0.012,
       "volume_fp": "77741.67"
+    },
+    {
+      "t": "2026-12-01T16:10:42.990605Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC02-T55",
+      "title": "Will the maximum temperature be >55\u00b0 on Dec 2, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC02",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "720.00"
+    },
+    {
+      "t": "2026-12-01T16:10:44.534062Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC02-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 2, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "0.00"
+    },
+    {
+      "t": "2026-12-01T16:10:45.603614Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC02-T82",
+      "title": "Will the maximum temperature be >82\u00b0 on Dec 2, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC02",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "0.00"
     }
   ]
 }
