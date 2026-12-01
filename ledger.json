@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-23T11:20:30.294550Z",
-      "dollars": 66.28
-    },
-    {
       "t": "2026-11-23T11:30:27.338555Z",
       "dollars": 66.28
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-01T19:20:46.863854Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-01T19:30:39.821688Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-01T19:20:46.863956Z",
+  "updated_at": "2026-12-01T19:30:39.821983Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-01T15:01:19.507249Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC05MEMPOR-MEM",
-      "title": "Memphis wins",
-      "event_ticker": "KXNBAGAME-26DEC05MEMPOR",
-      "fair_prob": 0.34,
-      "market_price": 0.35,
-      "market_bid": 0.33,
-      "edge": -0.01,
-      "volume_fp": "209.09"
-    },
-    {
-      "t": "2026-12-01T15:01:19.507330Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC05BOSDET-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNBAGAME-26DEC05BOSDET",
-      "fair_prob": 0.401,
-      "market_price": 0.42,
-      "market_bid": 0.4,
-      "edge": -0.019,
-      "volume_fp": "1091.02"
-    },
     {
       "t": "2026-12-01T15:01:19.507431Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.58,
       "edge": 0.0,
       "volume_fp": "94218.06"
+    },
+    {
+      "t": "2026-12-01T19:30:31.168897Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC02-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 2, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC02",
+      "fair_prob": 0.06,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.05,
+      "volume_fp": "60.00"
+    },
+    {
+      "t": "2026-12-01T19:30:32.247986Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC02-T82",
+      "title": "Will the maximum temperature be >82\u00b0 on Dec 2, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC02",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "0.00"
     }
   ]
 }
