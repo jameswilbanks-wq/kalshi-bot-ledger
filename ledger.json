@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-24T15:01:31.171054Z",
-      "dollars": 67.19
-    },
-    {
       "t": "2026-11-24T15:10:39.147157Z",
       "dollars": 67.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-02T23:00:50.438140Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-02T23:10:49.720868Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,33 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-02T23:00:50.438378Z",
+  "updated_at": "2026-12-02T23:10:49.720965Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-02T20:20:47.944274Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC02MEMDET-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNBAGAME-26DEC02MEMDET",
-      "fair_prob": 0.6,
-      "market_price": 0.6,
-      "market_bid": 0.59,
-      "edge": 0.0,
-      "volume_fp": "173863.96"
-    },
-    {
-      "t": "2026-12-02T20:20:47.944318Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC02ORLDAL-ORL",
-      "title": "Orlando wins",
-      "event_ticker": "KXNBAGAME-26DEC02ORLDAL",
-      "fair_prob": 0.474,
-      "market_price": 0.48,
-      "market_bid": 0.47,
-      "edge": -0.006,
-      "volume_fp": "23468.14"
-    },
     {
       "t": "2026-12-02T20:20:47.944359Z",
       "category": "sports",
@@ -23685,6 +23661,30 @@
       "market_bid": 0.87,
       "edge": -0.027,
       "volume_fp": "18963.18"
+    },
+    {
+      "t": "2026-12-02T23:10:41.147157Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC03-T64",
+      "title": "Will the maximum temperature be >64\u00b0 on Dec 3, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC03",
+      "fair_prob": 0.038,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.028,
+      "volume_fp": "61.00"
+    },
+    {
+      "t": "2026-12-02T23:10:42.261759Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC03-T84",
+      "title": "Will the maximum temperature be >84\u00b0 on Dec 3, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC03",
+      "fair_prob": 0.06,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.05,
+      "volume_fp": "157.81"
     }
   ]
 }
