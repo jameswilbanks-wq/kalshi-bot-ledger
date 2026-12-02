@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-24T06:30:50.596922Z",
-      "dollars": 67.19
-    },
-    {
       "t": "2026-11-24T06:40:46.660620Z",
       "dollars": 67.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-02T14:30:32.964376Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-02T14:40:39.206003Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,21 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-02T14:30:32.964649Z",
+  "updated_at": "2026-12-02T14:40:39.206273Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-02T12:00:41.703343Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06CINCLE-CIN",
-      "title": "Cincinnati wins",
-      "event_ticker": "KXNFLGAME-26DEC06CINCLE",
-      "fair_prob": 0.726,
-      "market_price": 0.75,
-      "market_bid": 0.74,
-      "edge": -0.024,
-      "volume_fp": "35915.52"
-    },
     {
       "t": "2026-12-02T12:00:41.703413Z",
       "category": "sports",
@@ -23685,6 +23673,18 @@
       "market_bid": 0.86,
       "edge": -0.016,
       "volume_fp": "18438.01"
+    },
+    {
+      "t": "2026-12-02T14:40:31.570634Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC02H1600-T27523.77",
+      "title": "Will the NASDAQ-100 be above 27523.77 on Dec 2, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC02H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.29,
+      "market_bid": 0.16,
+      "edge": -0.27,
+      "volume_fp": "249.89"
     }
   ]
 }
