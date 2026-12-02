@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-24T06:01:32.373940Z",
-      "dollars": 67.19
-    },
-    {
       "t": "2026-11-24T06:10:34.353474Z",
       "dollars": 67.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-02T14:00:48.606268Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-02T14:10:49.548490Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,21 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-02T14:00:48.606488Z",
+  "updated_at": "2026-12-02T14:10:49.548781Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-02T11:40:44.974532Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC02BKNOKC-BKN",
-      "title": "Brooklyn wins",
-      "event_ticker": "KXNBAGAME-26DEC02BKNOKC",
-      "fair_prob": 0.178,
-      "market_price": 0.18,
-      "market_bid": 0.17,
-      "edge": -0.002,
-      "volume_fp": "114551.67"
-    },
     {
       "t": "2026-12-02T11:40:44.974577Z",
       "category": "sports",
@@ -23685,6 +23673,18 @@
       "market_bid": 0.86,
       "edge": -0.016,
       "volume_fp": "18434.60"
+    },
+    {
+      "t": "2026-12-02T14:10:42.400602Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC02H1600-T27523.77",
+      "title": "Will the NASDAQ-100 be above 27523.77 on Dec 2, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC02H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.42,
+      "market_bid": 0.28,
+      "edge": -0.4,
+      "volume_fp": "102.33"
     }
   ]
 }
