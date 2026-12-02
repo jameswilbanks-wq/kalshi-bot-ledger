@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-24T10:30:52.183225Z",
-      "dollars": 67.19
-    },
-    {
       "t": "2026-11-24T10:40:16.992578Z",
       "dollars": 67.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-02T18:30:40.484208Z",
       "dollars": 68.38
+    },
+    {
+      "t": "2026-12-02T18:40:31.676211Z",
+      "dollars": 68.38
     }
   ],
   "decisions": [
@@ -9283,21 +9283,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-02T18:30:40.484487Z",
+  "updated_at": "2026-12-02T18:40:31.676317Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-02T16:30:48.896062Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC04JVSTLIB-LIB",
-      "title": "Liberty wins",
-      "event_ticker": "KXNCAAFGAME-26DEC04JVSTLIB",
-      "fair_prob": 0.811,
-      "market_price": 0.82,
-      "market_bid": 0.81,
-      "edge": -0.009,
-      "volume_fp": "11511.05"
-    },
     {
       "t": "2026-12-02T16:30:48.896295Z",
       "category": "sports",
@@ -23685,6 +23673,18 @@
       "market_bid": 0.0,
       "edge": 0.05,
       "volume_fp": "60.00"
+    },
+    {
+      "t": "2026-12-02T18:40:22.527428Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC03-T84",
+      "title": "Will the maximum temperature be >84\u00b0 on Dec 3, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC03",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "0.00"
     }
   ]
 }
