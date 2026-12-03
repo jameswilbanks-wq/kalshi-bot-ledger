@@ -1,7 +1,7 @@
 {
   "params": {
     "rho": 0.1,
-    "leg_haircut": 0.9721,
+    "leg_haircut": 0.9692,
     "cfb_haircut": 0.03,
     "props_tier": 0,
     "cfb_tier": 0,
@@ -13,7 +13,7 @@
     "long_enabled": true,
     "nba80_tier": 0,
     "nba80_enabled": true,
-    "updated": "2026-12-02"
+    "updated": "2026-12-03"
   },
   "legs": {
     "KXNBAREB-26NOV22BOSGSW-GSWBPODZIEMSKI2-6": {
@@ -6261,91 +6261,104 @@
       "player": "christian braun",
       "stat": "assists",
       "p": 0.2766,
-      "t": "2026-11-30T01:01:12.875620Z"
+      "t": "2026-11-30T01:01:12.875620Z",
+      "o": 1
     },
     "KXNBA3PT-26NOV29NOPPOR-PORJHOLIDAY5-1": {
       "game": "KXNBA3PT",
       "player": "jrue holiday",
       "stat": "threes",
       "p": 0.6463,
-      "t": "2026-11-30T01:01:12.875623Z"
+      "t": "2026-11-30T01:01:12.875623Z",
+      "o": 1
     },
     "KXNBA3PT-26NOV29NOPPOR-NOPTMURPHY25-5": {
       "game": "KXNBA3PT",
       "player": "trey murphy iii",
       "stat": "threes",
       "p": 0.4536,
-      "t": "2026-11-30T01:01:12.875625Z"
+      "t": "2026-11-30T01:01:12.875625Z",
+      "o": 0
     },
     "KXNBA3PT-26NOV29NOPPOR-NOPJFEARS0-2": {
       "game": "KXNBA3PT",
       "player": "jeremiah fears",
       "stat": "threes",
       "p": 0.278,
-      "t": "2026-11-30T01:01:12.875628Z"
+      "t": "2026-11-30T01:01:12.875628Z",
+      "o": 0
     },
     "KXNBAPTS-26NOV29LACGSW-LACKDUNN8-5": {
       "game": "KXNBAPTS",
       "player": "kris dunn",
       "stat": "points",
       "p": 0.4953,
-      "t": "2026-11-30T02:00:25.734234Z"
+      "t": "2026-11-30T02:00:25.734234Z",
+      "o": 1
     },
     "KXNBAPTS-26NOV29LACGSW-GSWDMELTON8-10": {
       "game": "KXNBAPTS",
       "player": "deanthony melton",
       "stat": "points",
       "p": 0.4688,
-      "t": "2026-11-30T02:00:25.734244Z"
+      "t": "2026-11-30T02:00:25.734244Z",
+      "o": 0
     },
     "KXNBAREB-26NOV29LACGSW-LACBINGRAMSF-6": {
       "game": "KXNBAREB",
       "player": "brandon ingram",
       "stat": "rebounds",
       "p": 0.52,
-      "t": "2026-11-30T02:00:25.734248Z"
+      "t": "2026-11-30T02:00:25.734248Z",
+      "o": 1
     },
     "KXNBAREB-26NOV29LACGSW-GSWDGREEN23-6": {
       "game": "KXNBAREB",
       "player": "draymond green",
       "stat": "rebounds",
       "p": 0.4316,
-      "t": "2026-11-30T02:00:25.734251Z"
+      "t": "2026-11-30T02:00:25.734251Z",
+      "o": 0
     },
     "KXNBAREB-26NOV29LACGSW-GSWCBASSEY28-8": {
       "game": "KXNBAREB",
       "player": "charles bassey",
       "stat": "rebounds",
       "p": 0.4866,
-      "t": "2026-11-30T02:00:25.734254Z"
+      "t": "2026-11-30T02:00:25.734254Z",
+      "o": 1
     },
     "KXNBAREB-26NOV29LACGSW-GSWBPODZIEMSKI2-6": {
       "game": "KXNBAREB",
       "player": "brandin podziemski",
       "stat": "rebounds",
       "p": 0.4241,
-      "t": "2026-11-30T02:00:25.734256Z"
+      "t": "2026-11-30T02:00:25.734256Z",
+      "o": 0
     },
     "KXNBAAST-26NOV29LACGSW-GSWDMELTON8-4": {
       "game": "KXNBAAST",
       "player": "deanthony melton",
       "stat": "assists",
       "p": 0.4695,
-      "t": "2026-11-30T02:00:25.734259Z"
+      "t": "2026-11-30T02:00:25.734259Z",
+      "o": 1
     },
     "KXNBAAST-26NOV29LACGSW-GSWDGREEN23-4": {
       "game": "KXNBAAST",
       "player": "draymond green",
       "stat": "assists",
       "p": 0.5174,
-      "t": "2026-11-30T02:00:25.734262Z"
+      "t": "2026-11-30T02:00:25.734262Z",
+      "o": 0
     },
     "KXNBAAST-26NOV29LACGSW-GSWBPODZIEMSKI2-4": {
       "game": "KXNBAAST",
       "player": "brandin podziemski",
       "stat": "assists",
       "p": 0.5954,
-      "t": "2026-11-30T02:00:25.734266Z"
+      "t": "2026-11-30T02:00:25.734266Z",
+      "o": 0
     },
     "KXNBA3PT-26NOV29LACGSW-LACRHACHIMURA28-3": {
       "game": "KXNBA3PT",
@@ -12201,13 +12214,109 @@
           "918 legs obs=0.468 pred=0.490"
         ]
       }
+    },
+    {
+      "d": "2026-12-03",
+      "settled": {
+        "legs": 13,
+        "bets": 0,
+        "calls": 14
+      },
+      "combo_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "combo_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "cfb_live": {
+        "n": 5,
+        "wins": 5,
+        "stake": 8.87,
+        "pnl": 3.94,
+        "roi": 0.44458850056369786,
+        "pred": 0.9321999999999999
+      },
+      "cfb_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "legs_settled": 793,
+      "params": {
+        "rho": 0.1,
+        "leg_haircut": 0.9692,
+        "cfb_haircut": 0.03,
+        "props_tier": 0,
+        "cfb_tier": 0,
+        "cfbp_tier": 0,
+        "props_enabled": true,
+        "cfb_enabled": true,
+        "cfbp_enabled": true,
+        "long_tier": 0,
+        "long_enabled": true,
+        "nba80_tier": 0,
+        "nba80_enabled": true,
+        "updated": "2026-12-03"
+      },
+      "changes": {
+        "leg_haircut": [
+          0.9721,
+          0.9692,
+          "793 legs obs=0.470 pred=0.489"
+        ]
+      }
     }
   ],
   "credits": {
     "d": "2026-12-03",
     "used": 184
   },
-  "updated_at": "2026-12-03T08:50:43.497429Z",
+  "updated_at": "2026-12-03T09:00:24.687010Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
