@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-25T13:40:32.630483Z",
-      "dollars": 65.19
-    },
-    {
       "t": "2026-11-25T13:50:47.499080Z",
       "dollars": 65.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-03T21:40:45.583212Z",
       "dollars": 65.0
+    },
+    {
+      "t": "2026-12-03T21:50:33.550962Z",
+      "dollars": 65.0
     }
   ],
   "decisions": [
@@ -9285,21 +9285,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-03T21:40:45.583931Z",
+  "updated_at": "2026-12-03T21:50:33.551202Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-03T18:40:26.842726Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06CINCLE-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNFLGAME-26DEC06CINCLE",
-      "fair_prob": 0.249,
-      "market_price": 0.26,
-      "market_bid": 0.25,
-      "edge": -0.011,
-      "volume_fp": "111137.97"
-    },
     {
       "t": "2026-12-03T18:40:26.842766Z",
       "category": "sports",
@@ -23687,6 +23675,18 @@
       "market_bid": 0.87,
       "edge": -0.029,
       "volume_fp": "21552.02"
+    },
+    {
+      "t": "2026-12-03T21:50:22.892503Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC04-T63",
+      "title": "Will the maximum temperature be >63\u00b0 on Dec 4, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC04",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "361.00"
     }
   ]
 }
