@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-26T08:50:33.388537Z",
-      "dollars": 69.19
-    },
-    {
       "t": "2026-11-26T09:01:05.893022Z",
       "dollars": 69.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-04T16:40:35.933782Z",
       "dollars": 65.0
+    },
+    {
+      "t": "2026-12-04T16:50:54.126697Z",
+      "dollars": 65.0
     }
   ],
   "decisions": [
@@ -9285,21 +9285,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-04T16:40:35.934027Z",
+  "updated_at": "2026-12-04T16:50:54.126797Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-04T13:10:22.826866Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC06SFNYG-NYG",
-      "title": "New York G wins",
-      "event_ticker": "KXNFLGAME-26DEC06SFNYG",
-      "fair_prob": 0.279,
-      "market_price": 0.28,
-      "market_bid": 0.27,
-      "edge": -0.001,
-      "volume_fp": "602511.46"
-    },
     {
       "t": "2026-12-04T13:10:22.826915Z",
       "category": "sports",
@@ -23687,6 +23675,18 @@
       "market_bid": 0.48,
       "edge": -0.012,
       "volume_fp": "78510.67"
+    },
+    {
+      "t": "2026-12-04T16:50:44.191145Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC05-T72",
+      "title": "Will the maximum temperature be >72\u00b0 on Dec 5, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC05",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "302.00"
     }
   ]
 }
