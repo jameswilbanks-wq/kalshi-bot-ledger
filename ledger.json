@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-26T12:10:37.904572Z",
-      "dollars": 69.12
-    },
-    {
       "t": "2026-11-26T12:20:31.998975Z",
       "dollars": 69.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-04T20:01:31.410905Z",
       "dollars": 65.0
+    },
+    {
+      "t": "2026-12-04T20:10:53.595735Z",
+      "dollars": 65.0
     }
   ],
   "decisions": [
@@ -9285,45 +9285,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-04T20:01:31.411075Z",
+  "updated_at": "2026-12-04T20:10:53.596108Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-04T17:20:53.577162Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC05UNTUTSA-UNT",
-      "title": "North Texas wins",
-      "event_ticker": "KXNCAAFGAME-26DEC05UNTUTSA",
-      "fair_prob": 0.361,
-      "market_price": 0.37,
-      "market_bid": 0.36,
-      "edge": -0.009,
-      "volume_fp": "22440.52"
-    },
-    {
-      "t": "2026-12-04T17:20:53.578767Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC04LTGASO-LT",
-      "title": "Louisiana Tech wins",
-      "event_ticker": "KXNCAAFGAME-26DEC04LTGASO",
-      "fair_prob": 0.398,
-      "market_price": 0.39,
-      "market_bid": 0.38,
-      "edge": 0.008,
-      "volume_fp": "56940.40"
-    },
-    {
-      "t": "2026-12-04T17:20:53.578992Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC04LTGASO-GASO",
-      "title": "Georgia Southern wins",
-      "event_ticker": "KXNCAAFGAME-26DEC04LTGASO",
-      "fair_prob": 0.602,
-      "market_price": 0.62,
-      "market_bid": 0.61,
-      "edge": -0.018,
-      "volume_fp": "225395.39"
-    },
     {
       "t": "2026-12-04T17:20:53.579269Z",
       "category": "sports",
@@ -23687,6 +23651,42 @@
       "market_bid": 0.87,
       "edge": -0.022,
       "volume_fp": "108360.36"
+    },
+    {
+      "t": "2026-12-04T20:10:44.316197Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC05-T59",
+      "title": "Will the maximum temperature be >59\u00b0 on Dec 5, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC05",
+      "fair_prob": 0.06,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.04,
+      "volume_fp": "98.01"
+    },
+    {
+      "t": "2026-12-04T20:10:45.366998Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC05-T88",
+      "title": "Will the maximum temperature be >88\u00b0 on Dec 5, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC05",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "1.00"
+    },
+    {
+      "t": "2026-12-04T20:10:46.022859Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC04H1600-T27610.99",
+      "title": "Will the NASDAQ-100 be above 27610.99 on Dec 4, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC04H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.09,
+      "market_bid": 0.0,
+      "edge": -0.07,
+      "volume_fp": "591.19"
     }
   ]
 }
