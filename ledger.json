@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-26T07:31:09.480918Z",
-      "dollars": 69.19
-    },
-    {
       "t": "2026-11-26T07:40:34.887347Z",
       "dollars": 69.19
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-04T15:20:40.082356Z",
       "dollars": 65.0
+    },
+    {
+      "t": "2026-12-04T15:30:31.076142Z",
+      "dollars": 65.0
     }
   ],
   "decisions": [
@@ -9285,45 +9285,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-04T15:20:40.082612Z",
+  "updated_at": "2026-12-04T15:30:31.076375Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-04T11:50:22.119239Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC04SDSUBSU-BSU",
-      "title": "Boise St. wins",
-      "event_ticker": "KXNCAAFGAME-26DEC04SDSUBSU",
-      "fair_prob": 0.856,
-      "market_price": 0.88,
-      "market_bid": 0.87,
-      "edge": -0.024,
-      "volume_fp": "27003.12"
-    },
-    {
-      "t": "2026-12-04T12:01:26.556377Z",
-      "category": "sports",
-      "ticker": "KXLALIGAGAME-26DEC06OSAELC-TIE",
-      "title": "Tie is the result",
-      "event_ticker": "KXLALIGAGAME-26DEC06OSAELC",
-      "fair_prob": 0.274,
-      "market_price": 0.28,
-      "market_bid": 0.26,
-      "edge": -0.006,
-      "volume_fp": "33.61"
-    },
-    {
-      "t": "2026-12-04T12:01:26.556589Z",
-      "category": "sports",
-      "ticker": "KXLALIGAGAME-26DEC06OSAELC-OSA",
-      "title": "Osasuna wins",
-      "event_ticker": "KXLALIGAGAME-26DEC06OSAELC",
-      "fair_prob": 0.466,
-      "market_price": 0.48,
-      "market_bid": 0.47,
-      "edge": -0.014,
-      "volume_fp": "1040.74"
-    },
     {
       "t": "2026-12-04T12:01:26.556758Z",
       "category": "sports",
@@ -23687,6 +23651,42 @@
       "market_bid": 0.87,
       "edge": -0.021,
       "volume_fp": "88781.28"
+    },
+    {
+      "t": "2026-12-04T15:30:19.931873Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC05-T72",
+      "title": "Will the maximum temperature be >72\u00b0 on Dec 5, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC05",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "302.00"
+    },
+    {
+      "t": "2026-12-04T15:30:21.483630Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC05-T59",
+      "title": "Will the maximum temperature be >59\u00b0 on Dec 5, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC05",
+      "fair_prob": 0.091,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.071,
+      "volume_fp": "5.00"
+    },
+    {
+      "t": "2026-12-04T15:30:22.547599Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC05-T88",
+      "title": "Will the maximum temperature be >88\u00b0 on Dec 5, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC05",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "1.00"
     }
   ]
 }
