@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-27T11:20:32.720380Z",
-      "dollars": 73.12
-    },
-    {
       "t": "2026-11-27T11:30:52.770108Z",
       "dollars": 73.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-05T19:10:33.871371Z",
       "dollars": 62.89
+    },
+    {
+      "t": "2026-12-05T19:20:42.414219Z",
+      "dollars": 62.89
     }
   ],
   "decisions": [
@@ -9286,21 +9286,9 @@
       "note": "order_id=01a246b9-3e78-7905-82f5-afdd0a0f58d0 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-05T19:10:33.871628Z",
+  "updated_at": "2026-12-05T19:20:42.414323Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-05T16:30:29.747863Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
-      "title": "Milwaukee wins",
-      "event_ticker": "KXNBAGAME-26DEC06MILUTA",
-      "fair_prob": 0.421,
-      "market_price": 0.43,
-      "market_bid": 0.42,
-      "edge": -0.009,
-      "volume_fp": "24784.31"
-    },
     {
       "t": "2026-12-05T16:30:29.748036Z",
       "category": "sports",
@@ -23688,6 +23676,18 @@
       "market_bid": 0.25,
       "edge": -0.001,
       "volume_fp": "3703958.69"
+    },
+    {
+      "t": "2026-12-05T19:20:31.382491Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC06-T61",
+      "title": "Will the maximum temperature be >61\u00b0 on Dec 6, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC06",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "362.00"
     }
   ]
 }
