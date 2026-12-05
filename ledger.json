@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-27T10:50:32.028059Z",
-      "dollars": 73.12
-    },
-    {
       "t": "2026-11-27T11:01:04.221971Z",
       "dollars": 73.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-05T18:40:51.500823Z",
       "dollars": 62.89
+    },
+    {
+      "t": "2026-12-05T18:50:38.665309Z",
+      "dollars": 62.89
     }
   ],
   "decisions": [
@@ -9286,33 +9286,9 @@
       "note": "order_id=01a246b9-3e78-7905-82f5-afdd0a0f58d0 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-05T18:40:51.501088Z",
+  "updated_at": "2026-12-05T18:50:38.665691Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-05T16:10:42.586447Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC06MILUTA-UTA",
-      "title": "Utah wins",
-      "event_ticker": "KXNBAGAME-26DEC06MILUTA",
-      "fair_prob": 0.579,
-      "market_price": 0.59,
-      "market_bid": 0.58,
-      "edge": -0.011,
-      "volume_fp": "6113.87"
-    },
-    {
-      "t": "2026-12-05T16:10:42.586483Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC06MILUTA-MIL",
-      "title": "Milwaukee wins",
-      "event_ticker": "KXNBAGAME-26DEC06MILUTA",
-      "fair_prob": 0.421,
-      "market_price": 0.43,
-      "market_bid": 0.42,
-      "edge": -0.009,
-      "volume_fp": "24779.84"
-    },
     {
       "t": "2026-12-05T16:10:42.586601Z",
       "category": "sports",
@@ -23688,6 +23664,30 @@
       "market_bid": 0.25,
       "edge": -0.001,
       "volume_fp": "3506756.57"
+    },
+    {
+      "t": "2026-12-05T18:50:28.647391Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC06-T61",
+      "title": "Will the maximum temperature be >61\u00b0 on Dec 6, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC06",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "362.00"
+    },
+    {
+      "t": "2026-12-05T18:50:31.142186Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC06-T79",
+      "title": "Will the maximum temperature be >79\u00b0 on Dec 6, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC06",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "1.00"
     }
   ]
 }
