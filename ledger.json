@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-28T09:01:25.832626Z",
-      "dollars": 68.38
-    },
-    {
       "t": "2026-11-28T09:10:45.543907Z",
       "dollars": 68.38
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-06T16:50:35.534970Z",
       "dollars": 70.89
+    },
+    {
+      "t": "2026-12-06T17:01:28.918765Z",
+      "dollars": 70.89
     }
   ],
   "decisions": [
@@ -9286,21 +9286,9 @@
       "note": "order_id=01a246b9-3e78-7905-82f5-afdd0a0f58d0 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-06T16:50:35.535301Z",
+  "updated_at": "2026-12-06T17:01:28.919098Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-06T12:40:38.388000Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC06MILUTA-UTA",
-      "title": "Utah wins",
-      "event_ticker": "KXNBAGAME-26DEC06MILUTA",
-      "fair_prob": 0.585,
-      "market_price": 0.58,
-      "market_bid": 0.57,
-      "edge": 0.005,
-      "volume_fp": "12929.64"
-    },
     {
       "t": "2026-12-06T12:40:38.388039Z",
       "category": "sports",
@@ -23688,6 +23676,18 @@
       "market_bid": 0.78,
       "edge": -0.019,
       "volume_fp": "73188.43"
+    },
+    {
+      "t": "2026-12-06T17:01:20.838211Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC07-T65",
+      "title": "Will the maximum temperature be >65\u00b0 on Dec 7, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC07",
+      "fair_prob": 0.187,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.167,
+      "volume_fp": "3.02"
     }
   ]
 }
