@@ -16,30 +16,6 @@
     "updated": "2026-12-06"
   },
   "legs": {
-    "KXNBAPTS-26NOV23SASSAC-SACDHUNTER15-15": {
-      "game": "KXNBAPTS",
-      "player": "deandre hunter",
-      "stat": "points",
-      "p": 0.4652,
-      "t": "2026-11-24T04:00:42.740794Z",
-      "o": 1
-    },
-    "KXNBAREB-26NOV23SASSAC-SASDVASSELL24-4": {
-      "game": "KXNBAREB",
-      "player": "devin vassell",
-      "stat": "rebounds",
-      "p": 0.5,
-      "t": "2026-11-24T04:00:42.741012Z",
-      "o": 1
-    },
-    "KXNBAREB-26NOV23SASSAC-SACKMURRAY13-4": {
-      "game": "KXNBAREB",
-      "player": "keegan murray",
-      "stat": "rebounds",
-      "p": 0.4368,
-      "t": "2026-11-24T04:00:42.741022Z",
-      "o": 0
-    },
     "KXNBAAST-26NOV23UTALAL-LALQGRIMES5-4": {
       "game": "KXNBAAST",
       "player": "quentin grimes",
@@ -9225,6 +9201,27 @@
       "stat": "rush_yds",
       "p": 0.4958,
       "t": "2026-12-06T19:00:30.394315Z"
+    },
+    "KXNFLRECYDS-26DEC06WASTEN-WASJCROSKEYMERRITT22-5": {
+      "game": "KXNFLRECYDS",
+      "player": "jacory croskeymerritt",
+      "stat": "rec_yds",
+      "p": 0.4,
+      "t": "2026-12-06T20:00:25.671021Z"
+    },
+    "KXNFLRECYDS-26DEC06JACCHI-JACJCAMERON19-20": {
+      "game": "KXNFLRECYDS",
+      "player": "josh cameron",
+      "stat": "rec_yds",
+      "p": 0.5082,
+      "t": "2026-12-06T20:00:25.671032Z"
+    },
+    "KXNFLRSHYDS-26DEC06SFNYG-SFBPURDY13-15": {
+      "game": "KXNFLRSHYDS",
+      "player": "brock purdy",
+      "stat": "rush_yds",
+      "p": 0.5094,
+      "t": "2026-12-06T20:00:25.671036Z"
     }
   },
   "bets": [
@@ -12619,114 +12616,14 @@
   ],
   "credits": {
     "d": "2026-12-06",
-    "used": 82
+    "used": 124
   },
-  "updated_at": "2026-12-06T19:50:40.382821Z",
+  "updated_at": "2026-12-06T20:00:26.872949Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
   },
   "nocons": [
-    {
-      "t": "2026-12-04T03:00:23.839853Z",
-      "series": "KXNBAREB",
-      "stat": "rebounds",
-      "odds": {
-        "events": 2,
-        "http_fail": 0,
-        "main_mkts": 7,
-        "alt_mkts": 10,
-        "books": 7,
-        "players": 23,
-        "keys": 100,
-        "keys_over_only": 81,
-        "keys_few_books": 14,
-        "keys_wide": 1,
-        "keys_dup_book": 0,
-        "priced": 4
-      },
-      "nocons": {
-        "over_only": 31,
-        "no_player": 183,
-        "no_line": 38,
-        "few_books": 6,
-        "wide_spread": 1
-      },
-      "ex": [
-        "buddy hield 10+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
-        "donovan mitchell 10+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
-        "bobby portis 12+ no_player {}",
-        "aj dybantsa 18+ no_line {'near': [16.5, 15.5, 14.5]}",
-        "bobby portis 10+ no_player {}",
-        "aj dybantsa 14+ no_line {'near': [14.5, 15.5, 16.5]}"
-      ]
-    },
-    {
-      "t": "2026-12-04T03:00:23.839853Z",
-      "series": "KXNBAAST",
-      "stat": "assists",
-      "odds": {
-        "events": 2,
-        "http_fail": 0,
-        "main_mkts": 5,
-        "alt_mkts": 9,
-        "books": 7,
-        "players": 19,
-        "keys": 57,
-        "keys_over_only": 46,
-        "keys_few_books": 7,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 4
-      },
-      "nocons": {
-        "no_line": 33,
-        "over_only": 19,
-        "no_player": 144,
-        "few_books": 4
-      },
-      "ex": [
-        "james harden 14+ no_line {'near': [12.5, 14.5, 11.5]}",
-        "davion mitchell 14+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "victor wembanyama 6+ no_player {}",
-        "victor wembanyama 4+ no_player {}",
-        "trae young 12+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
-        "trae young 10+ no_line {'near': [10.5, 11.5, 12.5]}"
-      ]
-    },
-    {
-      "t": "2026-12-04T03:00:23.839853Z",
-      "series": "KXNBA3PT",
-      "stat": "threes",
-      "odds": {
-        "events": 2,
-        "http_fail": 0,
-        "main_mkts": 3,
-        "alt_mkts": 7,
-        "books": 5,
-        "players": 18,
-        "keys": 42,
-        "keys_over_only": 31,
-        "keys_few_books": 11,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "no_player": 225,
-        "over_only": 26,
-        "few_books": 10,
-        "no_line": 45
-      },
-      "ex": [
-        "tre johnson 7+ no_player {}",
-        "tre johnson 6+ no_player {}",
-        "buddy hield 6+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "sam merrill 5+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
-        "sam merrill 3+ few_books {'over': 3, 'under': 1, 'pair': 1, 'books': 2}",
-        "sam merrill 2+ no_line {'near': [2.5, 3.5, 4.5]}"
-      ]
-    },
     {
       "t": "2026-12-04T03:00:23.839853Z",
       "series": "KXNFLPASSYDS",
@@ -14612,6 +14509,105 @@
         "trevor lawrence 55+ few_books {'over': 1, 'under': 1, 'pair': 1, 'books': 1}",
         "kaelon black 10+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
         "keaton mitchell 5+ few_books {'over': 3, 'under': 2, 'pair': 2, 'books': 2}"
+      ]
+    },
+    {
+      "t": "2026-12-06T20:00:15.564843Z",
+      "series": "KXNFLPASSYDS",
+      "stat": "pass_yds",
+      "odds": {
+        "events": 7,
+        "http_fail": 0,
+        "main_mkts": 44,
+        "alt_mkts": 34,
+        "books": 7,
+        "players": 14,
+        "keys": 168,
+        "keys_over_only": 107,
+        "keys_few_books": 59,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 2
+      },
+      "nocons": {
+        "over_only": 81,
+        "no_player": 124,
+        "no_line": 30,
+        "few_books": 2
+      },
+      "ex": [
+        "jordan love 175+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "trevor lawrence 125+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
+        "michael penix jr 125+ no_player {}",
+        "jayden daniels 125+ no_player {}",
+        "shedeur sanders 125+ no_line {'near': [149.5, 174.5, 179.5]}",
+        "brock purdy 400+ no_line {'near': [374.5, 349.5, 324.5]}"
+      ]
+    },
+    {
+      "t": "2026-12-06T20:00:15.564843Z",
+      "series": "KXNFLRECYDS",
+      "stat": "rec_yds",
+      "odds": {
+        "events": 7,
+        "http_fail": 0,
+        "main_mkts": 38,
+        "alt_mkts": 35,
+        "books": 6,
+        "players": 94,
+        "keys": 1045,
+        "keys_over_only": 827,
+        "keys_few_books": 193,
+        "keys_wide": 4,
+        "keys_dup_book": 0,
+        "priced": 21
+      },
+      "nocons": {
+        "no_line": 265,
+        "over_only": 587,
+        "no_player": 737,
+        "few_books": 30
+      },
+      "ex": [
+        "quentin johnston 5+ no_line {'near': [5.5, 7.5, 9.5]}",
+        "treylon burks 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "jamarr chase 195+ no_line {'near': [189.5, 199.5, 184.5]}",
+        "elic ayomanor 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "chig okonkwo 10+ no_player {}",
+        "jamarr chase 185+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}"
+      ]
+    },
+    {
+      "t": "2026-12-06T20:00:15.564843Z",
+      "series": "KXNFLRSHYDS",
+      "stat": "rush_yds",
+      "odds": {
+        "events": 7,
+        "http_fail": 0,
+        "main_mkts": 37,
+        "alt_mkts": 35,
+        "books": 6,
+        "players": 44,
+        "keys": 463,
+        "keys_over_only": 355,
+        "keys_few_books": 100,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 8
+      },
+      "nocons": {
+        "over_only": 245,
+        "no_line": 110,
+        "few_books": 14,
+        "no_player": 305
+      },
+      "ex": [
+        "audric estime 70+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
+        "travis etienne jr 115+ no_line {'near': [112.5, 110.5, 109.5]}",
+        "shedeur sanders 70+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "trevor lawrence 65+ no_line {'near': [69.5, 59.5, 74.5]}",
+        "shedeur sanders 65+ few_books {'over': 2, 'under': 2, 'pair': 2, 'books': 2}",
+        "austin ekeler 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 2}"
       ]
     }
   ]
