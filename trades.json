@@ -1051,23 +1051,6 @@
       "note": ""
     },
     {
-      "id": "KXNFLGAME-26DEC06DETATL-DET|no",
-      "ts": "2026-11-28T04:20:31.665942Z",
-      "source": "bot",
-      "live": true,
-      "strategy": "moneyline",
-      "event": "26DEC06DETATL",
-      "title": "KXNFLGAME-26DEC06DETATL-DET",
-      "ticker": "KXNFLGAME-26DEC06DETATL-DET",
-      "side": "NO",
-      "contracts": 8,
-      "price": 0.31,
-      "cost": 2.48,
-      "payout": null,
-      "status": "open",
-      "note": "from open positions (no fill record)"
-    },
-    {
       "id": "KXNBAGAME-26NOV27LALSAS-LAL|no",
       "ts": "2026-11-28T05:19:46.529563Z",
       "source": "bot",
@@ -1185,8 +1168,25 @@
       "payout": 7.89,
       "status": "won",
       "note": "from settlements (no fill record)"
+    },
+    {
+      "id": "KXNFLGAME-26DEC06DETATL-DET|no",
+      "ts": "2026-12-06T21:15:29.242967Z",
+      "source": "bot",
+      "live": true,
+      "strategy": "moneyline",
+      "event": "26DEC06DETATL",
+      "title": "KXNFLGAME-26DEC06DETATL-DET",
+      "ticker": "KXNFLGAME-26DEC06DETATL-DET",
+      "side": "NO",
+      "contracts": 8,
+      "price": 0.31,
+      "cost": 2.48,
+      "payout": -0.12,
+      "status": "lost",
+      "note": "from settlements (no fill record)"
     }
   ],
   "balance": 70.89,
-  "updated_at": "2026-12-05T23:50:56.754671Z"
+  "updated_at": "2026-12-06T21:20:43.234797Z"
 }
