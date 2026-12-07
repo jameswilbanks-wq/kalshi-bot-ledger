@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-29T07:20:32.809221Z",
-      "dollars": 68.38
-    },
-    {
       "t": "2026-11-29T07:30:28.363199Z",
       "dollars": 68.38
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-07T15:10:46.107195Z",
       "dollars": 73.89
+    },
+    {
+      "t": "2026-12-07T15:21:03.664196Z",
+      "dollars": 73.89
     }
   ],
   "decisions": [
@@ -9286,33 +9286,9 @@
       "note": "order_id=01a246b9-3e78-7905-82f5-afdd0a0f58d0 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-07T15:10:46.107444Z",
+  "updated_at": "2026-12-07T15:21:03.664472Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-07T09:21:09.431787Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC07MIAIND-IND",
-      "title": "Indiana wins",
-      "event_ticker": "KXNBAGAME-26DEC07MIAIND",
-      "fair_prob": 0.515,
-      "market_price": 0.53,
-      "market_bid": 0.52,
-      "edge": -0.015,
-      "volume_fp": "146915.62"
-    },
-    {
-      "t": "2026-12-07T09:21:09.431833Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC07CHATOR-TOR",
-      "title": "Toronto wins",
-      "event_ticker": "KXNBAGAME-26DEC07CHATOR",
-      "fair_prob": 0.672,
-      "market_price": 0.69,
-      "market_bid": 0.67,
-      "edge": -0.018,
-      "volume_fp": "27172.43"
-    },
     {
       "t": "2026-12-07T09:21:09.431873Z",
       "category": "sports",
@@ -23688,6 +23664,30 @@
       "market_bid": 0.57,
       "edge": -0.003,
       "volume_fp": "46621.40"
+    },
+    {
+      "t": "2026-12-07T15:20:53.571922Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC08-T52",
+      "title": "Will the maximum temperature be >52\u00b0 on Dec 8, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC08",
+      "fair_prob": 0.133,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.113,
+      "volume_fp": "11.00"
+    },
+    {
+      "t": "2026-12-07T15:20:55.121901Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC08-T50",
+      "title": "Will the maximum temperature be >50\u00b0 on Dec 8, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC08",
+      "fair_prob": 0.091,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.071,
+      "volume_fp": "0.00"
     }
   ]
 }
