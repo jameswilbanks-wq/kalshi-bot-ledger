@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-11-29T08:50:28.088668Z",
-      "dollars": 68.38
-    },
-    {
       "t": "2026-11-29T09:01:36.197973Z",
       "dollars": 68.38
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-07T16:41:21.851760Z",
       "dollars": 73.89
+    },
+    {
+      "t": "2026-12-07T16:50:42.162796Z",
+      "dollars": 73.89
     }
   ],
   "decisions": [
@@ -9286,21 +9286,9 @@
       "note": "order_id=01a246b9-3e78-7905-82f5-afdd0a0f58d0 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-07T16:41:21.851855Z",
+  "updated_at": "2026-12-07T16:50:42.163119Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-07T11:00:54.625637Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC13CHIMIA-CHI",
-      "title": "Chicago wins",
-      "event_ticker": "KXNFLGAME-26DEC13CHIMIA",
-      "fair_prob": 0.92,
-      "market_price": 0.93,
-      "market_bid": 0.92,
-      "edge": -0.01,
-      "volume_fp": "23362.27"
-    },
     {
       "t": "2026-12-07T11:00:54.625680Z",
       "category": "sports",
@@ -23688,6 +23676,18 @@
       "market_bid": 0.57,
       "edge": 0.001,
       "volume_fp": "52685.79"
+    },
+    {
+      "t": "2026-12-07T16:50:31.376504Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC08-T52",
+      "title": "Will the maximum temperature be >52\u00b0 on Dec 8, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC08",
+      "fair_prob": 0.133,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.113,
+      "volume_fp": "13.02"
     }
   ]
 }
