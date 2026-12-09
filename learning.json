@@ -1,7 +1,7 @@
 {
   "params": {
     "rho": 0.1,
-    "leg_haircut": 0.9318,
+    "leg_haircut": 0.9309,
     "cfb_haircut": 0.03,
     "props_tier": 0,
     "cfb_tier": 0,
@@ -13,7 +13,7 @@
     "long_enabled": true,
     "nba80_tier": 0,
     "nba80_enabled": true,
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "legs": {
     "KXNBAREB-26NOV27MEMMIN-MINADOSUNMU13-4": {
@@ -12707,13 +12707,109 @@
           "761 legs obs=0.452 pred=0.489"
         ]
       }
+    },
+    {
+      "d": "2026-12-09",
+      "settled": {
+        "legs": 0,
+        "bets": 0,
+        "calls": 1
+      },
+      "combo_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "combo_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "cfb_live": {
+        "n": 5,
+        "wins": 5,
+        "stake": 8.87,
+        "pnl": 3.94,
+        "roi": 0.44458850056369786,
+        "pred": 0.9321999999999999
+      },
+      "cfb_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "legs_settled": 710,
+      "params": {
+        "rho": 0.1,
+        "leg_haircut": 0.9309,
+        "cfb_haircut": 0.03,
+        "props_tier": 0,
+        "cfb_tier": 0,
+        "cfbp_tier": 0,
+        "props_enabled": true,
+        "cfb_enabled": true,
+        "cfbp_enabled": true,
+        "long_tier": 0,
+        "long_enabled": true,
+        "nba80_tier": 0,
+        "nba80_enabled": true,
+        "updated": "2026-12-09"
+      },
+      "changes": {
+        "leg_haircut": [
+          0.9318,
+          0.9309,
+          "710 legs obs=0.455 pred=0.490"
+        ]
+      }
     }
   ],
   "credits": {
     "d": "2026-12-09",
     "used": 40
   },
-  "updated_at": "2026-12-09T08:50:31.146045Z",
+  "updated_at": "2026-12-09T09:00:45.149958Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
