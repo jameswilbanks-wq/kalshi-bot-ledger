@@ -1,7 +1,7 @@
 {
   "params": {
     "rho": 0.1,
-    "leg_haircut": 0.9309,
+    "leg_haircut": 0.9306,
     "cfb_haircut": 0.03,
     "props_tier": 0,
     "cfb_tier": 0,
@@ -13,7 +13,7 @@
     "long_enabled": true,
     "nba80_tier": 0,
     "nba80_enabled": true,
-    "updated": "2026-12-09"
+    "updated": "2026-12-10"
   },
   "legs": {
     "KXNBAREB-26NOV27MEMMIN-MINADOSUNMU13-4": {
@@ -5701,21 +5701,24 @@
       "player": "kelly oubre jr",
       "stat": "threes",
       "p": 0.4947,
-      "t": "2026-12-03T02:00:49.580364Z"
+      "t": "2026-12-03T02:00:49.580364Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC02INDATL-INDANEMBHARD2-2": {
       "game": "KXNBA3PT",
       "player": "andrew nembhard",
       "stat": "threes",
       "p": 0.6579,
-      "t": "2026-12-03T02:00:49.580366Z"
+      "t": "2026-12-03T02:00:49.580366Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC02INDATL-ATLNALEXANDERWALKER7-2": {
       "game": "KXNBA3PT",
       "player": "nickeil alexanderwalker",
       "stat": "threes",
       "p": 0.599,
-      "t": "2026-12-03T02:00:49.580368Z"
+      "t": "2026-12-03T02:00:49.580368Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC02INDATL-ATLJJOHNSON1-2": {
       "game": "KXNBA3PT",
@@ -12803,13 +12806,109 @@
           "710 legs obs=0.455 pred=0.490"
         ]
       }
+    },
+    {
+      "d": "2026-12-10",
+      "settled": {
+        "legs": 3,
+        "bets": 0,
+        "calls": 4
+      },
+      "combo_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "combo_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "cfb_live": {
+        "n": 5,
+        "wins": 5,
+        "stake": 8.87,
+        "pnl": 3.94,
+        "roi": 0.44458850056369786,
+        "pred": 0.9321999999999999
+      },
+      "cfb_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "legs_settled": 713,
+      "params": {
+        "rho": 0.1,
+        "leg_haircut": 0.9306,
+        "cfb_haircut": 0.03,
+        "props_tier": 0,
+        "cfb_tier": 0,
+        "cfbp_tier": 0,
+        "props_enabled": true,
+        "cfb_enabled": true,
+        "cfbp_enabled": true,
+        "long_tier": 0,
+        "long_enabled": true,
+        "nba80_tier": 0,
+        "nba80_enabled": true,
+        "updated": "2026-12-10"
+      },
+      "changes": {
+        "leg_haircut": [
+          0.9309,
+          0.9306,
+          "713 legs obs=0.456 pred=0.490"
+        ]
+      }
     }
   ],
   "credits": {
-    "d": "2026-12-09",
-    "used": 40
+    "d": "2026-12-10",
+    "used": 0
   },
-  "updated_at": "2026-12-10T08:50:23.295305Z",
+  "updated_at": "2026-12-10T09:00:51.299707Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
