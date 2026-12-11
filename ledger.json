@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-03T07:50:34.131153Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-03T08:00:53.386006Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-11T15:50:58.597041Z",
       "dollars": 71.87
+    },
+    {
+      "t": "2026-12-11T16:00:33.078556Z",
+      "dollars": 71.87
     }
   ],
   "decisions": [
@@ -9287,45 +9287,9 @@
       "note": "order_id=01a26078-7608-7acb-a270-544806eb9540 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-11T15:50:58.597263Z",
+  "updated_at": "2026-12-11T16:00:33.078704Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-11T12:00:42.115919Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC11LAMORST-ORST",
-      "title": "Oregon St. wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC11LAMORST",
-      "fair_prob": 0.871,
-      "market_price": 0.89,
-      "market_bid": 0.88,
-      "edge": -0.019,
-      "volume_fp": "800.38"
-    },
-    {
-      "t": "2026-12-11T12:00:42.116349Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC11LAMORST-LAM",
-      "title": "Lamar wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC11LAMORST",
-      "fair_prob": 0.129,
-      "market_price": 0.12,
-      "market_bid": 0.11,
-      "edge": 0.009,
-      "volume_fp": "1007.04"
-    },
-    {
-      "t": "2026-12-11T12:00:42.117704Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC11WICHKSU-WICH",
-      "title": "Wichita St. wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC11WICHKSU",
-      "fair_prob": 0.717,
-      "market_price": 0.72,
-      "market_bid": 0.71,
-      "edge": -0.003,
-      "volume_fp": "2162.84"
-    },
     {
       "t": "2026-12-11T12:00:42.118174Z",
       "category": "sports",
@@ -23689,6 +23653,42 @@
       "market_bid": 0.41,
       "edge": -0.002,
       "volume_fp": "125231.81"
+    },
+    {
+      "t": "2026-12-11T16:00:24.152805Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC12-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 12, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC12",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
+    },
+    {
+      "t": "2026-12-11T16:00:27.645106Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC11SASBOS-SAS",
+      "title": "San Antonio wins",
+      "event_ticker": "KXNBAGAME-26DEC11SASBOS",
+      "fair_prob": 0.546,
+      "market_price": 0.55,
+      "market_bid": 0.54,
+      "edge": -0.004,
+      "volume_fp": "541555.89"
+    },
+    {
+      "t": "2026-12-11T16:00:27.645168Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
+      "title": "Boston wins",
+      "event_ticker": "KXNBAGAME-26DEC11SASBOS",
+      "fair_prob": 0.454,
+      "market_price": 0.47,
+      "market_bid": 0.46,
+      "edge": -0.016,
+      "volume_fp": "510998.00"
     }
   ]
 }
