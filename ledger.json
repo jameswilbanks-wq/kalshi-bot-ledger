@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-02T19:40:54.060651Z",
-      "dollars": 68.38
-    },
-    {
       "t": "2026-12-02T19:50:33.955405Z",
       "dollars": 68.38
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-11T03:40:57.949342Z",
       "dollars": 71.87
+    },
+    {
+      "t": "2026-12-11T03:50:37.250406Z",
+      "dollars": 71.87
     }
   ],
   "decisions": [
@@ -9287,33 +9287,9 @@
       "note": "order_id=01a26078-7608-7acb-a270-544806eb9540 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-11T03:40:57.949561Z",
+  "updated_at": "2026-12-11T03:50:37.250763Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-10T23:02:12.989571Z",
-      "category": "weather",
-      "ticker": "KXHIGHAUS-26DEC11-T74",
-      "title": "Will the maximum temperature be >74\u00b0 on Dec 11, 2026?",
-      "event_ticker": "KXHIGHAUS-26DEC11",
-      "fair_prob": 0.091,
-      "market_price": 0.01,
-      "market_bid": 0.0,
-      "edge": 0.081,
-      "volume_fp": "4.00"
-    },
-    {
-      "t": "2026-12-10T23:02:15.163727Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC21NEKC-NE",
-      "title": "New England wins",
-      "event_ticker": "KXNFLGAME-26DEC21NEKC",
-      "fair_prob": 0.187,
-      "market_price": 0.18,
-      "market_bid": 0.17,
-      "edge": 0.007,
-      "volume_fp": "9670.13"
-    },
     {
       "t": "2026-12-10T23:02:15.163829Z",
       "category": "sports",
@@ -23689,6 +23665,30 @@
       "market_bid": 0.42,
       "edge": -0.0,
       "volume_fp": "106752.67"
+    },
+    {
+      "t": "2026-12-11T03:50:31.260974Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC11SASBOS-SAS",
+      "title": "San Antonio wins",
+      "event_ticker": "KXNBAGAME-26DEC11SASBOS",
+      "fair_prob": 0.556,
+      "market_price": 0.56,
+      "market_bid": 0.54,
+      "edge": -0.004,
+      "volume_fp": "100210.07"
+    },
+    {
+      "t": "2026-12-11T03:50:31.261059Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
+      "title": "Boston wins",
+      "event_ticker": "KXNBAGAME-26DEC11SASBOS",
+      "fair_prob": 0.444,
+      "market_price": 0.46,
+      "market_bid": 0.44,
+      "edge": -0.016,
+      "volume_fp": "113912.44"
     }
   ]
 }
