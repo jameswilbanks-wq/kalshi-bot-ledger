@@ -1,7 +1,7 @@
 {
   "params": {
     "rho": 0.1,
-    "leg_haircut": 0.9306,
+    "leg_haircut": 0.9387,
     "cfb_haircut": 0.03,
     "props_tier": 0,
     "cfb_tier": 0,
@@ -13,7 +13,7 @@
     "long_enabled": true,
     "nba80_tier": 0,
     "nba80_enabled": true,
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "legs": {
     "KXNBAAST-26NOV29MIACLE-MIAPLARSSON9-4": {
@@ -3845,63 +3845,72 @@
       "player": "jalen johnson",
       "stat": "threes",
       "p": 0.5722,
-      "t": "2026-12-03T02:00:49.580371Z"
+      "t": "2026-12-03T02:00:49.580371Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC02NYKMIL-MILTHERRO11-4": {
       "game": "KXNBA3PT",
       "player": "tyler herro",
       "stat": "threes",
       "p": 0.4103,
-      "t": "2026-12-03T02:00:49.580373Z"
+      "t": "2026-12-03T02:00:49.580373Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC02TORSAS-TORJWALTER14-2": {
       "game": "KXNBA3PT",
       "player": "jakobe walter",
       "stat": "threes",
       "p": 0.4365,
-      "t": "2026-12-03T02:00:49.580376Z"
+      "t": "2026-12-03T02:00:49.580376Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC02TORSAS-TORAGRAVES22-3": {
       "game": "KXNBA3PT",
       "player": "allen graves",
       "stat": "threes",
       "p": 0.557,
-      "t": "2026-12-03T02:00:49.580378Z"
+      "t": "2026-12-03T02:00:49.580378Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC02TORSAS-SASVWEMBANYAMA1-2": {
       "game": "KXNBA3PT",
       "player": "victor wembanyama",
       "stat": "threes",
       "p": 0.3682,
-      "t": "2026-12-03T02:00:49.580381Z"
+      "t": "2026-12-03T02:00:49.580381Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC02TORSAS-SASDHARPER2-1": {
       "game": "KXNBA3PT",
       "player": "dylan harper",
       "stat": "threes",
       "p": 0.4695,
-      "t": "2026-12-03T02:00:49.580383Z"
+      "t": "2026-12-03T02:00:49.580383Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC02TORSAS-SASDFOX4-3": {
       "game": "KXNBA3PT",
       "player": "deaaron fox",
       "stat": "threes",
       "p": 0.5094,
-      "t": "2026-12-03T02:00:49.580385Z"
+      "t": "2026-12-03T02:00:49.580385Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC02ORLDAL-ORLFWAGNER22-1": {
       "game": "KXNBA3PT",
       "player": "franz wagner",
       "stat": "threes",
       "p": 0.5512,
-      "t": "2026-12-03T02:00:49.580388Z"
+      "t": "2026-12-03T02:00:49.580388Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC02ORLDAL-ORLDBANE3-4": {
       "game": "KXNBA3PT",
       "player": "desmond bane",
       "stat": "threes",
       "p": 0.5477,
-      "t": "2026-12-03T02:00:49.580411Z"
+      "t": "2026-12-03T02:00:49.580411Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC02ORLDAL-DALPWASHINGTON25-2": {
       "game": "KXNBA3PT",
@@ -12667,13 +12676,109 @@
           "713 legs obs=0.456 pred=0.490"
         ]
       }
+    },
+    {
+      "d": "2026-12-11",
+      "settled": {
+        "legs": 9,
+        "bets": 0,
+        "calls": 10
+      },
+      "combo_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "combo_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "cfb_live": {
+        "n": 5,
+        "wins": 5,
+        "stake": 8.87,
+        "pnl": 3.94,
+        "roi": 0.44458850056369786,
+        "pred": 0.9321999999999999
+      },
+      "cfb_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "legs_settled": 487,
+      "params": {
+        "rho": 0.1,
+        "leg_haircut": 0.9387,
+        "cfb_haircut": 0.03,
+        "props_tier": 0,
+        "cfb_tier": 0,
+        "cfbp_tier": 0,
+        "props_enabled": true,
+        "cfb_enabled": true,
+        "cfbp_enabled": true,
+        "long_tier": 0,
+        "long_enabled": true,
+        "nba80_tier": 0,
+        "nba80_enabled": true,
+        "updated": "2026-12-11"
+      },
+      "changes": {
+        "leg_haircut": [
+          0.9306,
+          0.9387,
+          "487 legs obs=0.470 pred=0.491"
+        ]
+      }
     }
   ],
   "credits": {
     "d": "2026-12-11",
     "used": 258
   },
-  "updated_at": "2026-12-11T08:50:20.284549Z",
+  "updated_at": "2026-12-11T09:00:59.298344Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
