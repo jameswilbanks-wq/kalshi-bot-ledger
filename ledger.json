@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-02T18:40:31.676211Z",
-      "dollars": 68.38
-    },
-    {
       "t": "2026-12-02T18:50:31.684962Z",
       "dollars": 68.38
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-11T02:40:36.906404Z",
       "dollars": 71.87
+    },
+    {
+      "t": "2026-12-11T02:50:33.866403Z",
+      "dollars": 71.87
     }
   ],
   "decisions": [
@@ -9287,33 +9287,9 @@
       "note": "order_id=01a26078-7608-7acb-a270-544806eb9540 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-11T02:40:36.906753Z",
+  "updated_at": "2026-12-11T02:50:33.866574Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-10T22:40:38.422814Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC10CLEMIA-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNBAGAME-26DEC10CLEMIA",
-      "fair_prob": 0.524,
-      "market_price": 0.5,
-      "market_bid": 0.49,
-      "edge": 0.024,
-      "volume_fp": "85669.32"
-    },
-    {
-      "t": "2026-12-10T22:40:38.422865Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC10CLEMIA-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNBAGAME-26DEC10CLEMIA",
-      "fair_prob": 0.476,
-      "market_price": 0.51,
-      "market_bid": 0.5,
-      "edge": -0.034,
-      "volume_fp": "191112.46"
-    },
     {
       "t": "2026-12-10T22:40:38.422931Z",
       "category": "sports",
@@ -23689,6 +23665,30 @@
       "market_bid": 0.54,
       "edge": -0.022,
       "volume_fp": "211603.09"
+    },
+    {
+      "t": "2026-12-11T02:50:28.307975Z",
+      "category": "sports",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+      "title": "Navy wins",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "fair_prob": 0.57,
+      "market_price": 0.58,
+      "market_bid": 0.57,
+      "edge": -0.01,
+      "volume_fp": "88435.89"
+    },
+    {
+      "t": "2026-12-11T02:50:28.308158Z",
+      "category": "sports",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+      "title": "Army wins",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "fair_prob": 0.43,
+      "market_price": 0.43,
+      "market_bid": 0.42,
+      "edge": -0.0,
+      "volume_fp": "106028.43"
     }
   ]
 }
