@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-03T13:50:32.360633Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-03T14:01:17.327516Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-11T21:50:37.283702Z",
       "dollars": 71.87
+    },
+    {
+      "t": "2026-12-11T22:01:39.750526Z",
+      "dollars": 71.87
     }
   ],
   "decisions": [
@@ -9287,69 +9287,9 @@
       "note": "order_id=01a26078-7608-7acb-a270-544806eb9540 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-11T21:50:37.284111Z",
+  "updated_at": "2026-12-11T22:01:39.750677Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-11T18:00:46.561027Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC13TBBAL-BAL",
-      "title": "Baltimore wins",
-      "event_ticker": "KXNFLGAME-26DEC13TBBAL",
-      "fair_prob": 0.556,
-      "market_price": 0.57,
-      "market_bid": 0.56,
-      "edge": -0.014,
-      "volume_fp": "30474.34"
-    },
-    {
-      "t": "2026-12-11T18:00:47.591821Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC11SASBOS-SAS",
-      "title": "San Antonio wins",
-      "event_ticker": "KXNBAGAME-26DEC11SASBOS",
-      "fair_prob": 0.553,
-      "market_price": 0.55,
-      "market_bid": 0.54,
-      "edge": 0.003,
-      "volume_fp": "702936.95"
-    },
-    {
-      "t": "2026-12-11T18:00:47.591876Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
-      "title": "Boston wins",
-      "event_ticker": "KXNBAGAME-26DEC11SASBOS",
-      "fair_prob": 0.447,
-      "market_price": 0.47,
-      "market_bid": 0.46,
-      "edge": -0.023,
-      "volume_fp": "754988.11"
-    },
-    {
-      "t": "2026-12-11T18:00:48.115333Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
-      "title": "Navy wins",
-      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
-      "fair_prob": 0.571,
-      "market_price": 0.59,
-      "market_bid": 0.58,
-      "edge": -0.019,
-      "volume_fp": "109990.61"
-    },
-    {
-      "t": "2026-12-11T18:00:48.115509Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
-      "title": "Army wins",
-      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
-      "fair_prob": 0.429,
-      "market_price": 0.43,
-      "market_bid": 0.41,
-      "edge": -0.001,
-      "volume_fp": "133902.70"
-    },
     {
       "t": "2026-12-11T18:00:48.600233Z",
       "category": "sports",
@@ -23689,6 +23629,66 @@
       "market_bid": 0.41,
       "edge": 0.005,
       "volume_fp": "146152.66"
+    },
+    {
+      "t": "2026-12-11T22:01:28.434068Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC12-T53",
+      "title": "Will the maximum temperature be >53\u00b0 on Dec 12, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC12",
+      "fair_prob": 0.091,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.071,
+      "volume_fp": "322.12"
+    },
+    {
+      "t": "2026-12-11T22:01:30.120627Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC12-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 12, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC12",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "63.00"
+    },
+    {
+      "t": "2026-12-11T22:01:31.307984Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC12-T83",
+      "title": "Will the maximum temperature be >83\u00b0 on Dec 12, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC12",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "252.05"
+    },
+    {
+      "t": "2026-12-11T22:01:34.389184Z",
+      "category": "sports",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+      "title": "Navy wins",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "fair_prob": 0.575,
+      "market_price": 0.59,
+      "market_bid": 0.58,
+      "edge": -0.015,
+      "volume_fp": "122030.58"
+    },
+    {
+      "t": "2026-12-11T22:01:34.389344Z",
+      "category": "sports",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+      "title": "Army wins",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "fair_prob": 0.425,
+      "market_price": 0.42,
+      "market_bid": 0.41,
+      "edge": 0.005,
+      "volume_fp": "146850.70"
     }
   ]
 }
