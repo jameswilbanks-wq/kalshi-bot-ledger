@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-04T10:31:05.104495Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-04T10:40:56.721987Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-12T18:31:04.265930Z",
       "dollars": 69.6
+    },
+    {
+      "t": "2026-12-12T18:40:54.276204Z",
+      "dollars": 69.6
     }
   ],
   "decisions": [
@@ -9288,33 +9288,9 @@
       "note": "order_id=01a26b69-f1b8-7b27-88a3-aba30fafb1d7 fill_count=7.0"
     }
   ],
-  "updated_at": "2026-12-12T18:31:04.266181Z",
+  "updated_at": "2026-12-12T18:40:54.276663Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-12T15:01:09.482741Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC12CMUEMU-CMU",
-      "title": "Central Michigan wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC12CMUEMU",
-      "fair_prob": 0.299,
-      "market_price": 0.3,
-      "market_bid": 0.29,
-      "edge": -0.001,
-      "volume_fp": "2481.01"
-    },
-    {
-      "t": "2026-12-12T15:01:09.491396Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC12STNHMASSL-STNH",
-      "title": "Stonehill wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC12STNHMASSL",
-      "fair_prob": 0.205,
-      "market_price": 0.19,
-      "market_bid": 0.18,
-      "edge": 0.015,
-      "volume_fp": "156.07"
-    },
     {
       "t": "2026-12-12T15:01:09.493085Z",
       "category": "sports",
@@ -23690,6 +23666,30 @@
       "market_bid": 0.41,
       "edge": -0.003,
       "volume_fp": "573132.50"
+    },
+    {
+      "t": "2026-12-12T18:40:43.411388Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC13-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 13, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC13",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "361.00"
+    },
+    {
+      "t": "2026-12-12T18:40:44.942763Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC13-T51",
+      "title": "Will the maximum temperature be >51\u00b0 on Dec 13, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC13",
+      "fair_prob": 0.023,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.013,
+      "volume_fp": "90.00"
     }
   ]
 }
