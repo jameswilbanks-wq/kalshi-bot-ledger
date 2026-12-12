@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-04T09:20:29.747747Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-04T09:31:02.811608Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-12T17:20:40.415435Z",
       "dollars": 71.87
+    },
+    {
+      "t": "2026-12-12T17:30:32.740033Z",
+      "dollars": 71.87
     }
   ],
   "decisions": [
@@ -9287,57 +9287,9 @@
       "note": "order_id=01a26078-7608-7acb-a270-544806eb9540 fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-12T17:20:40.415635Z",
+  "updated_at": "2026-12-12T17:30:32.740146Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-12T14:20:32.202373Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC13CHIMIA-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNFLGAME-26DEC13CHIMIA",
-      "fair_prob": 0.091,
-      "market_price": 0.08,
-      "market_bid": 0.07,
-      "edge": 0.011,
-      "volume_fp": "951148.53"
-    },
-    {
-      "t": "2026-12-12T14:20:32.202415Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC13CHIMIA-CHI",
-      "title": "Chicago wins",
-      "event_ticker": "KXNFLGAME-26DEC13CHIMIA",
-      "fair_prob": 0.909,
-      "market_price": 0.93,
-      "market_bid": 0.92,
-      "edge": -0.021,
-      "volume_fp": "392444.56"
-    },
-    {
-      "t": "2026-12-12T14:20:32.202465Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC13TENDET-TEN",
-      "title": "Tennessee wins",
-      "event_ticker": "KXNFLGAME-26DEC13TENDET",
-      "fair_prob": 0.193,
-      "market_price": 0.19,
-      "market_bid": 0.18,
-      "edge": 0.003,
-      "volume_fp": "269815.01"
-    },
-    {
-      "t": "2026-12-12T14:20:32.202510Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC13TENDET-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNFLGAME-26DEC13TENDET",
-      "fair_prob": 0.807,
-      "market_price": 0.82,
-      "market_bid": 0.81,
-      "edge": -0.013,
-      "volume_fp": "462187.66"
-    },
     {
       "t": "2026-12-12T14:20:32.202567Z",
       "category": "sports",
@@ -23689,6 +23641,54 @@
       "market_bid": 0.0,
       "edge": 0.081,
       "volume_fp": "301.00"
+    },
+    {
+      "t": "2026-12-12T17:30:22.286096Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC13-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 13, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC13",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "301.00"
+    },
+    {
+      "t": "2026-12-12T17:30:23.826794Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC13-T51",
+      "title": "Will the maximum temperature be >51\u00b0 on Dec 13, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC13",
+      "fair_prob": 0.023,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.013,
+      "volume_fp": "3.00"
+    },
+    {
+      "t": "2026-12-12T17:30:27.803993Z",
+      "category": "sports",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-NAVY",
+      "title": "Navy wins",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "fair_prob": 0.585,
+      "market_price": 0.59,
+      "market_bid": 0.58,
+      "edge": -0.005,
+      "volume_fp": "472805.30"
+    },
+    {
+      "t": "2026-12-12T17:30:27.804143Z",
+      "category": "sports",
+      "ticker": "KXNCAAFGAME-26DEC12NAVYARMY-ARMY",
+      "title": "Army wins",
+      "event_ticker": "KXNCAAFGAME-26DEC12NAVYARMY",
+      "fair_prob": 0.415,
+      "market_price": 0.42,
+      "market_bid": 0.41,
+      "edge": -0.005,
+      "volume_fp": "479621.53"
     }
   ]
 }
