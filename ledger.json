@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-05T14:40:55.600124Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-05T14:50:29.946775Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-13T22:41:03.867960Z",
       "dollars": 67.3
+    },
+    {
+      "t": "2026-12-13T22:50:48.758287Z",
+      "dollars": 67.3
     }
   ],
   "decisions": [
@@ -9292,21 +9292,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-13T22:41:03.868070Z",
+  "updated_at": "2026-12-13T22:50:48.758648Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-13T15:01:29.114221Z",
-      "category": "sports",
-      "ticker": "KXNCAAMBGAME-26DEC13UCLAWASH-UCLA",
-      "title": "UCLA wins",
-      "event_ticker": "KXNCAAMBGAME-26DEC13UCLAWASH",
-      "fair_prob": 0.796,
-      "market_price": 0.81,
-      "market_bid": 0.8,
-      "edge": -0.014,
-      "volume_fp": "1932.24"
-    },
     {
       "t": "2026-12-13T15:01:29.114764Z",
       "category": "sports",
@@ -23694,6 +23682,18 @@
       "market_bid": 0.3,
       "edge": 0.001,
       "volume_fp": "10486.62"
+    },
+    {
+      "t": "2026-12-13T22:50:38.070485Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC14-T68",
+      "title": "Will the maximum temperature be >68\u00b0 on Dec 14, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC14",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "366.00"
     }
   ]
 }
