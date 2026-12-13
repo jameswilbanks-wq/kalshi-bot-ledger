@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-05T08:40:52.682765Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-05T08:50:47.074880Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-13T16:40:53.176330Z",
       "dollars": 69.6
+    },
+    {
+      "t": "2026-12-13T16:50:39.038573Z",
+      "dollars": 69.6
     }
   ],
   "decisions": [
@@ -9288,33 +9288,9 @@
       "note": "order_id=01a26b69-f1b8-7b27-88a3-aba30fafb1d7 fill_count=7.0"
     }
   ],
-  "updated_at": "2026-12-13T16:40:53.176473Z",
+  "updated_at": "2026-12-13T16:50:39.038919Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-13T13:10:32.140809Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
-      "title": "Philadelphia wins",
-      "event_ticker": "KXNFLGAME-26DEC19SEAPHI",
-      "fair_prob": 0.229,
-      "market_price": 0.25,
-      "market_bid": 0.24,
-      "edge": -0.021,
-      "volume_fp": "10468.13"
-    },
-    {
-      "t": "2026-12-13T13:10:32.140856Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC17SFLAC-SF",
-      "title": "San Francisco wins",
-      "event_ticker": "KXNFLGAME-26DEC17SFLAC",
-      "fair_prob": 0.879,
-      "market_price": 0.9,
-      "market_bid": 0.88,
-      "edge": -0.021,
-      "volume_fp": "30425.11"
-    },
     {
       "t": "2026-12-13T13:10:32.140898Z",
       "category": "sports",
@@ -23690,6 +23666,30 @@
       "market_bid": 0.47,
       "edge": -0.01,
       "volume_fp": "36665.16"
+    },
+    {
+      "t": "2026-12-13T16:50:28.615974Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC14-T68",
+      "title": "Will the maximum temperature be >68\u00b0 on Dec 14, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC14",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "303.00"
+    },
+    {
+      "t": "2026-12-13T16:50:31.078156Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC14-T59",
+      "title": "Will the maximum temperature be >59\u00b0 on Dec 14, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC14",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
     }
   ]
 }
