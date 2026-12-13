@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-05T11:50:59.423589Z",
-      "dollars": 65.0
-    },
-    {
       "t": "2026-12-05T12:01:39.443285Z",
       "dollars": 65.0
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-13T19:50:46.226107Z",
       "dollars": 67.3
+    },
+    {
+      "t": "2026-12-13T20:01:06.151987Z",
+      "dollars": 67.3
     }
   ],
   "decisions": [
@@ -9290,21 +9290,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-13T19:50:46.226458Z",
+  "updated_at": "2026-12-13T20:01:06.152250Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-13T14:20:55.990602Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC15UNTBUFF-BUFF",
-      "title": "Buffalo wins",
-      "event_ticker": "KXNCAAFGAME-26DEC15UNTBUFF",
-      "fair_prob": 0.215,
-      "market_price": 0.21,
-      "market_bid": 0.2,
-      "edge": 0.005,
-      "volume_fp": "27528.54"
-    },
     {
       "t": "2026-12-13T14:20:55.990860Z",
       "category": "sports",
@@ -23692,6 +23680,18 @@
       "market_bid": 0.39,
       "edge": 0.004,
       "volume_fp": "191036.03"
+    },
+    {
+      "t": "2026-12-13T20:00:57.703399Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC14-T44",
+      "title": "Will the maximum temperature be >44\u00b0 on Dec 14, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC14",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "62.00"
     }
   ]
 }
