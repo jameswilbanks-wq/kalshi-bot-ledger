@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-06T08:10:46.350864Z",
-      "dollars": 70.89
-    },
-    {
       "t": "2026-12-06T08:20:47.319315Z",
       "dollars": 70.89
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-14T16:10:40.997363Z",
       "dollars": 64.63
+    },
+    {
+      "t": "2026-12-14T16:20:59.216227Z",
+      "dollars": 64.63
     }
   ],
   "decisions": [
@@ -9294,45 +9294,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-14T16:10:40.997505Z",
+  "updated_at": "2026-12-14T16:20:59.216453Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-14T11:50:33.689366Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
-      "title": "Minnesota wins",
-      "event_ticker": "KXNFLGAME-26DEC20DETMIN",
-      "fair_prob": 0.627,
-      "market_price": 0.65,
-      "market_bid": 0.64,
-      "edge": -0.023,
-      "volume_fp": "79707.78"
-    },
-    {
-      "t": "2026-12-14T11:50:33.689473Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNFLGAME-26DEC20DETMIN",
-      "fair_prob": 0.373,
-      "market_price": 0.37,
-      "market_bid": 0.36,
-      "edge": 0.003,
-      "volume_fp": "30971.93"
-    },
-    {
-      "t": "2026-12-14T11:50:33.689545Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20DENLV-LV",
-      "title": "Las Vegas wins",
-      "event_ticker": "KXNFLGAME-26DEC20DENLV",
-      "fair_prob": 0.308,
-      "market_price": 0.3,
-      "market_bid": 0.29,
-      "edge": 0.008,
-      "volume_fp": "8506.05"
-    },
     {
       "t": "2026-12-14T11:50:33.689602Z",
       "category": "sports",
@@ -23696,6 +23660,42 @@
       "market_bid": 0.32,
       "edge": 0.003,
       "volume_fp": "11403.67"
+    },
+    {
+      "t": "2026-12-14T16:20:48.540245Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC15-T71",
+      "title": "Will the maximum temperature be >71\u00b0 on Dec 15, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC15",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "307.00"
+    },
+    {
+      "t": "2026-12-14T16:20:50.078150Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC15-T38",
+      "title": "Will the maximum temperature be >38\u00b0 on Dec 15, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC15",
+      "fair_prob": 0.252,
+      "market_price": 0.03,
+      "market_bid": 0.02,
+      "edge": 0.222,
+      "volume_fp": "30.04"
+    },
+    {
+      "t": "2026-12-14T16:20:51.144621Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC15-T63",
+      "title": "Will the maximum temperature be >63\u00b0 on Dec 15, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC15",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "5.00"
     }
   ]
 }
