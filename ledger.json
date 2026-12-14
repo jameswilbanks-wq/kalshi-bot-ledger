@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-06T13:00:39.414011Z",
-      "dollars": 70.89
-    },
-    {
       "t": "2026-12-06T13:10:54.766030Z",
       "dollars": 70.89
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-14T21:00:43.221840Z",
       "dollars": 64.63
+    },
+    {
+      "t": "2026-12-14T21:11:00.138161Z",
+      "dollars": 64.63
     }
   ],
   "decisions": [
@@ -9294,21 +9294,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-14T21:00:43.222192Z",
+  "updated_at": "2026-12-14T21:11:00.138525Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-14T16:10:35.885337Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC15KENNTLSA-TLSA",
-      "title": "Tulsa wins",
-      "event_ticker": "KXNCAAFGAME-26DEC15KENNTLSA",
-      "fair_prob": 0.667,
-      "market_price": 0.68,
-      "market_bid": 0.67,
-      "edge": -0.013,
-      "volume_fp": "9904.98"
-    },
     {
       "t": "2026-12-14T16:10:35.885743Z",
       "category": "sports",
@@ -23696,6 +23684,18 @@
       "market_bid": 0.7,
       "edge": -0.01,
       "volume_fp": "910092.82"
+    },
+    {
+      "t": "2026-12-14T21:10:52.644554Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC15-T63",
+      "title": "Will the maximum temperature be >63\u00b0 on Dec 15, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC15",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "25.55"
     }
   ]
 }
