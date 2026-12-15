@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-07T14:40:57.991020Z",
-      "dollars": 73.89
-    },
-    {
       "t": "2026-12-07T14:50:57.079450Z",
       "dollars": 73.89
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-15T22:50:37.813667Z",
       "dollars": 64.63
+    },
+    {
+      "t": "2026-12-15T23:00:35.799908Z",
+      "dollars": 64.63
     }
   ],
   "decisions": [
@@ -9294,21 +9294,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-15T22:50:37.813797Z",
+  "updated_at": "2026-12-15T23:00:35.800277Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-15T18:00:42.780757Z",
-      "category": "weather",
-      "ticker": "KXHIGHCHI-26DEC16-T38",
-      "title": "Will the maximum temperature be >38\u00b0 on Dec 16, 2026?",
-      "event_ticker": "KXHIGHCHI-26DEC16",
-      "fair_prob": 0.187,
-      "market_price": 0.01,
-      "market_bid": 0.0,
-      "edge": 0.177,
-      "volume_fp": "97.50"
-    },
     {
       "t": "2026-12-15T18:00:43.902461Z",
       "category": "weather",
@@ -23696,6 +23684,18 @@
       "market_bid": 0.18,
       "edge": 0.014,
       "volume_fp": "228121.94"
+    },
+    {
+      "t": "2026-12-15T23:00:27.077333Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC16-T38",
+      "title": "Will the maximum temperature be >38\u00b0 on Dec 16, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC16",
+      "fair_prob": 0.252,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.242,
+      "volume_fp": "97.50"
     }
   ]
 }
