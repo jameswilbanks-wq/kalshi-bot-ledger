@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-08T10:20:48.451757Z",
-      "dollars": 73.89
-    },
-    {
       "t": "2026-12-08T10:31:08.262052Z",
       "dollars": 73.89
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-16T18:31:18.750257Z",
       "dollars": 64.63
+    },
+    {
+      "t": "2026-12-16T18:40:27.225126Z",
+      "dollars": 64.63
     }
   ],
   "decisions": [
@@ -9294,21 +9294,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-16T18:31:18.750533Z",
+  "updated_at": "2026-12-16T18:40:27.225613Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-16T16:10:51.978857Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20DENLV-DEN",
-      "title": "Denver wins",
-      "event_ticker": "KXNFLGAME-26DEC20DENLV",
-      "fair_prob": 0.729,
-      "market_price": 0.73,
-      "market_bid": 0.72,
-      "edge": -0.001,
-      "volume_fp": "35620.29"
-    },
     {
       "t": "2026-12-16T16:10:51.978912Z",
       "category": "sports",
@@ -23696,6 +23684,18 @@
       "market_bid": 0.84,
       "edge": -0.009,
       "volume_fp": "128926.80"
+    },
+    {
+      "t": "2026-12-16T18:40:18.659219Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC17-T41",
+      "title": "Will the maximum temperature be >41\u00b0 on Dec 17, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC17",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "63.00"
     }
   ]
 }
