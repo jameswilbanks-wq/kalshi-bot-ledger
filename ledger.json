@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-09T13:21:07.830665Z",
-      "dollars": 73.89
-    },
-    {
       "t": "2026-12-09T13:31:34.576977Z",
       "dollars": 73.89
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-17T21:20:58.494246Z",
       "dollars": 63.12
+    },
+    {
+      "t": "2026-12-17T21:31:32.757510Z",
+      "dollars": 63.12
     }
   ],
   "decisions": [
@@ -9295,21 +9295,9 @@
       "note": "order_id=01a28529-6f98-73d7-929c-d27c3d6a0132 fill_count=11.0"
     }
   ],
-  "updated_at": "2026-12-17T21:20:58.494455Z",
+  "updated_at": "2026-12-17T21:31:32.757815Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-17T19:01:14.554396Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC17PORIND-IND",
-      "title": "Indiana wins",
-      "event_ticker": "KXNBAGAME-26DEC17PORIND",
-      "fair_prob": 0.444,
-      "market_price": 0.45,
-      "market_bid": 0.44,
-      "edge": -0.006,
-      "volume_fp": "122361.52"
-    },
     {
       "t": "2026-12-17T19:01:14.554467Z",
       "category": "sports",
@@ -23697,6 +23685,18 @@
       "market_bid": 0.47,
       "edge": -0.001,
       "volume_fp": "326678.94"
+    },
+    {
+      "t": "2026-12-17T21:31:23.558772Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC18-T37",
+      "title": "Will the maximum temperature be >37\u00b0 on Dec 18, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC18",
+      "fair_prob": 0.133,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.113,
+      "volume_fp": "108.05"
     }
   ]
 }
