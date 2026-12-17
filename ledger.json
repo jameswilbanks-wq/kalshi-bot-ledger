@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-09T07:31:31.925472Z",
-      "dollars": 73.89
-    },
-    {
       "t": "2026-12-09T07:40:43.362215Z",
       "dollars": 73.89
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-17T15:31:02.519502Z",
       "dollars": 64.63
+    },
+    {
+      "t": "2026-12-17T15:40:39.008526Z",
+      "dollars": 64.63
     }
   ],
   "decisions": [
@@ -9294,33 +9294,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-17T15:31:02.519737Z",
+  "updated_at": "2026-12-17T15:40:39.008928Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-17T12:01:22.567401Z",
-      "category": "sports",
-      "ticker": "KXMLSGAME-26DEC18VANNE-VAN",
-      "title": "Vancouver wins",
-      "event_ticker": "KXMLSGAME-26DEC18VANNE",
-      "fair_prob": 0.629,
-      "market_price": 0.65,
-      "market_bid": 0.64,
-      "edge": -0.021,
-      "volume_fp": "12079.09"
-    },
-    {
-      "t": "2026-12-17T12:01:22.567524Z",
-      "category": "sports",
-      "ticker": "KXMLSGAME-26DEC18VANNE-TIE",
-      "title": "Tie is the result",
-      "event_ticker": "KXMLSGAME-26DEC18VANNE",
-      "fair_prob": 0.211,
-      "market_price": 0.21,
-      "market_bid": 0.2,
-      "edge": 0.001,
-      "volume_fp": "276.77"
-    },
     {
       "t": "2026-12-17T12:01:22.567614Z",
       "category": "sports",
@@ -23696,6 +23672,30 @@
       "market_bid": 0.47,
       "edge": 0.006,
       "volume_fp": "287524.56"
+    },
+    {
+      "t": "2026-12-17T15:40:28.953527Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC18-T51",
+      "title": "Will the maximum temperature be >51\u00b0 on Dec 18, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC18",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "308.00"
+    },
+    {
+      "t": "2026-12-17T15:40:30.512707Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC18-T37",
+      "title": "Will the maximum temperature be >37\u00b0 on Dec 18, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC18",
+      "fair_prob": 0.252,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.232,
+      "volume_fp": "1.00"
     }
   ]
 }
