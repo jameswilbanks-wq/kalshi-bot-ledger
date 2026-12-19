@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-11T15:20:41.276585Z",
-      "dollars": 71.87
-    },
-    {
       "t": "2026-12-11T15:30:48.460696Z",
       "dollars": 71.87
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-19T23:20:53.732900Z",
       "dollars": 63.23
+    },
+    {
+      "t": "2026-12-19T23:31:06.715840Z",
+      "dollars": 63.23
     }
   ],
   "decisions": [
@@ -9299,45 +9299,9 @@
       "resp": "{'average_fee_paid': '0.0020', 'average_fill_price': '0.0300', 'client_order_id': 'edgebot-KXNCAAFGAME-26DEC19SDAKSDST-SDAK-1797719454', 'fill_count': '135.00', 'order_id': '01a2906d-f130-755e-b7c3-54"
     }
   ],
-  "updated_at": "2026-12-19T23:20:53.733054Z",
+  "updated_at": "2026-12-19T23:31:06.716304Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-19T20:10:44.516335Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20INDTEN-TEN",
-      "title": "Tennessee wins",
-      "event_ticker": "KXNFLGAME-26DEC20INDTEN",
-      "fair_prob": 0.482,
-      "market_price": 0.49,
-      "market_bid": 0.47,
-      "edge": -0.008,
-      "volume_fp": "33070.05"
-    },
-    {
-      "t": "2026-12-19T20:10:44.516387Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20INDTEN-IND",
-      "title": "Indianapolis wins",
-      "event_ticker": "KXNFLGAME-26DEC20INDTEN",
-      "fair_prob": 0.518,
-      "market_price": 0.52,
-      "market_bid": 0.51,
-      "edge": -0.002,
-      "volume_fp": "46317.99"
-    },
-    {
-      "t": "2026-12-19T20:10:44.516782Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
-      "title": "Jacksonville wins",
-      "event_ticker": "KXNFLGAME-26DEC20JACHOU",
-      "fair_prob": 0.353,
-      "market_price": 0.36,
-      "market_bid": 0.35,
-      "edge": -0.007,
-      "volume_fp": "1223879.05"
-    },
     {
       "t": "2026-12-19T20:10:44.517175Z",
       "category": "sports",
@@ -23701,6 +23665,42 @@
       "market_bid": 0.7,
       "edge": -0.021,
       "volume_fp": "4013.73"
+    },
+    {
+      "t": "2026-12-19T23:30:50.933541Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC20-T48",
+      "title": "Will the maximum temperature be >48\u00b0 on Dec 20, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC20",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "61.00"
+    },
+    {
+      "t": "2026-12-19T23:30:56.580354Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC20-T52",
+      "title": "Will the maximum temperature be >52\u00b0 on Dec 20, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC20",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "62.00"
+    },
+    {
+      "t": "2026-12-19T23:30:57.879997Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC20-T71",
+      "title": "Will the maximum temperature be >71\u00b0 on Dec 20, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC20",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "131.05"
     }
   ]
 }
