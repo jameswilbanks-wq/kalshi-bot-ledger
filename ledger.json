@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-12T13:50:32.889480Z",
-      "dollars": 71.87
-    },
-    {
       "t": "2026-12-12T14:01:29.133044Z",
       "dollars": 71.87
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-20T22:41:04.439337Z",
       "dollars": 61.62
+    },
+    {
+      "t": "2026-12-20T22:50:47.770234Z",
+      "dollars": 61.62
     }
   ],
   "decisions": [
@@ -9306,21 +9306,9 @@
       "note": "order_id=01a2949d-a0c0-7f4e-b836-2e79a0efdcaf fill_count=8.0"
     }
   ],
-  "updated_at": "2026-12-20T22:41:04.439601Z",
+  "updated_at": "2026-12-20T22:50:47.770354Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-20T16:50:38.388935Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC20SACMIA-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNBAGAME-26DEC20SACMIA",
-      "fair_prob": 0.835,
-      "market_price": 0.86,
-      "market_bid": 0.85,
-      "edge": -0.025,
-      "volume_fp": "54373.69"
-    },
     {
       "t": "2026-12-20T16:50:38.388980Z",
       "category": "sports",
@@ -23708,6 +23696,18 @@
       "market_bid": 0.69,
       "edge": -0.005,
       "volume_fp": "13290.65"
+    },
+    {
+      "t": "2026-12-20T22:50:39.944141Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC21-T78",
+      "title": "Will the maximum temperature be >78\u00b0 on Dec 21, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC21",
+      "fair_prob": 0.06,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.05,
+      "volume_fp": "19.02"
     }
   ]
 }
