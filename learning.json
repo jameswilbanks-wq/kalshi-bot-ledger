@@ -16,30 +16,6 @@
     "updated": "2026-12-20"
   },
   "legs": {
-    "KXNBAPTS-26DEC10DETPHI-PHITMAXEY0-20": {
-      "game": "KXNBAPTS",
-      "player": "tyrese maxey",
-      "stat": "points",
-      "p": 0.4635,
-      "t": "2026-12-11T01:00:35.401744Z",
-      "o": 0
-    },
-    "KXNBAPTS-26DEC10DETPHI-PHIJEMBIID21-25": {
-      "game": "KXNBAPTS",
-      "player": "joel embiid",
-      "stat": "points",
-      "p": 0.48,
-      "t": "2026-12-11T01:00:35.401747Z",
-      "o": 0
-    },
-    "KXNBAPTS-26DEC10NOPBKN-NOPJGREEN4-15": {
-      "game": "KXNBAPTS",
-      "player": "jalen green",
-      "stat": "points",
-      "p": 0.4893,
-      "t": "2026-12-11T01:00:35.401749Z",
-      "o": 0
-    },
     "KXNBAPTS-26DEC10INDWAS-INDANESMITH23-15": {
       "game": "KXNBAPTS",
       "player": "aaron nesmith",
@@ -8534,6 +8510,27 @@
       "stat": "rush_yds",
       "p": 0.4987,
       "t": "2026-12-20T19:00:45.474778Z"
+    },
+    "KXNFLRECYDS-26DEC20BALPIT-BALMANDREWS89-25": {
+      "game": "KXNFLRECYDS",
+      "player": "mark andrews",
+      "stat": "rec_yds",
+      "p": 0.5,
+      "t": "2026-12-20T20:00:50.622581Z"
+    },
+    "KXNFLRSHYDS-26DEC20CINCAR-CINJBURROW9-5": {
+      "game": "KXNFLRSHYDS",
+      "player": "joe burrow",
+      "stat": "rush_yds",
+      "p": 0.4946,
+      "t": "2026-12-20T20:00:50.622590Z"
+    },
+    "KXNFLRSHYDS-26DEC20BALPIT-PITRDOWDLE13-30": {
+      "game": "KXNFLRSHYDS",
+      "player": "rico dowdle",
+      "stat": "rush_yds",
+      "p": 0.5,
+      "t": "2026-12-20T20:00:50.622593Z"
     }
   },
   "bets": [
@@ -13279,112 +13276,14 @@
   ],
   "credits": {
     "d": "2026-12-20",
-    "used": 136
+    "used": 184
   },
-  "updated_at": "2026-12-20T19:50:24.334144Z",
+  "updated_at": "2026-12-20T20:00:51.857721Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
   },
   "nocons": [
-    {
-      "t": "2026-12-18T03:00:45.562204Z",
-      "series": "KXNFLPASSYDS",
-      "stat": "pass_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 7,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 2,
-        "keys": 54,
-        "keys_over_only": 44,
-        "keys_few_books": 10,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 0
-      },
-      "nocons": {
-        "no_player": 254,
-        "over_only": 13,
-        "no_line": 5
-      },
-      "ex": [
-        "patrick mahomes 350+ no_player {}",
-        "patrick mahomes 325+ no_player {}",
-        "brock purdy 400+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "brock purdy 350+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
-        "brock purdy 250+ no_line {'near': [259.5, 269.5, 274.5]}",
-        "brock purdy 225+ no_line {'near': [259.5, 269.5, 274.5]}"
-      ]
-    },
-    {
-      "t": "2026-12-18T03:00:45.562204Z",
-      "series": "KXNFLRECYDS",
-      "stat": "rec_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 7,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 14,
-        "keys": 189,
-        "keys_over_only": 148,
-        "keys_few_books": 35,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 6
-      },
-      "nocons": {
-        "no_line": 36,
-        "over_only": 76,
-        "few_books": 3,
-        "no_player": 1606
-      },
-      "ex": [
-        "keenan allen 5+ no_line {'near': [9.5, 14.5, 16.5]}",
-        "christian mccaffrey 120+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
-        "christian mccaffrey 115+ no_line {'near': [109.5, 119.5, 108.5]}",
-        "ladd mcconkey 20+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
-        "christian mccaffrey 110+ few_books {'over': 6, 'under': 1, 'pair': 1, 'books': 5}",
-        "derius davis 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}"
-      ]
-    },
-    {
-      "t": "2026-12-18T03:00:45.562204Z",
-      "series": "KXNFLRSHYDS",
-      "stat": "rush_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 7,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 7,
-        "keys": 75,
-        "keys_over_only": 59,
-        "keys_few_books": 15,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 1
-      },
-      "nocons": {
-        "no_line": 8,
-        "few_books": 3,
-        "over_only": 46,
-        "no_player": 609
-      },
-      "ex": [
-        "justin herbert 5+ no_line {'near': [9.5, 14.5, 18.5]}",
-        "christian mccaffrey 35+ no_line {'near': [39.5, 29.5, 49.5]}",
-        "brock purdy 5+ few_books {'over': 1, 'under': 1, 'pair': 1, 'books': 1}",
-        "keaton mitchell 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "deebo samuel sr 5+ no_player {}",
-        "patrick mahomes 40+ no_player {}"
-      ]
-    },
     {
       "t": "2026-12-18T04:00:30.831418Z",
       "series": "KXNBAPTS",
@@ -15269,6 +15168,105 @@
         "jordan love 35+ no_line {'near': [33.5, 39.5, 49.5]}",
         "brian robinson 5+ no_player {}",
         "rachaad white 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 2}"
+      ]
+    },
+    {
+      "t": "2026-12-20T20:00:39.570664Z",
+      "series": "KXNFLPASSYDS",
+      "stat": "pass_yds",
+      "odds": {
+        "events": 8,
+        "http_fail": 0,
+        "main_mkts": 45,
+        "alt_mkts": 46,
+        "books": 7,
+        "players": 16,
+        "keys": 344,
+        "keys_over_only": 283,
+        "keys_few_books": 58,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 3
+      },
+      "nocons": {
+        "no_line": 37,
+        "no_player": 95,
+        "over_only": 111,
+        "few_books": 2
+      },
+      "ex": [
+        "baker mayfield 125+ no_line {'near': [149.5, 159.5, 169.5]}",
+        "anthony richardson sr 100+ no_player {}",
+        "quinn ewers 75+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "jj mccarthy 100+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
+        "malik willis 300+ no_line {'near': [274.5, 249.5, 239.5]}",
+        "patrick mahomes 350+ no_player {}"
+      ]
+    },
+    {
+      "t": "2026-12-20T20:00:39.570664Z",
+      "series": "KXNFLRECYDS",
+      "stat": "rec_yds",
+      "odds": {
+        "events": 8,
+        "http_fail": 0,
+        "main_mkts": 44,
+        "alt_mkts": 46,
+        "books": 7,
+        "players": 111,
+        "keys": 1208,
+        "keys_over_only": 975,
+        "keys_few_books": 208,
+        "keys_wide": 2,
+        "keys_dup_book": 0,
+        "priced": 23
+      },
+      "nocons": {
+        "over_only": 686,
+        "few_books": 21,
+        "no_line": 261,
+        "no_player": 703
+      },
+      "ex": [
+        "jakobi meyers 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "jalen coker 15+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "emeka egbuka 10+ few_books {'over': 7, 'under': 2, 'pair': 2, 'books': 7}",
+        "tetairoa mcmillan 165+ no_line {'near': [174.5, 179.5, 189.5]}",
+        "christian watson 35+ no_line {'near': [39.5, 49.5, 51.5]}",
+        "drake london 30+ no_player {}"
+      ]
+    },
+    {
+      "t": "2026-12-20T20:00:39.570664Z",
+      "series": "KXNFLRSHYDS",
+      "stat": "rush_yds",
+      "odds": {
+        "events": 8,
+        "http_fail": 0,
+        "main_mkts": 45,
+        "alt_mkts": 46,
+        "books": 7,
+        "players": 51,
+        "keys": 540,
+        "keys_over_only": 433,
+        "keys_few_books": 92,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 15
+      },
+      "nocons": {
+        "over_only": 306,
+        "no_line": 131,
+        "no_player": 258,
+        "few_books": 12
+      },
+      "ex": [
+        "kaytron allen 10+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
+        "jaylen warren 30+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
+        "audric estime 5+ no_line {'near': [8.5, 9.5, 14.5]}",
+        "cam ward 5+ no_line {'near': [9.5, 10.5, 11.5]}",
+        "brian robinson 55+ no_player {}",
+        "brian robinson 5+ no_player {}"
       ]
     }
   ]
