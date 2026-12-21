@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-13T12:10:42.308122Z",
-      "dollars": 69.6
-    },
-    {
       "t": "2026-12-13T12:20:55.664711Z",
       "dollars": 69.6
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-21T21:00:53.411032Z",
       "dollars": 58.53
+    },
+    {
+      "t": "2026-12-21T21:11:03.523698Z",
+      "dollars": 58.53
     }
   ],
   "decisions": [
@@ -9308,45 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-21T21:00:53.411306Z",
+  "updated_at": "2026-12-21T21:11:03.523925Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-21T17:00:56.377635Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC22TOLGASO-GASO",
-      "title": "Georgia Southern wins",
-      "event_ticker": "KXNCAAFGAME-26DEC22TOLGASO",
-      "fair_prob": 0.773,
-      "market_price": 0.77,
-      "market_bid": 0.76,
-      "edge": 0.003,
-      "volume_fp": "33622.34"
-    },
-    {
-      "t": "2026-12-21T17:00:56.377922Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC22DELMOH-MOH",
-      "title": "Miami (OH) wins",
-      "event_ticker": "KXNCAAFGAME-26DEC22DELMOH",
-      "fair_prob": 0.443,
-      "market_price": 0.45,
-      "market_bid": 0.44,
-      "edge": -0.007,
-      "volume_fp": "27845.93"
-    },
-    {
-      "t": "2026-12-21T17:00:56.378231Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC22DELMOH-DEL",
-      "title": "Delaware wins",
-      "event_ticker": "KXNCAAFGAME-26DEC22DELMOH",
-      "fair_prob": 0.557,
-      "market_price": 0.56,
-      "market_bid": 0.55,
-      "edge": -0.003,
-      "volume_fp": "12747.59"
-    },
     {
       "t": "2026-12-21T17:10:28.722033Z",
       "category": "weather",
@@ -23710,6 +23674,42 @@
       "market_bid": 0.93,
       "edge": -0.033,
       "volume_fp": "1216.79"
+    },
+    {
+      "t": "2026-12-21T21:10:52.768871Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC22-T50",
+      "title": "Will the maximum temperature be >50\u00b0 on Dec 22, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC22",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "752.00"
+    },
+    {
+      "t": "2026-12-21T21:10:54.363304Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC22-T60",
+      "title": "Will the maximum temperature be >60\u00b0 on Dec 22, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC22",
+      "fair_prob": 0.091,
+      "market_price": 0.14,
+      "market_bid": 0.13,
+      "edge": -0.049,
+      "volume_fp": "360.77"
+    },
+    {
+      "t": "2026-12-21T21:10:55.426168Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC22-T79",
+      "title": "Will the maximum temperature be >79\u00b0 on Dec 22, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC22",
+      "fair_prob": 0.328,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.318,
+      "volume_fp": "9.03"
     }
   ]
 }
