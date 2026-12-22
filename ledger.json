@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-14T11:10:43.214567Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-14T11:20:38.447298Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-22T20:00:40.373215Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-22T20:10:46.177104Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,57 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-22T20:00:40.373573Z",
+  "updated_at": "2026-12-22T20:10:46.177339Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-22T14:31:02.857436Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC25BUFDEN-DEN",
-      "title": "Denver wins",
-      "event_ticker": "KXNFLGAME-26DEC25BUFDEN",
-      "fair_prob": 0.393,
-      "market_price": 0.39,
-      "market_bid": 0.38,
-      "edge": 0.003,
-      "volume_fp": "188515.78"
-    },
-    {
-      "t": "2026-12-22T14:31:02.857495Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC25BUFDEN-BUF",
-      "title": "Buffalo wins",
-      "event_ticker": "KXNFLGAME-26DEC25BUFDEN",
-      "fair_prob": 0.607,
-      "market_price": 0.62,
-      "market_bid": 0.61,
-      "edge": -0.013,
-      "volume_fp": "229848.25"
-    },
-    {
-      "t": "2026-12-22T14:31:02.857566Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC25GBCHI-GB",
-      "title": "Green Bay wins",
-      "event_ticker": "KXNFLGAME-26DEC25GBCHI",
-      "fair_prob": 0.359,
-      "market_price": 0.36,
-      "market_bid": 0.35,
-      "edge": -0.001,
-      "volume_fp": "144815.99"
-    },
-    {
-      "t": "2026-12-22T14:31:02.857612Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC25GBCHI-CHI",
-      "title": "Chicago wins",
-      "event_ticker": "KXNFLGAME-26DEC25GBCHI",
-      "fair_prob": 0.641,
-      "market_price": 0.66,
-      "market_bid": 0.64,
-      "edge": -0.019,
-      "volume_fp": "188661.71"
-    },
     {
       "t": "2026-12-22T14:31:02.857665Z",
       "category": "sports",
@@ -23710,6 +23662,54 @@
       "market_bid": 0.79,
       "edge": -0.015,
       "volume_fp": "367724.68"
+    },
+    {
+      "t": "2026-12-22T20:10:35.175570Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC23-T65",
+      "title": "Will the maximum temperature be >65\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC23",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "368.00"
+    },
+    {
+      "t": "2026-12-22T20:10:36.704032Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC23-T63",
+      "title": "Will the maximum temperature be >63\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC23",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "254.00"
+    },
+    {
+      "t": "2026-12-22T20:10:37.757883Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC23-T66",
+      "title": "Will the maximum temperature be >66\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC23",
+      "fair_prob": 0.02,
+      "market_price": 0.02,
+      "market_bid": 0.01,
+      "edge": 0.0,
+      "volume_fp": "854.00"
+    },
+    {
+      "t": "2026-12-22T20:10:38.394459Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC22H1600-T27897.92",
+      "title": "Will the NASDAQ-100 be above 27897.92 on Dec 22, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC22H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.04,
+      "market_bid": 0.0,
+      "edge": -0.02,
+      "volume_fp": "212.14"
     }
   ]
 }
