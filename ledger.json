@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-14T03:30:47.750429Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-14T03:40:44.112613Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-22T12:20:50.294781Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-22T12:30:52.426744Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,201 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-22T12:20:50.295065Z",
+  "updated_at": "2026-12-22T12:30:52.426982Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-22T07:50:33.087594Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC24HOUPHI-PHI",
-      "title": "Philadelphia wins",
-      "event_ticker": "KXNFLGAME-26DEC24HOUPHI",
-      "fair_prob": 0.252,
-      "market_price": 0.26,
-      "market_bid": 0.24,
-      "edge": -0.008,
-      "volume_fp": "128914.81"
-    },
-    {
-      "t": "2026-12-22T07:50:33.087635Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC24HOUPHI-HOU",
-      "title": "Houston wins",
-      "event_ticker": "KXNFLGAME-26DEC24HOUPHI",
-      "fair_prob": 0.748,
-      "market_price": 0.76,
-      "market_bid": 0.74,
-      "edge": -0.012,
-      "volume_fp": "46682.54"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604297Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25DENGSW-GSW",
-      "title": "Golden State wins",
-      "event_ticker": "KXNBAGAME-26DEC25DENGSW",
-      "fair_prob": 0.516,
-      "market_price": 0.5,
-      "market_bid": 0.49,
-      "edge": 0.016,
-      "volume_fp": "114.23"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604354Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25DENGSW-DEN",
-      "title": "Denver wins",
-      "event_ticker": "KXNBAGAME-26DEC25DENGSW",
-      "fair_prob": 0.484,
-      "market_price": 0.52,
-      "market_bid": 0.5,
-      "edge": -0.036,
-      "volume_fp": "106.20"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604396Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25OKCMIN-OKC",
-      "title": "Oklahoma City wins",
-      "event_ticker": "KXNBAGAME-26DEC25OKCMIN",
-      "fair_prob": 0.416,
-      "market_price": 0.44,
-      "market_bid": 0.41,
-      "edge": -0.024,
-      "volume_fp": "131.08"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604436Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25OKCMIN-MIN",
-      "title": "Minnesota wins",
-      "event_ticker": "KXNBAGAME-26DEC25OKCMIN",
-      "fair_prob": 0.584,
-      "market_price": 0.58,
-      "market_bid": 0.56,
-      "edge": 0.004,
-      "volume_fp": "371.06"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604476Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25PHILAL-PHI",
-      "title": "Philadelphia wins",
-      "event_ticker": "KXNBAGAME-26DEC25PHILAL",
-      "fair_prob": 0.289,
-      "market_price": 0.31,
-      "market_bid": 0.29,
-      "edge": -0.021,
-      "volume_fp": "3256.10"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604513Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25PHILAL-LAL",
-      "title": "Los Angeles L wins",
-      "event_ticker": "KXNBAGAME-26DEC25PHILAL",
-      "fair_prob": 0.711,
-      "market_price": 0.71,
-      "market_bid": 0.69,
-      "edge": 0.001,
-      "volume_fp": "3540.39"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604551Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
-      "title": "Miami wins",
-      "event_ticker": "KXNBAGAME-26DEC25MIABOS",
-      "fair_prob": 0.337,
-      "market_price": 0.36,
-      "market_bid": 0.35,
-      "edge": -0.023,
-      "volume_fp": "1479.10"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604586Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
-      "title": "Boston wins",
-      "event_ticker": "KXNBAGAME-26DEC25MIABOS",
-      "fair_prob": 0.663,
-      "market_price": 0.66,
-      "market_bid": 0.64,
-      "edge": 0.003,
-      "volume_fp": "284.86"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604619Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
-      "title": "San Antonio wins",
-      "event_ticker": "KXNBAGAME-26DEC25SASNYK",
-      "fair_prob": 0.553,
-      "market_price": 0.58,
-      "market_bid": 0.57,
-      "edge": -0.027,
-      "volume_fp": "4015.16"
-    },
-    {
-      "t": "2026-12-22T07:50:33.604651Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC25SASNYK-NYK",
-      "title": "New York wins",
-      "event_ticker": "KXNBAGAME-26DEC25SASNYK",
-      "fair_prob": 0.447,
-      "market_price": 0.43,
-      "market_bid": 0.42,
-      "edge": 0.017,
-      "volume_fp": "2266.17"
-    },
-    {
-      "t": "2026-12-22T07:50:33.605529Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC22DETOKC-OKC",
-      "title": "Oklahoma City wins",
-      "event_ticker": "KXNBAGAME-26DEC22DETOKC",
-      "fair_prob": 0.549,
-      "market_price": 0.56,
-      "market_bid": 0.55,
-      "edge": -0.011,
-      "volume_fp": "20355.35"
-    },
-    {
-      "t": "2026-12-22T07:50:33.605574Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC22DETOKC-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNBAGAME-26DEC22DETOKC",
-      "fair_prob": 0.451,
-      "market_price": 0.46,
-      "market_bid": 0.45,
-      "edge": -0.009,
-      "volume_fp": "12522.07"
-    },
-    {
-      "t": "2026-12-22T07:50:33.605740Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC22TORWAS-WAS",
-      "title": "Washington wins",
-      "event_ticker": "KXNBAGAME-26DEC22TORWAS",
-      "fair_prob": 0.511,
-      "market_price": 0.53,
-      "market_bid": 0.51,
-      "edge": -0.019,
-      "volume_fp": "22500.38"
-    },
-    {
-      "t": "2026-12-22T07:50:33.605777Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC22TORWAS-TOR",
-      "title": "Toronto wins",
-      "event_ticker": "KXNBAGAME-26DEC22TORWAS",
-      "fair_prob": 0.489,
-      "market_price": 0.49,
-      "market_bid": 0.47,
-      "edge": -0.001,
-      "volume_fp": "15027.02"
-    },
     {
       "t": "2026-12-22T07:50:33.605820Z",
       "category": "sports",
@@ -23710,6 +23518,198 @@
       "market_bid": 0.55,
       "edge": -0.008,
       "volume_fp": "173611.00"
+    },
+    {
+      "t": "2026-12-22T12:30:46.447655Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25DENGSW-GSW",
+      "title": "Golden State wins",
+      "event_ticker": "KXNBAGAME-26DEC25DENGSW",
+      "fair_prob": 0.513,
+      "market_price": 0.51,
+      "market_bid": 0.49,
+      "edge": 0.003,
+      "volume_fp": "304.39"
+    },
+    {
+      "t": "2026-12-22T12:30:46.447762Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25DENGSW-DEN",
+      "title": "Denver wins",
+      "event_ticker": "KXNBAGAME-26DEC25DENGSW",
+      "fair_prob": 0.487,
+      "market_price": 0.51,
+      "market_bid": 0.49,
+      "edge": -0.023,
+      "volume_fp": "106.20"
+    },
+    {
+      "t": "2026-12-22T12:30:46.447831Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25OKCMIN-OKC",
+      "title": "Oklahoma City wins",
+      "event_ticker": "KXNBAGAME-26DEC25OKCMIN",
+      "fair_prob": 0.407,
+      "market_price": 0.41,
+      "market_bid": 0.4,
+      "edge": -0.003,
+      "volume_fp": "131.08"
+    },
+    {
+      "t": "2026-12-22T12:30:46.447877Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25OKCMIN-MIN",
+      "title": "Minnesota wins",
+      "event_ticker": "KXNBAGAME-26DEC25OKCMIN",
+      "fair_prob": 0.593,
+      "market_price": 0.59,
+      "market_bid": 0.58,
+      "edge": 0.003,
+      "volume_fp": "512.72"
+    },
+    {
+      "t": "2026-12-22T12:30:46.447924Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25PHILAL-PHI",
+      "title": "Philadelphia wins",
+      "event_ticker": "KXNBAGAME-26DEC25PHILAL",
+      "fair_prob": 0.287,
+      "market_price": 0.3,
+      "market_bid": 0.28,
+      "edge": -0.013,
+      "volume_fp": "3934.29"
+    },
+    {
+      "t": "2026-12-22T12:30:46.447964Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25PHILAL-LAL",
+      "title": "Los Angeles L wins",
+      "event_ticker": "KXNBAGAME-26DEC25PHILAL",
+      "fair_prob": 0.713,
+      "market_price": 0.71,
+      "market_bid": 0.7,
+      "edge": 0.003,
+      "volume_fp": "3723.67"
+    },
+    {
+      "t": "2026-12-22T12:30:46.448006Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25MIABOS-MIA",
+      "title": "Miami wins",
+      "event_ticker": "KXNBAGAME-26DEC25MIABOS",
+      "fair_prob": 0.331,
+      "market_price": 0.36,
+      "market_bid": 0.34,
+      "edge": -0.029,
+      "volume_fp": "2170.34"
+    },
+    {
+      "t": "2026-12-22T12:30:46.448042Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25MIABOS-BOS",
+      "title": "Boston wins",
+      "event_ticker": "KXNBAGAME-26DEC25MIABOS",
+      "fair_prob": 0.669,
+      "market_price": 0.66,
+      "market_bid": 0.65,
+      "edge": 0.009,
+      "volume_fp": "429.78"
+    },
+    {
+      "t": "2026-12-22T12:30:46.448080Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25SASNYK-SAS",
+      "title": "San Antonio wins",
+      "event_ticker": "KXNBAGAME-26DEC25SASNYK",
+      "fair_prob": 0.548,
+      "market_price": 0.58,
+      "market_bid": 0.57,
+      "edge": -0.032,
+      "volume_fp": "7318.33"
+    },
+    {
+      "t": "2026-12-22T12:30:46.448117Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC25SASNYK-NYK",
+      "title": "New York wins",
+      "event_ticker": "KXNBAGAME-26DEC25SASNYK",
+      "fair_prob": 0.452,
+      "market_price": 0.43,
+      "market_bid": 0.42,
+      "edge": 0.022,
+      "volume_fp": "4042.76"
+    },
+    {
+      "t": "2026-12-22T12:30:46.449985Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC22DETOKC-OKC",
+      "title": "Oklahoma City wins",
+      "event_ticker": "KXNBAGAME-26DEC22DETOKC",
+      "fair_prob": 0.53,
+      "market_price": 0.54,
+      "market_bid": 0.53,
+      "edge": -0.01,
+      "volume_fp": "25916.96"
+    },
+    {
+      "t": "2026-12-22T12:30:46.450066Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC22DETOKC-DET",
+      "title": "Detroit wins",
+      "event_ticker": "KXNBAGAME-26DEC22DETOKC",
+      "fair_prob": 0.47,
+      "market_price": 0.47,
+      "market_bid": 0.46,
+      "edge": 0.0,
+      "volume_fp": "17321.82"
+    },
+    {
+      "t": "2026-12-22T12:30:46.450488Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC22TORWAS-WAS",
+      "title": "Washington wins",
+      "event_ticker": "KXNBAGAME-26DEC22TORWAS",
+      "fair_prob": 0.513,
+      "market_price": 0.52,
+      "market_bid": 0.5,
+      "edge": -0.007,
+      "volume_fp": "29613.03"
+    },
+    {
+      "t": "2026-12-22T12:30:46.450541Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC22TORWAS-TOR",
+      "title": "Toronto wins",
+      "event_ticker": "KXNBAGAME-26DEC22TORWAS",
+      "fair_prob": 0.487,
+      "market_price": 0.5,
+      "market_bid": 0.48,
+      "edge": -0.013,
+      "volume_fp": "22855.12"
+    },
+    {
+      "t": "2026-12-22T12:30:46.450601Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC22DALGSW-GSW",
+      "title": "Golden State wins",
+      "event_ticker": "KXNBAGAME-26DEC22DALGSW",
+      "fair_prob": 0.582,
+      "market_price": 0.59,
+      "market_bid": 0.58,
+      "edge": -0.008,
+      "volume_fp": "43310.71"
+    },
+    {
+      "t": "2026-12-22T12:30:46.450646Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-26DEC22DALGSW-DAL",
+      "title": "Dallas wins",
+      "event_ticker": "KXNBAGAME-26DEC22DALGSW",
+      "fair_prob": 0.418,
+      "market_price": 0.43,
+      "market_bid": 0.41,
+      "edge": -0.012,
+      "volume_fp": "79756.06"
     }
   ]
 }
