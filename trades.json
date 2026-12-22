@@ -2,40 +2,6 @@
   "env": "prod",
   "trades": [
     {
-      "id": "SENATETX-26-R|yes",
-      "ts": "2026-10-22T17:44:53.883509Z",
-      "source": "manual",
-      "live": true,
-      "strategy": "other",
-      "event": "26",
-      "title": "SENATETX-26-R",
-      "ticker": "SENATETX-26-R",
-      "side": "YES",
-      "contracts": 60,
-      "price": 0.319,
-      "cost": 19.09,
-      "payout": -0.91,
-      "status": "lost",
-      "note": ""
-    },
-    {
-      "id": "KXBALANCEPOWERCOMBO-27FEB-DD|no",
-      "ts": "2026-10-22T17:45:39.6532Z",
-      "source": "manual",
-      "live": true,
-      "strategy": "other",
-      "event": "27FEB",
-      "title": "KXBALANCEPOWERCOMBO-27FEB-DD",
-      "ticker": "KXBALANCEPOWERCOMBO-27FEB-DD",
-      "side": "NO",
-      "contracts": 29,
-      "price": 0.33,
-      "cost": 9.55,
-      "payout": -0.45,
-      "status": "lost",
-      "note": ""
-    },
-    {
       "id": "KXBALANCEPOWERCOMBO-27FEB-RR|yes",
       "ts": "2026-10-24T04:24:48.856603Z",
       "source": "manual",
@@ -117,6 +83,23 @@
       "price": 0.25,
       "cost": 3.0,
       "payout": -0.16,
+      "status": "lost",
+      "note": ""
+    },
+    {
+      "id": "SENATETX-26-R|yes",
+      "ts": "2026-11-03T01:13:50.716796Z",
+      "source": "manual",
+      "live": true,
+      "strategy": "other",
+      "event": "26",
+      "title": "SENATETX-26-R",
+      "ticker": "SENATETX-26-R",
+      "side": "YES",
+      "contracts": 16,
+      "price": 0.29,
+      "cost": 4.76,
+      "payout": -0.91,
       "status": "lost",
       "note": ""
     },
@@ -220,6 +203,23 @@
       "cost": 2.58,
       "payout": 5.9,
       "status": "won",
+      "note": "from settlements (no fill record)"
+    },
+    {
+      "id": "KXBALANCEPOWERCOMBO-27FEB-DD|no",
+      "ts": "2026-11-04T05:33:46.070306Z",
+      "source": "manual",
+      "live": true,
+      "strategy": "other",
+      "event": "27FEB",
+      "title": "KXBALANCEPOWERCOMBO-27FEB-DD",
+      "ticker": "KXBALANCEPOWERCOMBO-27FEB-DD",
+      "side": "NO",
+      "contracts": 29,
+      "price": 0.33,
+      "cost": 9.55,
+      "payout": -0.45,
+      "status": "lost",
       "note": "from settlements (no fill record)"
     },
     {
@@ -1375,5 +1375,5 @@
     }
   ],
   "balance": 62.53,
-  "updated_at": "2026-12-22T03:31:08.213525Z"
+  "updated_at": "2026-12-22T10:30:45.213225Z"
 }
