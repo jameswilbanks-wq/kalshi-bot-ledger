@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-14T13:10:56.616491Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-14T13:20:55.099854Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-22T22:00:39.622291Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-22T22:10:57.339092Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,33 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-22T22:00:39.622422Z",
+  "updated_at": "2026-12-22T22:10:57.339178Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-22T17:10:54.692538Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC24SDSUUNLV-SDSU",
-      "title": "San Diego St. wins",
-      "event_ticker": "KXNCAAFGAME-26DEC24SDSUUNLV",
-      "fair_prob": 0.44,
-      "market_price": 0.44,
-      "market_bid": 0.42,
-      "edge": 0.0,
-      "volume_fp": "2209.89"
-    },
-    {
-      "t": "2026-12-22T17:10:54.692722Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC24WYOTULN-WYO",
-      "title": "Wyoming wins",
-      "event_ticker": "KXNCAAFGAME-26DEC24WYOTULN",
-      "fair_prob": 0.534,
-      "market_price": 0.54,
-      "market_bid": 0.52,
-      "edge": -0.006,
-      "volume_fp": "4814.85"
-    },
     {
       "t": "2026-12-22T17:10:54.692970Z",
       "category": "sports",
@@ -23710,6 +23686,30 @@
       "market_bid": 0.75,
       "edge": -0.007,
       "volume_fp": "61690.81"
+    },
+    {
+      "t": "2026-12-22T22:10:46.523718Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC23-T65",
+      "title": "Will the maximum temperature be >65\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC23",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "378.00"
+    },
+    {
+      "t": "2026-12-22T22:10:49.078561Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC23-T66",
+      "title": "Will the maximum temperature be >66\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC23",
+      "fair_prob": 0.02,
+      "market_price": 0.03,
+      "market_bid": 0.01,
+      "edge": -0.01,
+      "volume_fp": "918.34"
     }
   ]
 }
