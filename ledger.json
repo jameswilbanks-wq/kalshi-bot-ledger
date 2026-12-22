@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-14T07:40:42.667256Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-14T07:50:57.998284Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-22T16:31:20.331006Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-22T16:41:05.356778Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,21 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-22T16:31:20.331245Z",
+  "updated_at": "2026-12-22T16:41:05.357002Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-22T11:10:45.758999Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC24SDSUUNLV-SDSU",
-      "title": "San Diego St. wins",
-      "event_ticker": "KXNCAAFGAME-26DEC24SDSUUNLV",
-      "fair_prob": 0.443,
-      "market_price": 0.45,
-      "market_bid": 0.43,
-      "edge": -0.007,
-      "volume_fp": "2144.28"
-    },
     {
       "t": "2026-12-22T11:10:45.759193Z",
       "category": "sports",
@@ -23710,6 +23698,18 @@
       "market_bid": 0.58,
       "edge": -0.01,
       "volume_fp": "481360.27"
+    },
+    {
+      "t": "2026-12-22T16:40:54.771185Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC23-T65",
+      "title": "Will the maximum temperature be >65\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC23",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "307.00"
     }
   ]
 }
