@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-14T09:40:44.945177Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-14T09:50:46.003786Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-22T18:31:32.881809Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-22T18:40:49.414983Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,21 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-22T18:31:32.882117Z",
+  "updated_at": "2026-12-22T18:40:49.415177Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-22T12:40:55.224354Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-AFA",
-      "title": "Air Force wins",
-      "event_ticker": "KXNCAAFGAME-26DEC23UTSAAFA",
-      "fair_prob": 0.749,
-      "market_price": 0.75,
-      "market_bid": 0.74,
-      "edge": -0.001,
-      "volume_fp": "12420.44"
-    },
     {
       "t": "2026-12-22T12:40:55.224606Z",
       "category": "sports",
@@ -23710,6 +23698,18 @@
       "market_bid": 0.63,
       "edge": -0.004,
       "volume_fp": "1386570.01"
+    },
+    {
+      "t": "2026-12-22T18:40:41.018243Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC23-T63",
+      "title": "Will the maximum temperature be >63\u00b0 on Dec 23, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC23",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "254.00"
     }
   ]
 }
