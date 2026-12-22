@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-14T05:41:02.939744Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-14T05:50:46.355789Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-22T14:31:08.935085Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-22T14:40:54.024999Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,21 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-22T14:31:08.935431Z",
+  "updated_at": "2026-12-22T14:40:54.025248Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-22T09:20:51.688898Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC23UTSAAFA-AFA",
-      "title": "Air Force wins",
-      "event_ticker": "KXNCAAFGAME-26DEC23UTSAAFA",
-      "fair_prob": 0.749,
-      "market_price": 0.75,
-      "market_bid": 0.74,
-      "edge": -0.001,
-      "volume_fp": "12366.61"
-    },
     {
       "t": "2026-12-22T09:20:51.689121Z",
       "category": "sports",
@@ -23710,6 +23698,18 @@
       "market_bid": 0.56,
       "edge": -0.004,
       "volume_fp": "299301.64"
+    },
+    {
+      "t": "2026-12-22T14:40:46.202173Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC22H1600-T27897.92",
+      "title": "Will the NASDAQ-100 be above 27897.92 on Dec 22, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC22H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.08,
+      "market_bid": 0.01,
+      "edge": -0.06,
+      "volume_fp": "17.00"
     }
   ]
 }
