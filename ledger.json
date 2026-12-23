@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-15T10:50:36.249550Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-15T11:00:45.189474Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-23T19:50:46.691515Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-23T20:00:36.908182Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,33 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-23T19:50:46.691830Z",
+  "updated_at": "2026-12-23T20:00:36.908308Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-23T15:10:46.255474Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC26WASMIN-WAS",
-      "title": "Washington wins",
-      "event_ticker": "KXNFLGAME-26DEC26WASMIN",
-      "fair_prob": 0.266,
-      "market_price": 0.25,
-      "market_bid": 0.24,
-      "edge": 0.016,
-      "volume_fp": "30090.63"
-    },
-    {
-      "t": "2026-12-23T15:10:46.255518Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC26WASMIN-MIN",
-      "title": "Minnesota wins",
-      "event_ticker": "KXNFLGAME-26DEC26WASMIN",
-      "fair_prob": 0.734,
-      "market_price": 0.76,
-      "market_bid": 0.75,
-      "edge": -0.026,
-      "volume_fp": "42144.34"
-    },
     {
       "t": "2026-12-23T15:10:46.255563Z",
       "category": "sports",
@@ -23710,6 +23686,30 @@
       "market_bid": 0.0,
       "edge": 0.123,
       "volume_fp": "2.00"
+    },
+    {
+      "t": "2026-12-23T20:00:27.477445Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC24-T37",
+      "title": "Will the maximum temperature be >37\u00b0 on Dec 24, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC24",
+      "fair_prob": 0.023,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.013,
+      "volume_fp": "86.00"
+    },
+    {
+      "t": "2026-12-23T20:00:29.063774Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC23H1600-T27528.26",
+      "title": "Will the NASDAQ-100 be above 27528.26 on Dec 23, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC23H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.99,
+      "market_bid": 0.96,
+      "edge": -0.97,
+      "volume_fp": "33.44"
     }
   ]
 }
