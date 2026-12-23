@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-15T10:40:55.959045Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-15T10:50:36.249550Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-23T19:40:58.863587Z",
       "dollars": 62.53
+    },
+    {
+      "t": "2026-12-23T19:50:46.691515Z",
+      "dollars": 62.53
     }
   ],
   "decisions": [
@@ -9308,33 +9308,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-23T19:40:58.864328Z",
+  "updated_at": "2026-12-23T19:50:46.691830Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-23T15:10:46.255359Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC27TBATL-TB",
-      "title": "Tampa Bay wins",
-      "event_ticker": "KXNFLGAME-26DEC27TBATL",
-      "fair_prob": 0.582,
-      "market_price": 0.6,
-      "market_bid": 0.59,
-      "edge": -0.018,
-      "volume_fp": "36507.33"
-    },
-    {
-      "t": "2026-12-23T15:10:46.255400Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC27TBATL-ATL",
-      "title": "Atlanta wins",
-      "event_ticker": "KXNFLGAME-26DEC27TBATL",
-      "fair_prob": 0.418,
-      "market_price": 0.41,
-      "market_bid": 0.4,
-      "edge": 0.008,
-      "volume_fp": "18758.76"
-    },
     {
       "t": "2026-12-23T15:10:46.255474Z",
       "category": "sports",
@@ -23710,6 +23686,30 @@
       "market_bid": 0.75,
       "edge": -0.015,
       "volume_fp": "159819.38"
+    },
+    {
+      "t": "2026-12-23T19:50:36.172739Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC24-T69",
+      "title": "Will the maximum temperature be >69\u00b0 on Dec 24, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC24",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "61.00"
+    },
+    {
+      "t": "2026-12-23T19:50:38.634563Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC24-T61",
+      "title": "Will the maximum temperature be >61\u00b0 on Dec 24, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC24",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
     }
   ]
 }
