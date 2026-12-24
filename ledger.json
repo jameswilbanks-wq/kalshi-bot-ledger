@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-16T10:10:45.547270Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-16T10:20:37.721326Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-24T19:00:59.306562Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-24T19:10:44.131034Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
@@ -9317,21 +9317,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-24T19:00:59.306939Z",
+  "updated_at": "2026-12-24T19:10:44.131283Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-24T15:01:29.283257Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03PITTEN-TEN",
-      "title": "Tennessee wins",
-      "event_ticker": "KXNFLGAME-27JAN03PITTEN",
-      "fair_prob": 0.451,
-      "market_price": 0.47,
-      "market_bid": 0.43,
-      "edge": -0.019,
-      "volume_fp": "2628.37"
-    },
     {
       "t": "2026-12-24T15:01:29.283312Z",
       "category": "sports",
@@ -23719,6 +23707,18 @@
       "market_bid": 0.35,
       "edge": 0.005,
       "volume_fp": "86463.33"
+    },
+    {
+      "t": "2026-12-24T19:10:35.770293Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC25-T42",
+      "title": "Will the maximum temperature be >42\u00b0 on Dec 25, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC25",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "62.00"
     }
   ]
 }
