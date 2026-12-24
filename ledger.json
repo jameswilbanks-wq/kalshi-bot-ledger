@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-16T07:00:52.455622Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-16T07:10:56.890776Z",
       "dollars": 64.63
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-24T15:50:54.562827Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-24T16:00:36.607622Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
@@ -9317,21 +9317,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-24T15:50:54.563046Z",
+  "updated_at": "2026-12-24T16:00:36.607997Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-24T11:40:25.062874Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-26DEC27LACMIA-LAC",
-      "title": "Los Angeles C wins",
-      "event_ticker": "KXNFLGAME-26DEC27LACMIA",
-      "fair_prob": 0.66,
-      "market_price": 0.67,
-      "market_bid": 0.66,
-      "edge": -0.01,
-      "volume_fp": "28363.14"
-    },
     {
       "t": "2026-12-24T11:40:25.062955Z",
       "category": "sports",
@@ -23719,6 +23707,18 @@
       "market_bid": 0.35,
       "edge": 0.006,
       "volume_fp": "67042.71"
+    },
+    {
+      "t": "2026-12-24T16:00:28.204738Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC25-T42",
+      "title": "Will the maximum temperature be >42\u00b0 on Dec 25, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC25",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
     }
   ]
 }
