@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-15T19:50:43.147132Z",
-      "dollars": 64.63
-    },
-    {
       "t": "2026-12-15T20:00:33.089029Z",
       "dollars": 64.63
     },
@@ -4799,39 +4795,13 @@
     {
       "t": "2026-12-24T04:40:34.545272Z",
       "dollars": 67.62
+    },
+    {
+      "t": "2026-12-24T04:50:42.203898Z",
+      "dollars": 67.62
     }
   ],
   "decisions": [
-    {
-      "t": "2026-11-07T22:20:36.197647Z",
-      "ticker": "KXNFLGAME-26NOV15BUFNYJ-BUF",
-      "title": "Buffalo wins",
-      "side": "no",
-      "fair_prob": 0.779,
-      "market_price": 0.83,
-      "edge": -0.051,
-      "dollars": 0.94,
-      "contracts": 4,
-      "intended_dollars": 0.94,
-      "intended_contracts": 4,
-      "status": "skipped_already_held",
-      "note": ""
-    },
-    {
-      "t": "2026-11-07T22:30:34.567539Z",
-      "ticker": "KXNFLGAME-26NOV15BUFNYJ-BUF",
-      "title": "Buffalo wins",
-      "side": "no",
-      "fair_prob": 0.779,
-      "market_price": 0.83,
-      "edge": -0.051,
-      "dollars": 0.94,
-      "contracts": 4,
-      "intended_dollars": 0.94,
-      "intended_contracts": 4,
-      "status": "skipped_already_held",
-      "note": ""
-    },
     {
       "kind": "cfb_halftime",
       "ticker": "KXNCAAFGAME-26NOV21WAKEGT-WAKE",
@@ -9307,9 +9277,41 @@
       "intended_contracts": 7,
       "status": "executed",
       "note": "order_id=01a2a510-0420-702e-96bc-b7c5f187d6bf fill_count=7.0"
+    },
+    {
+      "t": "2026-12-24T04:50:24.837512Z",
+      "ticker": "KXNBAGAME-26DEC25PHILAL-PHI",
+      "title": "Philadelphia wins",
+      "side": "no",
+      "fair_prob": 0.305,
+      "market_price": 0.39,
+      "edge": -0.085,
+      "net_edge": 0.059,
+      "dollars": 3.1,
+      "contracts": 5.0,
+      "intended_dollars": 3.38,
+      "intended_contracts": 5,
+      "status": "executed",
+      "note": "order_id=01a2a662-d668-70bd-a587-9b21f2ee9530 fill_count=5.0"
+    },
+    {
+      "t": "2026-12-24T04:50:24.837512Z",
+      "ticker": "KXNBAGAME-26DEC25PHILAL-LAL",
+      "title": "Los Angeles L wins",
+      "side": "yes",
+      "fair_prob": 0.695,
+      "market_price": 0.63,
+      "edge": 0.065,
+      "net_edge": 0.049,
+      "dollars": 3.38,
+      "contracts": 5,
+      "intended_dollars": 3.38,
+      "intended_contracts": 5,
+      "status": "skipped_same_event",
+      "note": ""
     }
   ],
-  "updated_at": "2026-12-24T04:40:34.545503Z",
+  "updated_at": "2026-12-24T04:50:42.203985Z",
   "env": "prod",
   "prod_edge_observations": [
     {
