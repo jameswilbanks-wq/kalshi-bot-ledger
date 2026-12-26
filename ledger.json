@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-18T12:30:44.087274Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-18T12:40:50.222652Z",
       "dollars": 74.12
     },
@@ -4799,24 +4795,13 @@
     {
       "t": "2026-12-26T21:21:02.465719Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-26T21:30:35.323069Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
-    {
-      "t": "2026-11-07T22:40:23.258194Z",
-      "ticker": "KXNFLGAME-26NOV15BUFNYJ-BUF",
-      "title": "Buffalo wins",
-      "side": "no",
-      "fair_prob": 0.779,
-      "market_price": 0.83,
-      "edge": -0.051,
-      "dollars": 0.92,
-      "contracts": 4,
-      "intended_dollars": 0.92,
-      "intended_contracts": 4,
-      "status": "skipped_already_held",
-      "note": ""
-    },
     {
       "kind": "cfb_halftime",
       "ticker": "KXNCAAFGAME-26NOV14WAKESMU-WAKE",
@@ -9315,23 +9300,27 @@
       "intended_contracts": 5,
       "status": "skipped_same_event",
       "note": ""
+    },
+    {
+      "t": "2026-12-26T21:30:15.066236Z",
+      "ticker": "KXNFLGAME-27JAN03SEACAR-SEA",
+      "title": "Seattle wins",
+      "side": "no",
+      "fair_prob": 0.634,
+      "market_price": 0.69,
+      "edge": -0.056,
+      "net_edge": 0.031,
+      "dollars": 1.92,
+      "contracts": 6.0,
+      "intended_dollars": 2.17,
+      "intended_contracts": 6,
+      "status": "executed",
+      "note": "order_id=01a2b442-ee58-7cd1-a41f-f60fcdfcc29f fill_count=6.0"
     }
   ],
-  "updated_at": "2026-12-26T21:21:02.466022Z",
+  "updated_at": "2026-12-26T21:30:35.323551Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-26T16:40:31.185741Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC26INDUTA-IND",
-      "title": "Indiana wins",
-      "event_ticker": "KXNBAGAME-26DEC26INDUTA",
-      "fair_prob": 0.571,
-      "market_price": 0.58,
-      "market_bid": 0.56,
-      "edge": -0.009,
-      "volume_fp": "64091.33"
-    },
     {
       "t": "2026-12-26T16:40:31.185850Z",
       "category": "sports",
@@ -23719,6 +23708,18 @@
       "market_bid": 0.28,
       "edge": 0.005,
       "volume_fp": "52795.34"
+    },
+    {
+      "t": "2026-12-26T21:30:25.523181Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC27-T68",
+      "title": "Will the maximum temperature be >68\u00b0 on Dec 27, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC27",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
     }
   ]
 }
