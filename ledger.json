@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-18T09:40:52.285740Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-18T09:51:01.648132Z",
       "dollars": 74.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-26T18:31:23.907547Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-26T18:40:33.696914Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
@@ -9317,21 +9317,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-26T18:31:23.907770Z",
+  "updated_at": "2026-12-26T18:40:33.697257Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-26T13:10:29.718790Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03PITTEN-PIT",
-      "title": "Pittsburgh wins",
-      "event_ticker": "KXNFLGAME-27JAN03PITTEN",
-      "fair_prob": 0.547,
-      "market_price": 0.55,
-      "market_bid": 0.54,
-      "edge": -0.003,
-      "volume_fp": "4734.93"
-    },
     {
       "t": "2026-12-26T13:10:29.718841Z",
       "category": "sports",
@@ -23719,6 +23707,18 @@
       "market_bid": 0.77,
       "edge": -0.012,
       "volume_fp": "269541.55"
+    },
+    {
+      "t": "2026-12-26T18:40:26.245777Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC27-T68",
+      "title": "Will the maximum temperature be >68\u00b0 on Dec 27, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC27",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
     }
   ]
 }
