@@ -1,7 +1,7 @@
 {
   "params": {
     "rho": 0.1,
-    "leg_haircut": 0.9015,
+    "leg_haircut": 0.9253,
     "cfb_haircut": 0.03,
     "props_tier": 0,
     "cfb_tier": 0,
@@ -13,7 +13,7 @@
     "long_enabled": true,
     "nba80_tier": 0,
     "nba80_enabled": true,
-    "updated": "2026-12-25"
+    "updated": "2026-12-26"
   },
   "legs": {
     "KXNBA3PT-26DEC16GSWIND-INDTHALIBURTON0-4": {
@@ -1189,42 +1189,48 @@
       "player": "vj edgecombe",
       "stat": "assists",
       "p": 0.4099,
-      "t": "2026-12-18T01:01:07.033594Z"
+      "t": "2026-12-18T01:01:07.033594Z",
+      "o": 1
     },
     "KXNBAAST-26DEC17PORIND-INDANEMBHARD2-8": {
       "game": "KXNBAAST",
       "player": "andrew nembhard",
       "stat": "assists",
       "p": 0.5658,
-      "t": "2026-12-18T01:01:07.033597Z"
+      "t": "2026-12-18T01:01:07.033597Z",
+      "o": 1
     },
     "KXNBAAST-26DEC17DALPHI-DALCFLAGG32-10": {
       "game": "KXNBAAST",
       "player": "cooper flagg",
       "stat": "assists",
       "p": 0.4591,
-      "t": "2026-12-18T01:01:07.033600Z"
+      "t": "2026-12-18T01:01:07.033600Z",
+      "o": 1
     },
     "KXNBAAST-26DEC17PORIND-PORDCLINGAN23-4": {
       "game": "KXNBAAST",
       "player": "donovan clingan",
       "stat": "assists",
       "p": 0.369,
-      "t": "2026-12-18T01:01:07.033604Z"
+      "t": "2026-12-18T01:01:07.033604Z",
+      "o": 0
     },
     "KXNBA3PT-26DEC17DALPHI-PHITMAXEY0-3": {
       "game": "KXNBA3PT",
       "player": "tyrese maxey",
       "stat": "threes",
       "p": 0.363,
-      "t": "2026-12-18T01:01:07.033607Z"
+      "t": "2026-12-18T01:01:07.033607Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC17DALPHI-PHIVEDGECOMBE77-2": {
       "game": "KXNBA3PT",
       "player": "vj edgecombe",
       "stat": "threes",
       "p": 0.6142,
-      "t": "2026-12-18T01:01:07.033610Z"
+      "t": "2026-12-18T01:01:07.033610Z",
+      "o": 1
     },
     "KXNBA3PT-26DEC17DALPHI-PHIKCALDWELLPOPE1-1": {
       "game": "KXNBA3PT",
@@ -13782,13 +13788,109 @@
           "269 legs obs=0.424 pred=0.484"
         ]
       }
+    },
+    {
+      "d": "2026-12-26",
+      "settled": {
+        "legs": 6,
+        "bets": 0,
+        "calls": 7
+      },
+      "combo_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "combo_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "long_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_live": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "nba80_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "cfb_live": {
+        "n": 5,
+        "wins": 5,
+        "stake": 8.87,
+        "pnl": 3.94,
+        "roi": 0.44458850056369786,
+        "pred": 0.9321999999999999
+      },
+      "cfb_paper": {
+        "n": 0,
+        "wins": 0,
+        "stake": 0,
+        "pnl": 0,
+        "roi": 0.0,
+        "pred": 0.0
+      },
+      "legs_settled": 152,
+      "params": {
+        "rho": 0.1,
+        "leg_haircut": 0.9253,
+        "cfb_haircut": 0.03,
+        "props_tier": 0,
+        "cfb_tier": 0,
+        "cfbp_tier": 0,
+        "props_enabled": true,
+        "cfb_enabled": true,
+        "cfbp_enabled": true,
+        "long_tier": 0,
+        "long_enabled": true,
+        "nba80_tier": 0,
+        "nba80_enabled": true,
+        "updated": "2026-12-26"
+      },
+      "changes": {
+        "leg_haircut": [
+          0.9015,
+          0.9253,
+          "152 legs obs=0.480 pred=0.490"
+        ]
+      }
     }
   ],
   "credits": {
     "d": "2026-12-26",
     "used": 72
   },
-  "updated_at": "2026-12-26T08:50:51.100790Z",
+  "updated_at": "2026-12-26T09:01:12.713998Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
