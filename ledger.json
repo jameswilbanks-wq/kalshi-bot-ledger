@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-18T06:51:10.036730Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-18T07:01:42.856677Z",
       "dollars": 74.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-26T15:40:49.247620Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-26T15:51:09.884373Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
@@ -9317,21 +9317,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-26T15:40:49.248015Z",
+  "updated_at": "2026-12-26T15:51:09.884597Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-26T10:10:35.898325Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03INDCLE-IND",
-      "title": "Indianapolis wins",
-      "event_ticker": "KXNFLGAME-27JAN03INDCLE",
-      "fair_prob": 0.312,
-      "market_price": 0.31,
-      "market_bid": 0.27,
-      "edge": 0.002,
-      "volume_fp": "613.01"
-    },
     {
       "t": "2026-12-26T10:10:35.898373Z",
       "category": "sports",
@@ -23710,6 +23698,18 @@
     },
     {
       "t": "2026-12-26T15:40:38.455777Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC27-T53",
+      "title": "Will the maximum temperature be >53\u00b0 on Dec 27, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC27",
+      "fair_prob": 0.06,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.05,
+      "volume_fp": "606.00"
+    },
+    {
+      "t": "2026-12-26T15:50:59.359123Z",
       "category": "weather",
       "ticker": "KXHIGHNY-26DEC27-T53",
       "title": "Will the maximum temperature be >53\u00b0 on Dec 27, 2026?",
