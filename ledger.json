@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-18T10:01:13.568660Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-18T10:10:45.108561Z",
       "dollars": 74.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-26T18:51:06.558762Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-26T19:01:31.363730Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
@@ -9317,21 +9317,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-26T18:51:06.558926Z",
+  "updated_at": "2026-12-26T19:01:31.364079Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-26T13:10:29.718888Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03NYGDAL-DAL",
-      "title": "Dallas wins",
-      "event_ticker": "KXNFLGAME-27JAN03NYGDAL",
-      "fair_prob": 0.559,
-      "market_price": 0.56,
-      "market_bid": 0.54,
-      "edge": -0.001,
-      "volume_fp": "478.93"
-    },
     {
       "t": "2026-12-26T13:10:29.718935Z",
       "category": "sports",
@@ -23710,6 +23698,18 @@
     },
     {
       "t": "2026-12-26T18:50:58.511356Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC27-T68",
+      "title": "Will the maximum temperature be >68\u00b0 on Dec 27, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC27",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
+    },
+    {
+      "t": "2026-12-26T19:01:23.277960Z",
       "category": "weather",
       "ticker": "KXHIGHAUS-26DEC27-T68",
       "title": "Will the maximum temperature be >68\u00b0 on Dec 27, 2026?",
