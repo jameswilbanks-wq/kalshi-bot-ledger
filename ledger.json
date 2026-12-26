@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-18T08:50:57.023434Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-18T09:00:52.399043Z",
       "dollars": 74.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-26T17:40:51.799958Z",
       "dollars": 64.44
+    },
+    {
+      "t": "2026-12-26T17:50:32.121279Z",
+      "dollars": 64.44
     }
   ],
   "decisions": [
@@ -9317,21 +9317,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-26T17:40:51.800336Z",
+  "updated_at": "2026-12-26T17:50:32.121359Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-26T11:40:49.068215Z",
-      "category": "sports",
-      "ticker": "KXNCAAFGAME-26DEC26MRSHCMU-CMU",
-      "title": "Central Michigan wins",
-      "event_ticker": "KXNCAAFGAME-26DEC26MRSHCMU",
-      "fair_prob": 0.381,
-      "market_price": 0.37,
-      "market_bid": 0.36,
-      "edge": 0.011,
-      "volume_fp": "11318.33"
-    },
     {
       "t": "2026-12-26T11:40:49.068394Z",
       "category": "sports",
@@ -23719,6 +23707,18 @@
       "market_bid": 0.72,
       "edge": -0.009,
       "volume_fp": "359363.04"
+    },
+    {
+      "t": "2026-12-26T17:50:21.739584Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC27-T53",
+      "title": "Will the maximum temperature be >53\u00b0 on Dec 27, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC27",
+      "fair_prob": 0.06,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.05,
+      "volume_fp": "675.35"
     }
   ]
 }
