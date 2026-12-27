@@ -2,40 +2,6 @@
   "env": "prod",
   "trades": [
     {
-      "id": "KXNCAAFGAME-26NOV21WAKEGT-WAKE|yes",
-      "ts": "2026-11-07T22:30:36.929507Z",
-      "source": "bot",
-      "live": true,
-      "strategy": "cfb",
-      "event": "26NOV21WAKEGT",
-      "title": "KXNCAAFGAME-26NOV21WAKEGT-WAKE",
-      "ticker": "KXNCAAFGAME-26NOV21WAKEGT-WAKE",
-      "side": "YES",
-      "contracts": 1,
-      "price": 0.9,
-      "cost": 0.9,
-      "payout": -0.02,
-      "status": "lost",
-      "note": ""
-    },
-    {
-      "id": "KXNCAAFGAME-26NOV14WAKESMU-WAKE|yes",
-      "ts": "2026-11-07T22:40:25.317106Z",
-      "source": "bot",
-      "live": true,
-      "strategy": "cfb",
-      "event": "26NOV14WAKESMU",
-      "title": "KXNCAAFGAME-26NOV14WAKESMU-WAKE",
-      "ticker": "KXNCAAFGAME-26NOV14WAKESMU-WAKE",
-      "side": "YES",
-      "contracts": 5,
-      "price": 0.56,
-      "cost": 2.8,
-      "payout": -0.17,
-      "status": "lost",
-      "note": ""
-    },
-    {
       "id": "KXNCAAFGAME-26NOV14ORSTBSU-BSU|yes",
       "ts": "2026-11-08T00:40:29.218589Z",
       "source": "bot",
@@ -388,6 +354,23 @@
       "legs_v": 3
     },
     {
+      "id": "KXNCAAFGAME-26NOV14WAKESMU-WAKE|yes",
+      "ts": "2026-11-14T20:32:54.746984Z",
+      "source": "bot",
+      "live": true,
+      "strategy": "cfb",
+      "event": "26NOV14WAKESMU",
+      "title": "KXNCAAFGAME-26NOV14WAKESMU-WAKE",
+      "ticker": "KXNCAAFGAME-26NOV14WAKESMU-WAKE",
+      "side": "YES",
+      "contracts": 5,
+      "price": 0.56,
+      "cost": 2.8,
+      "payout": -0.17,
+      "status": "lost",
+      "note": "from settlements (no fill record)"
+    },
+    {
       "id": "KXNCAAFGAME-26NOV14WAKESMU-WAKE|no",
       "ts": "2026-11-14T20:32:54.746984Z",
       "source": "manual",
@@ -554,6 +537,23 @@
       "price": 0.62,
       "cost": 3.1,
       "payout": -0.08,
+      "status": "lost",
+      "note": "from settlements (no fill record)"
+    },
+    {
+      "id": "KXNCAAFGAME-26NOV21WAKEGT-WAKE|yes",
+      "ts": "2026-11-21T20:37:49.127911Z",
+      "source": "bot",
+      "live": true,
+      "strategy": "cfb",
+      "event": "26NOV21WAKEGT",
+      "title": "KXNCAAFGAME-26NOV21WAKEGT-WAKE",
+      "ticker": "KXNCAAFGAME-26NOV21WAKEGT-WAKE",
+      "side": "YES",
+      "contracts": 1,
+      "price": 0.9,
+      "cost": 0.9,
+      "payout": -0.02,
       "status": "lost",
       "note": "from settlements (no fill record)"
     },
@@ -1222,5 +1222,5 @@
     }
   ],
   "balance": 59.37,
-  "updated_at": "2026-12-26T23:30:43.791131Z"
+  "updated_at": "2026-12-27T13:40:46.949884Z"
 }
