@@ -16,22 +16,6 @@
     "updated": "2026-12-27"
   },
   "legs": {
-    "KXNBAAST-26DEC17DALPHI-PHIVEDGECOMBE77-4": {
-      "game": "KXNBAAST",
-      "player": "vj edgecombe",
-      "stat": "assists",
-      "p": 0.4099,
-      "t": "2026-12-18T01:01:07.033594Z",
-      "o": 1
-    },
-    "KXNBAAST-26DEC17PORIND-INDANEMBHARD2-8": {
-      "game": "KXNBAAST",
-      "player": "andrew nembhard",
-      "stat": "assists",
-      "p": 0.5658,
-      "t": "2026-12-18T01:01:07.033597Z",
-      "o": 1
-    },
     "KXNBAAST-26DEC17DALPHI-DALCFLAGG32-10": {
       "game": "KXNBAAST",
       "player": "cooper flagg",
@@ -8435,6 +8419,20 @@
       "stat": "assists",
       "p": 0.4813,
       "t": "2026-12-27T05:01:10.374679Z"
+    },
+    "KXNFLRECYDS-26DEC27CLEBAL-BALJHILL43-10": {
+      "game": "KXNFLRECYDS",
+      "player": "justice hill",
+      "stat": "rec_yds",
+      "p": 0.5053,
+      "t": "2026-12-27T19:01:02.251402Z"
+    },
+    "KXNFLRSHYDS-26DEC27CARPIT-CARCHUBBARD30-80": {
+      "game": "KXNFLRSHYDS",
+      "player": "chuba hubbard",
+      "stat": "rush_yds",
+      "p": 0.5,
+      "t": "2026-12-27T19:01:02.251435Z"
     }
   },
   "bets": [
@@ -13846,114 +13844,14 @@
   ],
   "credits": {
     "d": "2026-12-27",
-    "used": 112
+    "used": 148
   },
-  "updated_at": "2026-12-27T18:50:31.670343Z",
+  "updated_at": "2026-12-27T19:01:03.179699Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
   },
   "nocons": [
-    {
-      "t": "2026-12-26T19:01:10.428937Z",
-      "series": "KXNBAAST",
-      "stat": "assists",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 5,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 12,
-        "keys": 73,
-        "keys_over_only": 61,
-        "keys_few_books": 6,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 6
-      },
-      "nocons": {
-        "over_only": 24,
-        "no_line": 10,
-        "few_books": 4,
-        "no_player": 265
-      },
-      "ex": [
-        "ja morant 10+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
-        "trae young 14+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
-        "will riley 6+ no_line {'near': [4.5, 3.5, 2.5]}",
-        "will riley 2+ few_books {'over': 3, 'under': 1, 'pair': 1, 'books': 3}",
-        "bilal coulibaly 6+ no_line {'near': [4.5, 3.5, 2.5]}",
-        "isaiah joe 8+ no_player {}"
-      ]
-    },
-    {
-      "t": "2026-12-26T19:01:10.428937Z",
-      "series": "KXNBA3PT",
-      "stat": "threes",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 4,
-        "alt_mkts": 6,
-        "books": 6,
-        "players": 12,
-        "keys": 58,
-        "keys_over_only": 44,
-        "keys_few_books": 8,
-        "keys_wide": 1,
-        "keys_dup_book": 0,
-        "priced": 5
-      },
-      "nocons": {
-        "over_only": 29,
-        "no_line": 7,
-        "few_books": 8,
-        "no_player": 342,
-        "wide_spread": 1
-      },
-      "ex": [
-        "alex sarr 6+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
-        "will riley 5+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "will riley 1+ no_line {'near': [1.5, 2.5, 3.5]}",
-        "bilal coulibaly 4+ no_line {'near': [2.5, 1.5, 0.5]}",
-        "bilal coulibaly 1+ few_books {'over': 4, 'under': 2, 'pair': 2, 'books': 2}",
-        "kevin porter jr 4+ no_player {}"
-      ]
-    },
-    {
-      "t": "2026-12-26T20:00:33.552318Z",
-      "series": "KXNBAPTS",
-      "stat": "points",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 6,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 13,
-        "keys": 164,
-        "keys_over_only": 143,
-        "keys_few_books": 13,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 8
-      },
-      "nocons": {
-        "no_player": 310,
-        "over_only": 25,
-        "no_line": 9,
-        "few_books": 3
-      },
-      "ex": [
-        "zuby ejiofor 15+ no_player {}",
-        "zuby ejiofor 10+ no_player {}",
-        "alex sarr 35+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "toumani camara 25+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "will riley 20+ no_line {'near': [22.5, 23.5, 24.5]}",
-        "bilal coulibaly 20+ no_line {'near': [9.5, 8.5, 7.5]}"
-      ]
-    },
     {
       "t": "2026-12-26T20:00:33.552318Z",
       "series": "KXNBAREB",
@@ -15827,6 +15725,105 @@
         "baba miller 2+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
         "baba miller 1+ few_books {'over': 3, 'under': 1, 'pair': 1, 'books': 2}",
         "cameron boozer 2+ few_books {'over': 5, 'under': 2, 'pair': 2, 'books': 3}"
+      ]
+    },
+    {
+      "t": "2026-12-27T19:00:53.193978Z",
+      "series": "KXNFLPASSYDS",
+      "stat": "pass_yds",
+      "odds": {
+        "events": 6,
+        "http_fail": 0,
+        "main_mkts": 35,
+        "alt_mkts": 35,
+        "books": 7,
+        "players": 12,
+        "keys": 306,
+        "keys_over_only": 255,
+        "keys_few_books": 51,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 0
+      },
+      "nocons": {
+        "no_player": 87,
+        "no_line": 7,
+        "over_only": 90,
+        "few_books": 4
+      },
+      "ex": [
+        "geno smith 125+ no_player {}",
+        "jacoby brissett 125+ no_line {'near': [149.5, 159.5, 169.5]}",
+        "daniel jones 350+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "daniel jones 325+ over_only {'over': 2, 'under': 0, 'pair': 0, 'books': 2}",
+        "trevor lawrence 400+ no_player {}",
+        "malik willis 325+ no_line {'near': [299.5, 349.5, 274.5]}"
+      ]
+    },
+    {
+      "t": "2026-12-27T19:00:53.193978Z",
+      "series": "KXNFLRECYDS",
+      "stat": "rec_yds",
+      "odds": {
+        "events": 6,
+        "http_fail": 0,
+        "main_mkts": 35,
+        "alt_mkts": 35,
+        "books": 7,
+        "players": 85,
+        "keys": 1062,
+        "keys_over_only": 854,
+        "keys_few_books": 187,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 21
+      },
+      "nocons": {
+        "no_line": 83,
+        "over_only": 589,
+        "few_books": 28,
+        "no_player": 524
+      },
+      "ex": [
+        "braelon allen 5+ no_line {'near': [2.5, 0.5, 9.5]}",
+        "jalen mcmillan 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "charlie kolar 65+ no_line {'near': [69.5, 59.5, 55.5]}",
+        "chris blair 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "rico dowdle 5+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 2}",
+        "chris godwin jr 5+ no_player {}"
+      ]
+    },
+    {
+      "t": "2026-12-27T19:00:53.193978Z",
+      "series": "KXNFLRSHYDS",
+      "stat": "rush_yds",
+      "odds": {
+        "events": 6,
+        "http_fail": 0,
+        "main_mkts": 35,
+        "alt_mkts": 35,
+        "books": 7,
+        "players": 37,
+        "keys": 454,
+        "keys_over_only": 355,
+        "keys_few_books": 89,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 10
+      },
+      "nocons": {
+        "no_line": 47,
+        "over_only": 260,
+        "few_books": 8,
+        "no_player": 222
+      },
+      "ex": [
+        "bryce young 35+ no_line {'near': [39.5, 29.5, 24.5]}",
+        "malik willis 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "chuba hubbard 45+ no_line {'near': [39.5, 49.5, 59.5]}",
+        "jaylen warren 30+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
+        "jacoby brissett 5+ few_books {'over': 1, 'under': 1, 'pair': 1, 'books': 1}",
+        "khalil herbert 5+ few_books {'over': 3, 'under': 2, 'pair': 2, 'books': 2}"
       ]
     }
   ]
