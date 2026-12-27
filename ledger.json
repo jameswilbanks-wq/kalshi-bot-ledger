@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-19T10:01:03.992024Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-19T10:11:00.591053Z",
       "dollars": 74.12
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-27T18:50:44.954044Z",
       "dollars": 59.37
+    },
+    {
+      "t": "2026-12-27T19:01:16.002786Z",
+      "dollars": 59.37
     }
   ],
   "decisions": [
@@ -9327,21 +9327,9 @@
       "note": ""
     }
   ],
-  "updated_at": "2026-12-27T18:50:44.954486Z",
+  "updated_at": "2026-12-27T19:01:16.003042Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-27T11:30:23.181880Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC27OKCHOU-OKC",
-      "title": "Oklahoma City wins",
-      "event_ticker": "KXNBAGAME-26DEC27OKCHOU",
-      "fair_prob": 0.121,
-      "market_price": 0.11,
-      "market_bid": 0.1,
-      "edge": 0.011,
-      "volume_fp": "356898.59"
-    },
     {
       "t": "2026-12-27T11:30:23.181921Z",
       "category": "sports",
@@ -23729,6 +23717,18 @@
       "market_bid": 0.56,
       "edge": -0.012,
       "volume_fp": "65856.18"
+    },
+    {
+      "t": "2026-12-27T19:01:05.752295Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC28-T55",
+      "title": "Will the maximum temperature be >55\u00b0 on Dec 28, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC28",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "373.02"
     }
   ]
 }
