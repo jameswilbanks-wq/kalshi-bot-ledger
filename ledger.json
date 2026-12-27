@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-19T11:00:58.556252Z",
-      "dollars": 74.12
-    },
-    {
       "t": "2026-12-19T11:10:52.125741Z",
       "dollars": 74.12
     },
@@ -4799,24 +4795,13 @@
     {
       "t": "2026-12-27T19:50:38.454015Z",
       "dollars": 59.37
+    },
+    {
+      "t": "2026-12-27T20:01:21.124359Z",
+      "dollars": 59.37
     }
   ],
   "decisions": [
-    {
-      "t": "2026-11-07T23:10:23.308746Z",
-      "ticker": "KXNFLGAME-26NOV15BUFNYJ-BUF",
-      "title": "Buffalo wins",
-      "side": "no",
-      "fair_prob": 0.779,
-      "market_price": 0.83,
-      "edge": -0.051,
-      "dollars": 0.87,
-      "contracts": 4,
-      "intended_dollars": 0.87,
-      "intended_contracts": 4,
-      "status": "skipped_already_held",
-      "note": ""
-    },
     {
       "t": "2026-11-07T23:20:19.227975Z",
       "ticker": "KXNFLGAME-26NOV15PITCIN-PIT",
@@ -9325,47 +9310,27 @@
       "intended_contracts": 6,
       "status": "skipped_already_held",
       "note": ""
+    },
+    {
+      "t": "2026-12-27T20:00:55.067660Z",
+      "ticker": "KXNBAGAME-26DEC27INDDEN-DEN",
+      "title": "Denver wins",
+      "side": "no",
+      "fair_prob": 0.782,
+      "market_price": 0.84,
+      "edge": -0.058,
+      "net_edge": 0.038,
+      "dollars": 1.7,
+      "contracts": 10.0,
+      "intended_dollars": 1.7,
+      "intended_contracts": 10,
+      "status": "executed",
+      "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2026-12-27T19:50:38.454439Z",
+  "updated_at": "2026-12-27T20:01:21.124693Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-27T12:20:45.201604Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03PHISF-SF",
-      "title": "San Francisco wins",
-      "event_ticker": "KXNFLGAME-27JAN03PHISF",
-      "fair_prob": 0.904,
-      "market_price": 0.92,
-      "market_bid": 0.9,
-      "edge": -0.016,
-      "volume_fp": "39772.33"
-    },
-    {
-      "t": "2026-12-27T12:20:45.201656Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
-      "title": "Philadelphia wins",
-      "event_ticker": "KXNFLGAME-27JAN03PHISF",
-      "fair_prob": 0.096,
-      "market_price": 0.1,
-      "market_bid": 0.08,
-      "edge": -0.004,
-      "volume_fp": "88449.03"
-    },
-    {
-      "t": "2026-12-27T12:20:45.201710Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
-      "title": "Detroit wins",
-      "event_ticker": "KXNFLGAME-27JAN03DETCHI",
-      "fair_prob": 0.373,
-      "market_price": 0.39,
-      "market_bid": 0.38,
-      "edge": -0.017,
-      "volume_fp": "9336.36"
-    },
     {
       "t": "2026-12-27T12:20:45.201763Z",
       "category": "sports",
@@ -23729,6 +23694,42 @@
       "market_bid": 0.57,
       "edge": -0.017,
       "volume_fp": "108199.90"
+    },
+    {
+      "t": "2026-12-27T20:01:09.462073Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC28-T55",
+      "title": "Will the maximum temperature be >55\u00b0 on Dec 28, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC28",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "373.02"
+    },
+    {
+      "t": "2026-12-27T20:01:11.015540Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC28-T48",
+      "title": "Will the maximum temperature be >48\u00b0 on Dec 28, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC28",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "62.00"
+    },
+    {
+      "t": "2026-12-27T20:01:12.066080Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC28-T69",
+      "title": "Will the maximum temperature be >69\u00b0 on Dec 28, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC28",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "15.91"
     }
   ]
 }
