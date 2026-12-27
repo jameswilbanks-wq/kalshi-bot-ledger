@@ -16,41 +16,6 @@
     "updated": "2026-12-27"
   },
   "legs": {
-    "KXNBAAST-26DEC17ATLDEN-DENCBRAUN0-4": {
-      "game": "KXNBAAST",
-      "player": "christian braun",
-      "stat": "assists",
-      "p": 0.3939,
-      "t": "2026-12-18T04:00:39.364038Z"
-    },
-    "KXNBAPTS-26DEC18GSWTOR-GSWGSANTOS15-10": {
-      "game": "KXNBAPTS",
-      "player": "gui santos",
-      "stat": "points",
-      "p": 0.4893,
-      "t": "2026-12-19T01:00:37.239998Z"
-    },
-    "KXNBAPTS-26DEC18CLEDET-CLEEMOBLEY4-15": {
-      "game": "KXNBAPTS",
-      "player": "evan mobley",
-      "stat": "points",
-      "p": 0.4893,
-      "t": "2026-12-19T01:00:37.240011Z"
-    },
-    "KXNBAPTS-26DEC18CLEDET-CLEDMITCHELL45-30": {
-      "game": "KXNBAPTS",
-      "player": "donovan mitchell",
-      "stat": "points",
-      "p": 0.504,
-      "t": "2026-12-19T01:00:37.240015Z"
-    },
-    "KXNBAPTS-26DEC18UTABOS-BOSMROBINSON4-5": {
-      "game": "KXNBAPTS",
-      "player": "mitchell robinson",
-      "stat": "points",
-      "p": 0.504,
-      "t": "2026-12-19T01:00:37.240019Z"
-    },
     "KXNBAPTS-26DEC18CLEDET-DETKHUERTERSF-10": {
       "game": "KXNBAPTS",
       "player": "kevin huerter",
@@ -8415,6 +8380,41 @@
       "stat": "rush_yds",
       "p": 0.4987,
       "t": "2026-12-27T22:00:23.467311Z"
+    },
+    "KXNFLRECYDS-26DEC27SFKC-SFKALLEN10-60": {
+      "game": "KXNFLRECYDS",
+      "player": "keenan allen",
+      "stat": "rec_yds",
+      "p": 0.5,
+      "t": "2026-12-27T23:00:20.117800Z"
+    },
+    "KXNFLRECYDS-26DEC27SFKC-KCEJOHNSON10-10": {
+      "game": "KXNFLRECYDS",
+      "player": "emmett johnson",
+      "stat": "rec_yds",
+      "p": 0.4087,
+      "t": "2026-12-27T23:00:20.117809Z"
+    },
+    "KXNFLRECYDS-26DEC27TENLV-TENTPOLLARD20-15": {
+      "game": "KXNFLRECYDS",
+      "player": "tony pollard",
+      "stat": "rec_yds",
+      "p": 0.4899,
+      "t": "2026-12-27T23:00:20.117813Z"
+    },
+    "KXNFLRECYDS-26DEC27SFKC-KCTKELCE87-80": {
+      "game": "KXNFLRECYDS",
+      "player": "travis kelce",
+      "stat": "rec_yds",
+      "p": 0.4946,
+      "t": "2026-12-27T23:00:20.117815Z"
+    },
+    "KXNFLRSHYDS-26DEC27TENLV-TENCWARD1-15": {
+      "game": "KXNFLRSHYDS",
+      "player": "cam ward",
+      "stat": "rush_yds",
+      "p": 0.5,
+      "t": "2026-12-27T23:00:20.117817Z"
     }
   },
   "bets": [
@@ -13826,112 +13826,14 @@
   ],
   "credits": {
     "d": "2026-12-27",
-    "used": 248
+    "used": 260
   },
-  "updated_at": "2026-12-27T22:50:35.369769Z",
+  "updated_at": "2026-12-27T23:00:21.134682Z",
   "spend": {
     "d": "2026-11-08",
     "cents": 0
   },
   "nocons": [
-    {
-      "t": "2026-12-26T23:00:40.496397Z",
-      "series": "KXNBA3PT",
-      "stat": "threes",
-      "odds": {
-        "events": 2,
-        "http_fail": 0,
-        "main_mkts": 4,
-        "alt_mkts": 7,
-        "books": 6,
-        "players": 21,
-        "keys": 64,
-        "keys_over_only": 54,
-        "keys_few_books": 5,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 5
-      },
-      "nocons": {
-        "no_player": 282,
-        "no_line": 35,
-        "over_only": 43,
-        "few_books": 4
-      },
-      "ex": [
-        "max christie 5+ no_player {}",
-        "max christie 4+ no_player {}",
-        "luguentz dort 6+ no_line {'near': [4.5]}",
-        "dyson daniels 4+ no_line {'near': [2.5]}",
-        "dyson daniels 3+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "grant williams 2+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}"
-      ]
-    },
-    {
-      "t": "2026-12-26T23:00:40.496397Z",
-      "series": "KXNFLPASSYDS",
-      "stat": "pass_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 6,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 2,
-        "keys": 53,
-        "keys_over_only": 45,
-        "keys_few_books": 7,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 1
-      },
-      "nocons": {
-        "over_only": 8,
-        "no_player": 213,
-        "no_line": 3
-      },
-      "ex": [
-        "joe burrow 175+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
-        "daniel jones 350+ no_player {}",
-        "daniel jones 325+ no_player {}",
-        "joe burrow 425+ no_line {'near': [349.5, 324.5, 299.5]}",
-        "joe burrow 400+ no_line {'near': [349.5, 324.5, 299.5]}",
-        "joe burrow 350+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}"
-      ]
-    },
-    {
-      "t": "2026-12-26T23:00:40.496397Z",
-      "series": "KXNFLRECYDS",
-      "stat": "rec_yds",
-      "odds": {
-        "events": 1,
-        "http_fail": 0,
-        "main_mkts": 6,
-        "alt_mkts": 6,
-        "books": 7,
-        "players": 15,
-        "keys": 183,
-        "keys_over_only": 148,
-        "keys_few_books": 29,
-        "keys_wide": 0,
-        "keys_dup_book": 0,
-        "priced": 6
-      },
-      "nocons": {
-        "over_only": 105,
-        "no_player": 1254,
-        "no_line": 27,
-        "few_books": 5
-      },
-      "ex": [
-        "jonathan taylor 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
-        "tee higgins 25+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}",
-        "calvin ridley 90+ no_player {}",
-        "calvin ridley 80+ no_player {}",
-        "samaje perine 55+ no_line {'near': [49.5, 59.5, 69.5]}",
-        "jamarr chase 45+ no_line {'near': [39.5, 49.5, 57.5]}"
-      ]
-    },
     {
       "t": "2026-12-26T23:00:40.496397Z",
       "series": "KXNFLRSHYDS",
@@ -15804,6 +15706,104 @@
         "fernando mendoza 5+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
         "chris rodriguez jr 50+ no_player {}",
         "chris rodriguez jr 40+ no_player {}"
+      ]
+    },
+    {
+      "t": "2026-12-27T23:00:14.123040Z",
+      "series": "KXNFLPASSYDS",
+      "stat": "pass_yds",
+      "odds": {
+        "events": 2,
+        "http_fail": 0,
+        "main_mkts": 13,
+        "alt_mkts": 12,
+        "books": 7,
+        "players": 4,
+        "keys": 98,
+        "keys_over_only": 78,
+        "keys_few_books": 20,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 0
+      },
+      "nocons": {
+        "over_only": 32,
+        "no_player": 39,
+        "no_line": 7
+      },
+      "ex": [
+        "cam ward 125+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
+        "trevor lawrence 400+ no_player {}",
+        "trevor lawrence 375+ no_player {}",
+        "cam ward 350+ over_only {'over': 1, 'under': 0, 'pair': 0, 'books': 1}",
+        "cam ward 325+ no_line {'near': [299.5, 349.5, 274.5]}",
+        "fernando mendoza 325+ no_line {'near': [299.5, 349.5, 289.5]}"
+      ]
+    },
+    {
+      "t": "2026-12-27T23:00:14.123040Z",
+      "series": "KXNFLRECYDS",
+      "stat": "rec_yds",
+      "odds": {
+        "events": 2,
+        "http_fail": 0,
+        "main_mkts": 13,
+        "alt_mkts": 12,
+        "books": 7,
+        "players": 27,
+        "keys": 321,
+        "keys_over_only": 255,
+        "keys_few_books": 53,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 13
+      },
+      "nocons": {
+        "no_player": 218,
+        "no_line": 59,
+        "over_only": 205,
+        "few_books": 8
+      },
+      "ex": [
+        "ian thomas 70+ no_player {}",
+        "josh downs 10+ no_line {'near': [38.5, 39.5, 49.5]}",
+        "cyrus allen 5+ no_line {'near': [7.5, 9.5, 14.5]}",
+        "ian thomas 65+ no_player {}",
+        "gunnar helm 10+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
+        "demarcus robinson 80+ over_only {'over': 4, 'under': 0, 'pair': 0, 'books': 4}"
+      ]
+    },
+    {
+      "t": "2026-12-27T23:00:14.123040Z",
+      "series": "KXNFLRSHYDS",
+      "stat": "rush_yds",
+      "odds": {
+        "events": 2,
+        "http_fail": 0,
+        "main_mkts": 13,
+        "alt_mkts": 12,
+        "books": 7,
+        "players": 11,
+        "keys": 134,
+        "keys_over_only": 104,
+        "keys_few_books": 25,
+        "keys_wide": 0,
+        "keys_dup_book": 0,
+        "priced": 5
+      },
+      "nocons": {
+        "over_only": 77,
+        "few_books": 3,
+        "no_line": 25,
+        "no_player": 110
+      },
+      "ex": [
+        "tony pollard 40+ over_only {'over': 5, 'under': 0, 'pair': 0, 'books': 5}",
+        "ashton jeanty 125+ over_only {'over': 3, 'under': 0, 'pair': 0, 'books': 3}",
+        "tony pollard 45+ few_books {'over': 2, 'under': 1, 'pair': 1, 'books': 1}",
+        "kenneth walker iii 45+ no_line {'near': [49.5, 59.5, 69.5]}",
+        "fernando mendoza 5+ no_line {'near': [8.5, 9.5, 10.5]}",
+        "chris rodriguez jr 50+ no_player {}"
       ]
     }
   ]
