@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-19T14:30:54.458596Z",
-      "dollars": 72.04
-    },
-    {
       "t": "2026-12-19T14:40:56.728676Z",
       "dollars": 72.04
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-27T23:21:05.050629Z",
       "dollars": 74.57
+    },
+    {
+      "t": "2026-12-27T23:30:31.935944Z",
+      "dollars": 74.57
     }
   ],
   "decisions": [
@@ -9328,21 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2026-12-27T23:21:05.050884Z",
+  "updated_at": "2026-12-27T23:30:31.936139Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-27T13:50:45.697782Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC27MINGSW-GSW",
-      "title": "Golden State wins",
-      "event_ticker": "KXNBAGAME-26DEC27MINGSW",
-      "fair_prob": 0.477,
-      "market_price": 0.48,
-      "market_bid": 0.47,
-      "edge": -0.003,
-      "volume_fp": "14150.09"
-    },
     {
       "t": "2026-12-27T13:50:45.697846Z",
       "category": "sports",
@@ -23730,6 +23718,18 @@
       "market_bid": 0.36,
       "edge": -0.0,
       "volume_fp": "649011.64"
+    },
+    {
+      "t": "2026-12-27T23:30:23.332687Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-26DEC28-T48",
+      "title": "Will the maximum temperature be >48\u00b0 on Dec 28, 2026?",
+      "event_ticker": "KXHIGHCHI-26DEC28",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "62.00"
     }
   ]
 }
