@@ -2,40 +2,6 @@
   "env": "prod",
   "trades": [
     {
-      "id": "KXNCAAFGAME-26NOV21IOWAILL-IOWA|yes",
-      "ts": "2026-11-08T02:10:13.009837Z",
-      "source": "bot",
-      "live": true,
-      "strategy": "cfb",
-      "event": "26NOV21IOWAILL",
-      "title": "KXNCAAFGAME-26NOV21IOWAILL-IOWA",
-      "ticker": "KXNCAAFGAME-26NOV21IOWAILL-IOWA",
-      "side": "YES",
-      "contracts": 2,
-      "price": 0.7,
-      "cost": 1.4,
-      "payout": -0.06,
-      "status": "lost",
-      "note": ""
-    },
-    {
-      "id": "KXNCAAFGAME-26NOV21UGASCAR-UGA|yes",
-      "ts": "2026-11-08T02:30:28.454968Z",
-      "source": "bot",
-      "live": true,
-      "strategy": "cfb",
-      "event": "26NOV21UGASCAR",
-      "title": "KXNCAAFGAME-26NOV21UGASCAR-UGA",
-      "ticker": "KXNCAAFGAME-26NOV21UGASCAR-UGA",
-      "side": "YES",
-      "contracts": 2,
-      "price": 0.79,
-      "cost": 1.58,
-      "payout": -0.05,
-      "status": "lost",
-      "note": ""
-    },
-    {
       "id": "KXNFLGAME-26NOV08NYGPHI-NYG|no",
       "ts": "2026-11-08T21:19:32.386281Z",
       "source": "bot",
@@ -575,6 +541,23 @@
       "note": "from settlements (no fill record)"
     },
     {
+      "id": "KXNCAAFGAME-26NOV21IOWAILL-IOWA|yes",
+      "ts": "2026-11-21T23:03:14.157416Z",
+      "source": "bot",
+      "live": true,
+      "strategy": "cfb",
+      "event": "26NOV21IOWAILL",
+      "title": "KXNCAAFGAME-26NOV21IOWAILL-IOWA",
+      "ticker": "KXNCAAFGAME-26NOV21IOWAILL-IOWA",
+      "side": "YES",
+      "contracts": 2,
+      "price": 0.7,
+      "cost": 1.4,
+      "payout": -0.06,
+      "status": "lost",
+      "note": "from settlements (no fill record)"
+    },
+    {
       "id": "KXNCAAFGAME-26NOV21IOWAILL-IOWA|no",
       "ts": "2026-11-21T23:03:14.157416Z",
       "source": "manual",
@@ -606,6 +589,23 @@
       "cost": 2.95,
       "payout": 4.92,
       "status": "won",
+      "note": "from settlements (no fill record)"
+    },
+    {
+      "id": "KXNCAAFGAME-26NOV21UGASCAR-UGA|yes",
+      "ts": "2026-11-22T03:56:59.293262Z",
+      "source": "bot",
+      "live": true,
+      "strategy": "cfb",
+      "event": "26NOV21UGASCAR",
+      "title": "KXNCAAFGAME-26NOV21UGASCAR-UGA",
+      "ticker": "KXNCAAFGAME-26NOV21UGASCAR-UGA",
+      "side": "YES",
+      "contracts": 2,
+      "price": 0.79,
+      "cost": 1.58,
+      "payout": -0.05,
+      "status": "lost",
       "note": "from settlements (no fill record)"
     },
     {
@@ -1239,5 +1239,5 @@
     }
   ],
   "balance": 80.07,
-  "updated_at": "2026-12-28T07:40:39.589269Z"
+  "updated_at": "2026-12-28T08:01:05.123269Z"
 }
