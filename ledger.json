@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-20T10:40:42.108693Z",
-      "dollars": 63.23
-    },
-    {
       "t": "2026-12-20T10:50:48.523161Z",
       "dollars": 63.23
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-28T19:20:40.423728Z",
       "dollars": 80.07
+    },
+    {
+      "t": "2026-12-28T19:30:37.525951Z",
+      "dollars": 80.07
     }
   ],
   "decisions": [
@@ -9328,33 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2026-12-28T19:20:40.424328Z",
+  "updated_at": "2026-12-28T19:30:37.526187Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-28T14:40:41.625271Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03DENNE-NE",
-      "title": "New England wins",
-      "event_ticker": "KXNFLGAME-27JAN03DENNE",
-      "fair_prob": 0.398,
-      "market_price": 0.4,
-      "market_bid": 0.38,
-      "edge": -0.002,
-      "volume_fp": "11689.75"
-    },
-    {
-      "t": "2026-12-28T14:40:41.625387Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03DENNE-DEN",
-      "title": "Denver wins",
-      "event_ticker": "KXNFLGAME-27JAN03DENNE",
-      "fair_prob": 0.602,
-      "market_price": 0.62,
-      "market_bid": 0.61,
-      "edge": -0.018,
-      "volume_fp": "16715.31"
-    },
     {
       "t": "2026-12-28T14:40:41.625478Z",
       "category": "sports",
@@ -23730,6 +23706,30 @@
       "market_bid": 0.8,
       "edge": -0.021,
       "volume_fp": "290009.85"
+    },
+    {
+      "t": "2026-12-28T19:30:26.794686Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-26DEC29-T53",
+      "title": "Will the maximum temperature be >53\u00b0 on Dec 29, 2026?",
+      "event_ticker": "KXHIGHNY-26DEC29",
+      "fair_prob": 0.091,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.081,
+      "volume_fp": "668.50"
+    },
+    {
+      "t": "2026-12-28T19:30:29.341394Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-26DEC29-T65",
+      "title": "Will the maximum temperature be >65\u00b0 on Dec 29, 2026?",
+      "event_ticker": "KXHIGHAUS-26DEC29",
+      "fair_prob": 0.187,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.177,
+      "volume_fp": "13.50"
     }
   ]
 }
