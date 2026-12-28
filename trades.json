@@ -2,23 +2,6 @@
   "env": "prod",
   "trades": [
     {
-      "id": "KXNCAAFGAME-26NOV14ORSTBSU-BSU|yes",
-      "ts": "2026-11-08T00:40:29.218589Z",
-      "source": "bot",
-      "live": true,
-      "strategy": "cfb",
-      "event": "26NOV14ORSTBSU",
-      "title": "KXNCAAFGAME-26NOV14ORSTBSU-BSU",
-      "ticker": "KXNCAAFGAME-26NOV14ORSTBSU-BSU",
-      "side": "YES",
-      "contracts": 3,
-      "price": 0.73,
-      "cost": 2.19,
-      "payout": -0.07,
-      "status": "lost",
-      "note": ""
-    },
-    {
       "id": "KXNCAAFGAME-26NOV21IOWAILL-IOWA|yes",
       "ts": "2026-11-08T02:10:13.009837Z",
       "source": "bot",
@@ -116,8 +99,8 @@
       "contracts": 40,
       "price": 0.236,
       "cost": 9.49,
-      "payout": -0.51,
-      "status": "lost",
+      "payout": null,
+      "status": "open",
       "note": "",
       "legs": [
         "Cooper Flagg: 1+ 3PM",
@@ -384,6 +367,23 @@
       "price": 0.47,
       "cost": 2.35,
       "payout": -0.17,
+      "status": "lost",
+      "note": "from settlements (no fill record)"
+    },
+    {
+      "id": "KXNCAAFGAME-26NOV14ORSTBSU-BSU|yes",
+      "ts": "2026-11-15T02:47:14.634337Z",
+      "source": "bot",
+      "live": true,
+      "strategy": "cfb",
+      "event": "26NOV14ORSTBSU",
+      "title": "KXNCAAFGAME-26NOV14ORSTBSU-BSU",
+      "ticker": "KXNCAAFGAME-26NOV14ORSTBSU-BSU",
+      "side": "YES",
+      "contracts": 3,
+      "price": 0.73,
+      "cost": 2.19,
+      "payout": -0.07,
       "status": "lost",
       "note": "from settlements (no fill record)"
     },
@@ -1239,5 +1239,5 @@
     }
   ],
   "balance": 80.07,
-  "updated_at": "2026-12-28T03:31:31.258187Z"
+  "updated_at": "2026-12-28T07:40:39.589269Z"
 }
