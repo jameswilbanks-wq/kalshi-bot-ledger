@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-21T22:31:10.436854Z",
-      "dollars": 58.53
-    },
-    {
       "t": "2026-12-21T22:40:31.425407Z",
       "dollars": 58.53
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-31T14:54:49.142520Z",
       "dollars": 80.07
+    },
+    {
+      "t": "2026-12-31T15:23:34.888158Z",
+      "dollars": 80.07
     }
   ],
   "decisions": [
@@ -9328,21 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2026-12-31T14:54:49.143004Z",
+  "updated_at": "2026-12-31T15:23:34.888814Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-29T21:24:41.093562Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03LVARI-ARI",
-      "title": "Arizona wins",
-      "event_ticker": "KXNFLGAME-27JAN03LVARI",
-      "fair_prob": 0.294,
-      "market_price": 0.31,
-      "market_bid": 0.3,
-      "edge": -0.016,
-      "volume_fp": "3890.78"
-    },
     {
       "t": "2026-12-29T21:24:41.093672Z",
       "category": "sports",
@@ -23730,6 +23718,18 @@
       "market_bid": 0.55,
       "edge": -0.014,
       "volume_fp": "452230.27"
+    },
+    {
+      "t": "2026-12-31T15:23:25.421324Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-27JAN01-T50",
+      "title": "Will the maximum temperature be >50\u00b0 on Jan 1, 2027?",
+      "event_ticker": "KXHIGHCHI-27JAN01",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "2.00"
     }
   ]
 }
