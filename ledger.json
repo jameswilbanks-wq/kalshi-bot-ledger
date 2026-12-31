@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-21T23:31:23.264651Z",
-      "dollars": 58.53
-    },
-    {
       "t": "2026-12-21T23:40:48.764714Z",
       "dollars": 58.53
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-31T19:28:16.295446Z",
       "dollars": 80.07
+    },
+    {
+      "t": "2026-12-31T20:29:05.141934Z",
+      "dollars": 80.07
     }
   ],
   "decisions": [
@@ -9328,45 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2026-12-31T19:28:16.295806Z",
+  "updated_at": "2026-12-31T20:29:05.142125Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-29T23:01:24.231697Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC29HOULAL-HOU",
-      "title": "Houston wins",
-      "event_ticker": "KXNBAGAME-26DEC29HOULAL",
-      "fair_prob": 0.531,
-      "market_price": 0.55,
-      "market_bid": 0.54,
-      "edge": -0.019,
-      "volume_fp": "92527.55"
-    },
-    {
-      "t": "2026-12-29T23:01:54.381484Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC29MILOKC-OKC",
-      "title": "Oklahoma City wins",
-      "event_ticker": "KXNBAGAME-26DEC29MILOKC",
-      "fair_prob": 0.829,
-      "market_price": 0.85,
-      "market_bid": 0.84,
-      "edge": -0.021,
-      "volume_fp": "89949.31"
-    },
-    {
-      "t": "2026-12-29T23:02:24.541526Z",
-      "category": "sports",
-      "ticker": "KXNBAGAME-26DEC29MILOKC-MIL",
-      "title": "Milwaukee wins",
-      "event_ticker": "KXNBAGAME-26DEC29MILOKC",
-      "fair_prob": 0.171,
-      "market_price": 0.16,
-      "market_bid": 0.15,
-      "edge": 0.011,
-      "volume_fp": "117911.21"
-    },
     {
       "t": "2026-12-29T23:02:54.713196Z",
       "category": "sports",
@@ -23730,6 +23694,42 @@
       "market_bid": 0.16,
       "edge": 0.004,
       "volume_fp": "912519.92"
+    },
+    {
+      "t": "2026-12-31T19:55:44.341852Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-27JAN01-T49",
+      "title": "Will the maximum temperature be >49\u00b0 on Jan 1, 2027?",
+      "event_ticker": "KXHIGHNY-27JAN01",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "793.50"
+    },
+    {
+      "t": "2026-12-31T19:55:45.875240Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-27JAN01-T50",
+      "title": "Will the maximum temperature be >50\u00b0 on Jan 1, 2027?",
+      "event_ticker": "KXHIGHCHI-27JAN01",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "62.00"
+    },
+    {
+      "t": "2026-12-31T19:55:46.962424Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-27JAN01-T83",
+      "title": "Will the maximum temperature be >83\u00b0 on Jan 1, 2027?",
+      "event_ticker": "KXHIGHAUS-27JAN01",
+      "fair_prob": 0.252,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.242,
+      "volume_fp": "0.00"
     }
   ]
 }
