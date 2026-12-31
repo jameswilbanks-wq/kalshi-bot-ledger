@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-21T23:01:13.541859Z",
-      "dollars": 58.53
-    },
-    {
       "t": "2026-12-21T23:10:44.829486Z",
       "dollars": 58.53
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2026-12-31T16:55:18.088986Z",
       "dollars": 80.07
+    },
+    {
+      "t": "2026-12-31T17:24:16.549839Z",
+      "dollars": 80.07
     }
   ],
   "decisions": [
@@ -9328,33 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2026-12-31T16:55:18.089412Z",
+  "updated_at": "2026-12-31T17:24:16.550432Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-29T21:24:41.094139Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03INDCLE-CLE",
-      "title": "Cleveland wins",
-      "event_ticker": "KXNFLGAME-27JAN03INDCLE",
-      "fair_prob": 0.673,
-      "market_price": 0.69,
-      "market_bid": 0.68,
-      "edge": -0.017,
-      "volume_fp": "12994.18"
-    },
-    {
-      "t": "2026-12-29T21:24:41.094232Z",
-      "category": "sports",
-      "ticker": "KXNFLGAME-27JAN03SEACAR-SEA",
-      "title": "Seattle wins",
-      "event_ticker": "KXNFLGAME-27JAN03SEACAR",
-      "fair_prob": 0.617,
-      "market_price": 0.64,
-      "market_bid": 0.63,
-      "edge": -0.023,
-      "volume_fp": "50427.83"
-    },
     {
       "t": "2026-12-29T21:24:41.094322Z",
       "category": "sports",
@@ -23730,6 +23706,30 @@
       "market_bid": 0.0,
       "edge": 0.123,
       "volume_fp": "0.00"
+    },
+    {
+      "t": "2026-12-31T17:24:04.614720Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-27JAN01-T49",
+      "title": "Will the maximum temperature be >49\u00b0 on Jan 1, 2027?",
+      "event_ticker": "KXHIGHNY-27JAN01",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "665.00"
+    },
+    {
+      "t": "2026-12-31T17:24:07.735981Z",
+      "category": "financial",
+      "ticker": "KXNASDAQDUD-26DEC31H1600-T27555.18",
+      "title": "Will the NASDAQ-100 be above 27555.18 on Dec 31, 2026 at 4pm EST?",
+      "event_ticker": "KXNASDAQDUD-26DEC31H1600",
+      "fair_prob": 0.02,
+      "market_price": 0.02,
+      "market_bid": 0.0,
+      "edge": 0.0,
+      "volume_fp": "2113.54"
     }
   ]
 }
