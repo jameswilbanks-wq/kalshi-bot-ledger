@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-22T05:50:52.939035Z",
-      "dollars": 62.53
-    },
-    {
       "t": "2026-12-22T06:00:44.807510Z",
       "dollars": 62.53
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2027-01-01T22:11:29.471262Z",
       "dollars": 80.07
+    },
+    {
+      "t": "2027-01-01T23:14:20.854712Z",
+      "dollars": 80.07
     }
   ],
   "decisions": [
@@ -9328,45 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2027-01-01T22:11:29.471572Z",
+  "updated_at": "2027-01-01T23:14:20.854797Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-30T06:15:26.362380Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27NOV-T2.0",
-      "title": "Will the rate of CPI inflation be above 2.0% for the year ending in November 2027?",
-      "event_ticker": "KXCPIYOY-27NOV",
-      "fair_prob": 0.95,
-      "market_price": 0.66,
-      "market_bid": 0.56,
-      "edge": 0.29,
-      "volume_fp": "205.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362394Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27NOV-T1.9",
-      "title": "Will the rate of CPI inflation be above 1.9% for the year ending in November 2027?",
-      "event_ticker": "KXCPIYOY-27NOV",
-      "fair_prob": 0.95,
-      "market_price": 0.67,
-      "market_bid": 0.66,
-      "edge": 0.28,
-      "volume_fp": "2018.60"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362408Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27NOV-T1.8",
-      "title": "Will the rate of CPI inflation be above 1.8% for the year ending in November 2027?",
-      "event_ticker": "KXCPIYOY-27NOV",
-      "fair_prob": 0.95,
-      "market_price": 0.68,
-      "market_bid": 0.67,
-      "edge": 0.27,
-      "volume_fp": "2172.00"
-    },
     {
       "t": "2026-12-30T06:15:26.362421Z",
       "category": "economic",
@@ -23730,6 +23694,42 @@
       "market_bid": 0.15,
       "edge": -0.002,
       "volume_fp": "626217.50"
+    },
+    {
+      "t": "2027-01-01T22:38:58.074948Z",
+      "category": "weather",
+      "ticker": "KXHIGHNY-27JAN02-T47",
+      "title": "Will the maximum temperature be >47\u00b0 on Jan 2, 2027?",
+      "event_ticker": "KXHIGHNY-27JAN02",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "811.01"
+    },
+    {
+      "t": "2027-01-01T22:38:59.684348Z",
+      "category": "weather",
+      "ticker": "KXHIGHCHI-27JAN02-T45",
+      "title": "Will the maximum temperature be >45\u00b0 on Jan 2, 2027?",
+      "event_ticker": "KXHIGHCHI-27JAN02",
+      "fair_prob": 0.252,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.242,
+      "volume_fp": "62.00"
+    },
+    {
+      "t": "2027-01-01T22:39:00.801519Z",
+      "category": "weather",
+      "ticker": "KXHIGHAUS-27JAN02-T84",
+      "title": "Will the maximum temperature be >84\u00b0 on Jan 2, 2027?",
+      "event_ticker": "KXHIGHAUS-27JAN02",
+      "fair_prob": 0.133,
+      "market_price": 0.01,
+      "market_bid": 0.0,
+      "edge": 0.123,
+      "volume_fp": "0.00"
     }
   ]
 }
