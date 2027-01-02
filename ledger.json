@@ -1,10 +1,6 @@
 {
   "bankroll_history": [
     {
-      "t": "2026-12-22T06:00:44.807510Z",
-      "dollars": 62.53
-    },
-    {
       "t": "2026-12-22T06:11:32.575141Z",
       "dollars": 62.53
     },
@@ -4799,6 +4795,10 @@
     {
       "t": "2027-01-01T23:14:20.854712Z",
       "dollars": 80.07
+    },
+    {
+      "t": "2027-01-02T00:18:13.291768Z",
+      "dollars": 80.07
     }
   ],
   "decisions": [
@@ -9328,201 +9328,9 @@
       "note": "order_id=01a2b917-80d8-7fec-b951-ef3fed161be0 fill_count=10.0"
     }
   ],
-  "updated_at": "2027-01-01T23:14:20.854797Z",
+  "updated_at": "2027-01-02T00:18:13.291960Z",
   "env": "prod",
   "prod_edge_observations": [
-    {
-      "t": "2026-12-30T06:15:26.362421Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T3.0",
-      "title": "Will the rate of CPI inflation be above 3.0% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.11,
-      "market_bid": 0.1,
-      "edge": 0.84,
-      "volume_fp": "274.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362434Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.9",
-      "title": "Will the rate of CPI inflation be above 2.9% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.11,
-      "market_bid": 0.1,
-      "edge": 0.84,
-      "volume_fp": "222.16"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362448Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.8",
-      "title": "Will the rate of CPI inflation be above 2.8% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.13,
-      "market_bid": 0.12,
-      "edge": 0.82,
-      "volume_fp": "120.40"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362471Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.7",
-      "title": "Will the rate of CPI inflation be above 2.7% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.15,
-      "market_bid": 0.14,
-      "edge": 0.8,
-      "volume_fp": "120.84"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362484Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.6",
-      "title": "Will the rate of CPI inflation be above 2.6% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.18,
-      "market_bid": 0.17,
-      "edge": 0.77,
-      "volume_fp": "219.40"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362497Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.5",
-      "title": "Will the rate of CPI inflation be above 2.5% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.2,
-      "market_bid": 0.19,
-      "edge": 0.75,
-      "volume_fp": "2076.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362510Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.4",
-      "title": "Will the rate of CPI inflation be above 2.4% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.23,
-      "market_bid": 0.22,
-      "edge": 0.72,
-      "volume_fp": "675.92"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362523Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.3",
-      "title": "Will the rate of CPI inflation be above 2.3% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.27,
-      "market_bid": 0.26,
-      "edge": 0.68,
-      "volume_fp": "0.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362535Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.2",
-      "title": "Will the rate of CPI inflation be above 2.2% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.3,
-      "market_bid": 0.29,
-      "edge": 0.65,
-      "volume_fp": "0.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362548Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.1",
-      "title": "Will the rate of CPI inflation be above 2.1% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.33,
-      "market_bid": 0.32,
-      "edge": 0.62,
-      "volume_fp": "0.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362561Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T2.0",
-      "title": "Will the rate of CPI inflation be above 2.0% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.37,
-      "market_bid": 0.36,
-      "edge": 0.58,
-      "volume_fp": "0.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362575Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T1.9",
-      "title": "Will the rate of CPI inflation be above 1.9% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.4,
-      "market_bid": 0.39,
-      "edge": 0.55,
-      "volume_fp": "0.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362587Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T1.8",
-      "title": "Will the rate of CPI inflation be above 1.8% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.44,
-      "market_bid": 0.43,
-      "edge": 0.51,
-      "volume_fp": "0.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362600Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T1.7",
-      "title": "Will the rate of CPI inflation be above 1.7% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.47,
-      "market_bid": 0.46,
-      "edge": 0.48,
-      "volume_fp": "407.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362613Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27OCT-T1.6",
-      "title": "Will the rate of CPI inflation be above 1.6% for the year ending in October 2027?",
-      "event_ticker": "KXCPIYOY-27OCT",
-      "fair_prob": 0.95,
-      "market_price": 0.53,
-      "market_bid": 0.52,
-      "edge": 0.42,
-      "volume_fp": "11.00"
-    },
-    {
-      "t": "2026-12-30T06:15:26.362626Z",
-      "category": "economic",
-      "ticker": "KXCPIYOY-27SEP-T3.0",
-      "title": "Will the rate of CPI inflation be above 3.0% for the year ending in September 2027?",
-      "event_ticker": "KXCPIYOY-27SEP",
-      "fair_prob": 0.95,
-      "market_price": 0.12,
-      "market_bid": 0.07,
-      "edge": 0.83,
-      "volume_fp": "0.00"
-    },
     {
       "t": "2026-12-30T06:15:26.362638Z",
       "category": "economic",
@@ -23730,6 +23538,198 @@
       "market_bid": 0.0,
       "edge": 0.123,
       "volume_fp": "0.00"
+    },
+    {
+      "t": "2027-01-02T00:03:31.568381Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN02MIANOP-NOP",
+      "title": "New Orleans wins",
+      "event_ticker": "KXNBAGAME-27JAN02MIANOP",
+      "fair_prob": 0.331,
+      "market_price": 0.38,
+      "market_bid": 0.37,
+      "edge": -0.049,
+      "volume_fp": "5267.32"
+    },
+    {
+      "t": "2027-01-02T00:04:01.710175Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN02MIANOP-MIA",
+      "title": "Miami wins",
+      "event_ticker": "KXNBAGAME-27JAN02MIANOP",
+      "fair_prob": 0.669,
+      "market_price": 0.64,
+      "market_bid": 0.63,
+      "edge": 0.029,
+      "volume_fp": "5455.33"
+    },
+    {
+      "t": "2027-01-02T00:07:33.211700Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN02MININD-MIN",
+      "title": "Minnesota wins",
+      "event_ticker": "KXNBAGAME-27JAN02MININD",
+      "fair_prob": 0.545,
+      "market_price": 0.57,
+      "market_bid": 0.56,
+      "edge": -0.025,
+      "volume_fp": "4696.34"
+    },
+    {
+      "t": "2027-01-02T00:08:03.356061Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN02MININD-IND",
+      "title": "Indiana wins",
+      "event_ticker": "KXNBAGAME-27JAN02MININD",
+      "fair_prob": 0.455,
+      "market_price": 0.44,
+      "market_bid": 0.43,
+      "edge": 0.015,
+      "volume_fp": "1097.16"
+    },
+    {
+      "t": "2027-01-02T00:10:34.651473Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN02LALCHI-LAL",
+      "title": "Los Angeles L wins",
+      "event_ticker": "KXNBAGAME-27JAN02LALCHI",
+      "fair_prob": 0.729,
+      "market_price": 0.75,
+      "market_bid": 0.74,
+      "edge": -0.021,
+      "volume_fp": "12956.28"
+    },
+    {
+      "t": "2027-01-02T00:11:04.793101Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN02LALCHI-CHI",
+      "title": "Chicago wins",
+      "event_ticker": "KXNBAGAME-27JAN02LALCHI",
+      "fair_prob": 0.271,
+      "market_price": 0.26,
+      "market_bid": 0.25,
+      "edge": 0.011,
+      "volume_fp": "12567.16"
+    },
+    {
+      "t": "2027-01-02T00:11:35.206822Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01BOSUTA-UTA",
+      "title": "Utah wins",
+      "event_ticker": "KXNBAGAME-27JAN01BOSUTA",
+      "fair_prob": 0.266,
+      "market_price": 0.26,
+      "market_bid": 0.25,
+      "edge": 0.006,
+      "volume_fp": "141650.82"
+    },
+    {
+      "t": "2027-01-02T00:12:05.398586Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01BOSUTA-BOS",
+      "title": "Boston wins",
+      "event_ticker": "KXNBAGAME-27JAN01BOSUTA",
+      "fair_prob": 0.734,
+      "market_price": 0.75,
+      "market_bid": 0.74,
+      "edge": -0.016,
+      "volume_fp": "174411.89"
+    },
+    {
+      "t": "2027-01-02T00:12:35.610937Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01PHIMIL-PHI",
+      "title": "Philadelphia wins",
+      "event_ticker": "KXNBAGAME-27JAN01PHIMIL",
+      "fair_prob": 0.809,
+      "market_price": 0.83,
+      "market_bid": 0.82,
+      "edge": -0.021,
+      "volume_fp": "80231.11"
+    },
+    {
+      "t": "2027-01-02T00:13:05.755826Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01PHIMIL-MIL",
+      "title": "Milwaukee wins",
+      "event_ticker": "KXNBAGAME-27JAN01PHIMIL",
+      "fair_prob": 0.191,
+      "market_price": 0.18,
+      "market_bid": 0.17,
+      "edge": 0.011,
+      "volume_fp": "137922.16"
+    },
+    {
+      "t": "2027-01-02T00:13:36.099768Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01LACTOR-TOR",
+      "title": "Toronto wins",
+      "event_ticker": "KXNBAGAME-27JAN01LACTOR",
+      "fair_prob": 0.766,
+      "market_price": 0.78,
+      "market_bid": 0.77,
+      "edge": -0.014,
+      "volume_fp": "75184.74"
+    },
+    {
+      "t": "2027-01-02T00:14:06.240126Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01LACTOR-LAC",
+      "title": "Los Angeles C wins",
+      "event_ticker": "KXNBAGAME-27JAN01LACTOR",
+      "fair_prob": 0.234,
+      "market_price": 0.23,
+      "market_bid": 0.22,
+      "edge": 0.004,
+      "volume_fp": "160036.35"
+    },
+    {
+      "t": "2027-01-02T00:14:36.547283Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01ORLDET-ORL",
+      "title": "Orlando wins",
+      "event_ticker": "KXNBAGAME-27JAN01ORLDET",
+      "fair_prob": 0.308,
+      "market_price": 0.31,
+      "market_bid": 0.29,
+      "edge": -0.002,
+      "volume_fp": "208506.28"
+    },
+    {
+      "t": "2027-01-02T00:15:06.695075Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01ORLDET-DET",
+      "title": "Detroit wins",
+      "event_ticker": "KXNBAGAME-27JAN01ORLDET",
+      "fair_prob": 0.692,
+      "market_price": 0.7,
+      "market_bid": 0.69,
+      "edge": -0.008,
+      "volume_fp": "146844.19"
+    },
+    {
+      "t": "2027-01-02T00:17:37.830058Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01DALHOU-HOU",
+      "title": "Houston wins",
+      "event_ticker": "KXNBAGAME-27JAN01DALHOU",
+      "fair_prob": 0.848,
+      "market_price": 0.85,
+      "market_bid": 0.84,
+      "edge": -0.002,
+      "volume_fp": "104136.70"
+    },
+    {
+      "t": "2027-01-02T00:18:07.969098Z",
+      "category": "sports",
+      "ticker": "KXNBAGAME-27JAN01DALHOU-DAL",
+      "title": "Dallas wins",
+      "event_ticker": "KXNBAGAME-27JAN01DALHOU",
+      "fair_prob": 0.152,
+      "market_price": 0.16,
+      "market_bid": 0.14,
+      "edge": -0.008,
+      "volume_fp": "901240.63"
     }
   ]
 }
